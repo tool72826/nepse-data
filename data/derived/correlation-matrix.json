@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:37:47.237Z",
+  "generated_at": "2026-12-28T17:12:58.436Z",
   "price_basis": "UNADJUSTED",
   "method": "Daily close-to-close log returns; pairwise Pearson correlation on common observed dates (no forward-fill).",
   "warning_corporate_actions": "Prices are UNADJUSTED (ShareHub isAdjust is non-functional). Corporate actions (bonus shares, rights issues, cash dividends, splits) will distort close-to-close log returns and resulting correlations.",
