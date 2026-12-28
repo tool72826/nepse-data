@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T11:38:39.496Z",
+  "generated_at": "2026-12-28T13:37:46.292Z",
   "price_basis": "UNADJUSTED",
   "read_only_sources": {
     "daily_history_dir": "data/history/daily/",
-    "daily_history_files": 974,
+    "daily_history_files": 981,
     "securities_master": "data/securities/master.json",
     "master_total_securities": 981,
     "prices_dir": "data/prices/",
@@ -16,25 +16,25 @@
   "archive_overview": {
     "counts_by_instrument_class": {
       "numeric_code": 2,
-      "equity": 517,
+      "equity": 523,
       "promoter": 281,
       "debenture": 91,
-      "mutual_fund": 80,
+      "mutual_fund": 81,
       "preference_share": 3
     },
     "zero_bar_counts_by_instrument_class": {
       "numeric_code": 2,
-      "equity": 203,
+      "equity": 209,
       "promoter": 168,
-      "mutual_fund": 22,
+      "mutual_fund": 23,
       "debenture": 2,
       "preference_share": 2
     }
   },
   "aggregates": {
-    "equity_files_total": 517,
+    "equity_files_total": 523,
     "equity_with_bars_count": 314,
-    "empty_equity_count": 203,
+    "empty_equity_count": 209,
     "bar_count_histogram": {
       "1-50": 2,
       "51-250": 42,
@@ -46,12 +46,12 @@
     "count_zero_volume_pct_gt_50": 0,
     "count_longest_zero_volume_run_gte_15": 0,
     "empty_equities_by_status": {
+      "active": 33,
       "delisted": 154,
-      "suspended": 22,
-      "active": 27
+      "suspended": 22
     },
-    "active_empty_equity_count": 27,
-    "equities_in_master_missing_daily_file_count": 6,
+    "active_empty_equity_count": 33,
+    "equities_in_master_missing_daily_file_count": 0,
     "turnover_coverage": {
       "dedup_key": "symbol|trading_date",
       "equities_with_turnover": 283,
@@ -59,6 +59,48 @@
     }
   },
   "active_empty_equities": [
+    {
+      "symbol": "ACCL",
+      "status": "active",
+      "name": "Annapurna Cable Car Limited",
+      "instrument_class": "equity",
+      "source_instrument_type": "Equity"
+    },
+    {
+      "symbol": "AELTD",
+      "status": "active",
+      "name": "Aashutosh Energy Limited",
+      "instrument_class": "equity",
+      "source_instrument_type": "Equity"
+    },
+    {
+      "symbol": "APXHL",
+      "status": "active",
+      "name": "Apex Hospitality Limited",
+      "instrument_class": "equity",
+      "source_instrument_type": "Equity"
+    },
+    {
+      "symbol": "ARPCL",
+      "status": "active",
+      "name": "Aarati Power Company Limited",
+      "instrument_class": "equity",
+      "source_instrument_type": "Equity"
+    },
+    {
+      "symbol": "BAGL",
+      "status": "active",
+      "name": "Big Agro Group Limited",
+      "instrument_class": "equity",
+      "source_instrument_type": "Equity"
+    },
+    {
+      "symbol": "BIML",
+      "status": "active",
+      "name": "Barun Investment Limited",
+      "instrument_class": "equity",
+      "source_instrument_type": "Equity"
+    },
     {
       "symbol": "CEL",
       "status": "active",
@@ -251,6 +293,13 @@
   ],
   "empty_equities": [
     {
+      "symbol": "ACCL",
+      "status": "active",
+      "name": "Annapurna Cable Car Limited",
+      "instrument_class": "equity",
+      "source_instrument_type": "Equity"
+    },
+    {
       "symbol": "ACEDBL",
       "status": "delisted",
       "name": "Ace Development Bank Ltd.",
@@ -261,6 +310,13 @@
       "symbol": "AEFL",
       "status": "delisted",
       "name": "Alpic Everest Finance Co. Ltd.",
+      "instrument_class": "equity",
+      "source_instrument_type": "Equity"
+    },
+    {
+      "symbol": "AELTD",
+      "status": "active",
+      "name": "Aashutosh Energy Limited",
       "instrument_class": "equity",
       "source_instrument_type": "Equity"
     },
@@ -293,9 +349,23 @@
       "source_instrument_type": "Equity"
     },
     {
+      "symbol": "APXHL",
+      "status": "active",
+      "name": "Apex Hospitality Limited",
+      "instrument_class": "equity",
+      "source_instrument_type": "Equity"
+    },
+    {
       "symbol": "ARDBL",
       "status": "delisted",
       "name": "Araniko Development Bank Limited",
+      "instrument_class": "equity",
+      "source_instrument_type": "Equity"
+    },
+    {
+      "symbol": "ARPCL",
+      "status": "active",
+      "name": "Aarati Power Company Limited",
       "instrument_class": "equity",
       "source_instrument_type": "Equity"
     },
@@ -310,6 +380,13 @@
       "symbol": "AXIS",
       "status": "delisted",
       "name": "Axis Development Bank Limited",
+      "instrument_class": "equity",
+      "source_instrument_type": "Equity"
+    },
+    {
+      "symbol": "BAGL",
+      "status": "active",
+      "name": "Big Agro Group Limited",
       "instrument_class": "equity",
       "source_instrument_type": "Equity"
     },
@@ -352,6 +429,13 @@
       "symbol": "BHBL",
       "status": "delisted",
       "name": "Bhargav Bikash Bank Ltd.",
+      "instrument_class": "equity",
+      "source_instrument_type": "Equity"
+    },
+    {
+      "symbol": "BIML",
+      "status": "active",
+      "name": "Barun Investment Limited",
       "instrument_class": "equity",
       "source_instrument_type": "Equity"
     },
@@ -1672,44 +1756,7 @@
       "source_instrument_type": "Equity"
     }
   ],
-  "equities_in_master_missing_daily_file": [
-    {
-      "symbol": "ACCL",
-      "status": "active",
-      "name": "Annapurna Cable Car Limited",
-      "instrument_type": "Equity"
-    },
-    {
-      "symbol": "AELTD",
-      "status": "active",
-      "name": "Aashutosh Energy Limited",
-      "instrument_type": "Equity"
-    },
-    {
-      "symbol": "APXHL",
-      "status": "active",
-      "name": "Apex Hospitality Limited",
-      "instrument_type": "Equity"
-    },
-    {
-      "symbol": "ARPCL",
-      "status": "active",
-      "name": "Aarati Power Company Limited",
-      "instrument_type": "Equity"
-    },
-    {
-      "symbol": "BAGL",
-      "status": "active",
-      "name": "Big Agro Group Limited",
-      "instrument_type": "Equity"
-    },
-    {
-      "symbol": "BIML",
-      "status": "active",
-      "name": "Barun Investment Limited",
-      "instrument_type": "Equity"
-    }
-  ],
+  "equities_in_master_missing_daily_file": [],
   "notes": [
     "Read-only analysis: data/history/, data/securities/, and data/prices/ were never modified; no network requests were made.",
     "Prices are UNADJUSTED; ShareHub isAdjust is non-functional.",
@@ -1721,8 +1768,8 @@
   "equities": [
     {
       "symbol": "ACLBSL",
-      "bar_count": 1151,
-      "first_date": "2021-12-26",
+      "bar_count": 1150,
+      "first_date": "2021-12-27",
       "last_date": "2026-12-23",
       "null_close_count": 0,
       "null_volume_count": 0,
@@ -1735,8 +1782,8 @@
     },
     {
       "symbol": "ADBL",
-      "bar_count": 1153,
-      "first_date": "2021-12-26",
+      "bar_count": 1152,
+      "first_date": "2021-12-27",
       "last_date": "2026-12-23",
       "null_close_count": 0,
       "null_volume_count": 0,
@@ -1777,8 +1824,8 @@
     },
     {
       "symbol": "AHPC",
-      "bar_count": 1154,
-      "first_date": "2021-12-26",
+      "bar_count": 1153,
+      "first_date": "2021-12-27",
       "last_date": "2026-12-23",
       "null_close_count": 0,
       "null_volume_count": 0,
@@ -1791,8 +1838,8 @@
     },
     {
       "symbol": "AIL",
-      "bar_count": 247,
-      "first_date": "2021-12-26",
+      "bar_count": 246,
+      "first_date": "2021-12-27",
       "last_date": "2023-05-24",
       "null_close_count": 0,
       "null_volume_count": 0,
@@ -1819,8 +1866,8 @@
     },
     {
       "symbol": "AKJCL",
-      "bar_count": 1154,
-      "first_date": "2021-12-26",
+      "bar_count": 1153,
+      "first_date": "2021-12-27",
       "last_date": "2026-12-23",
       "null_close_count": 0,
       "null_volume_count": 0,
@@ -1833,8 +1880,8 @@
     },
     {
       "symbol": "AKPL",
-      "bar_count": 1154,
-      "first_date": "2021-12-26",
+      "bar_count": 1153,
+      "first_date": "2021-12-27",
       "last_date": "2026-12-23",
       "null_close_count": 0,
       "null_volume_count": 0,
@@ -1847,8 +1894,8 @@
     },
     {
       "symbol": "ALBSL",
-      "bar_count": 1153,
-      "first_date": "2021-12-26",
+      "bar_count": 1152,
+      "first_date": "2021-12-27",
       "last_date": "2026-12-23",
       "null_close_count": 0,
       "null_volume_count": 0,
@@ -1861,8 +1908,8 @@
     },
     {
       "symbol": "ALICL",
-      "bar_count": 1154,
-      "first_date": "2021-12-26",
+      "bar_count": 1153,
+      "first_date": "2021-12-27",
       "last_date": "2026-12-23",
       "null_close_count": 0,
       "null_volume_count": 0,
@@ -1903,8 +1950,8 @@
     },
     {
       "symbol": "API",
-      "bar_count": 1154,
-      "first_date": "2021-12-26",
+      "bar_count": 1153,
+      "first_date": "2021-12-27",
       "last_date": "2026-12-23",
       "null_close_count": 0,
       "null_volume_count": 0,
@@ -1945,8 +1992,8 @@
     },
     {
       "symbol": "BARUN",
-      "bar_count": 1154,
-      "first_date": "2021-12-26",
+      "bar_count": 1153,
+      "first_date": "2021-12-27",
       "last_date": "2026-12-23",
       "null_close_count": 0,
       "null_volume_count": 0,
@@ -1959,8 +2006,8 @@
     },
     {
       "symbol": "BBC",
-      "bar_count": 1145,
-      "first_date": "2021-12-26",
+      "bar_count": 1144,
+      "first_date": "2021-12-27",
       "last_date": "2026-12-23",
       "null_close_count": 0,
       "null_volume_count": 0,
@@ -2001,8 +2048,8 @@
     },
     {
       "symbol": "BFC",
-      "bar_count": 1154,
-      "first_date": "2021-12-26",
+      "bar_count": 1153,
+      "first_date": "2021-12-27",
       "last_date": "2026-12-23",
       "null_close_count": 0,
       "null_volume_count": 0,
@@ -2127,8 +2174,8 @@
     },
     {
       "symbol": "BNT",
-      "bar_count": 1122,
-      "first_date": "2021-12-26",
+      "bar_count": 1121,
+      "first_date": "2021-12-27",
       "last_date": "2026-12-23",
       "null_close_count": 0,
       "null_volume_count": 0,
@@ -2141,8 +2188,8 @@
     },
     {
       "symbol": "BOKL",
-      "bar_count": 133,
-      "first_date": "2021-12-26",
+      "bar_count": 132,
+      "first_date": "2021-12-27",
       "last_date": "2023-01-08",
       "null_close_count": 0,
       "null_volume_count": 0,
@@ -2155,8 +2202,8 @@
     },
     {
       "symbol": "BPCL",
-      "bar_count": 1154,
-      "first_date": "2021-12-26",
+      "bar_count": 1153,
+      "first_date": "2021-12-27",
       "last_date": "2026-12-23",
       "null_close_count": 0,
       "null_volume_count": 0,
