@@ -1,0 +1,403 @@
+{
+  "generated_at": "2026-12-29T07:18:54.373Z",
+  "read_only_sources": {
+    "calendar_file": "data/calendar/corporate-actions.json",
+    "calendar_updated_at": "2026-12-29T06:02:11.686Z",
+    "panel_stats_file": "data/derived/equity-panel-stats.json",
+    "universe_min_bar_count": 750,
+    "universe_219_count": 219,
+    "price_panel_window_start": "2021-12-26"
+  },
+  "total_entries": 6196,
+  "entries_by_event_type_x_date_basis": {
+    "dividend_announcement": {
+      "_total": 2718,
+      "published_date": 1678,
+      "announcement_date": 1040
+    },
+    "book_closure": {
+      "_total": 2722,
+      "event_date": 1793,
+      "announcement_date": 929
+    },
+    "rights_opening": {
+      "_total": 314,
+      "event_date": 314
+    },
+    "rights_closing": {
+      "_total": 314,
+      "event_date": 314
+    },
+    "lock_in_expiry": {
+      "_total": 128,
+      "announcement_date": 128
+    }
+  },
+  "date_range_per_event_type": {
+    "dividend_announcement": {
+      "min_date": "2011-09-06",
+      "max_date": "2026-12-28",
+      "count": 2718,
+      "null_date_count": 0
+    },
+    "book_closure": {
+      "min_date": "2011-06-03",
+      "max_date": "2027-01-07",
+      "count": 2722,
+      "null_date_count": 0
+    },
+    "rights_opening": {
+      "min_date": "2011-06-16",
+      "max_date": "2027-01-01",
+      "count": 314,
+      "null_date_count": 0
+    },
+    "rights_closing": {
+      "min_date": "2011-07-20",
+      "max_date": "2027-01-21",
+      "count": 314,
+      "null_date_count": 0
+    },
+    "lock_in_expiry": {
+      "min_date": "2021-11-01",
+      "max_date": "2026-12-08",
+      "count": 128,
+      "null_date_count": 0
+    }
+  },
+  "events_per_calendar_year_per_event_type": {
+    "2011": {
+      "_total": 76,
+      "dividend_announcement": 35,
+      "book_closure": 33,
+      "rights_opening": 4,
+      "rights_closing": 4
+    },
+    "2012": {
+      "_total": 110,
+      "dividend_announcement": 46,
+      "book_closure": 52,
+      "rights_opening": 6,
+      "rights_closing": 6
+    },
+    "2013": {
+      "_total": 129,
+      "dividend_announcement": 47,
+      "book_closure": 60,
+      "rights_opening": 12,
+      "rights_closing": 10
+    },
+    "2014": {
+      "_total": 187,
+      "dividend_announcement": 63,
+      "book_closure": 80,
+      "rights_opening": 23,
+      "rights_closing": 21
+    },
+    "2015": {
+      "_total": 200,
+      "dividend_announcement": 61,
+      "book_closure": 85,
+      "rights_opening": 26,
+      "rights_closing": 28
+    },
+    "2016": {
+      "_total": 297,
+      "dividend_announcement": 75,
+      "book_closure": 126,
+      "rights_opening": 50,
+      "rights_closing": 46
+    },
+    "2017": {
+      "_total": 375,
+      "dividend_announcement": 87,
+      "book_closure": 149,
+      "rights_opening": 69,
+      "rights_closing": 70
+    },
+    "2018": {
+      "_total": 277,
+      "dividend_announcement": 80,
+      "book_closure": 114,
+      "rights_opening": 40,
+      "rights_closing": 43
+    },
+    "2019": {
+      "_total": 277,
+      "dividend_announcement": 109,
+      "book_closure": 126,
+      "rights_opening": 20,
+      "rights_closing": 22
+    },
+    "2020": {
+      "_total": 187,
+      "dividend_announcement": 84,
+      "book_closure": 87,
+      "rights_opening": 8,
+      "rights_closing": 8
+    },
+    "2021": {
+      "_total": 491,
+      "dividend_announcement": 239,
+      "book_closure": 238,
+      "rights_opening": 7,
+      "rights_closing": 6,
+      "lock_in_expiry": 1
+    },
+    "2022": {
+      "_total": 525,
+      "dividend_announcement": 298,
+      "book_closure": 206,
+      "rights_opening": 10,
+      "rights_closing": 11
+    },
+    "2023": {
+      "_total": 699,
+      "dividend_announcement": 389,
+      "book_closure": 293,
+      "rights_opening": 8,
+      "rights_closing": 7,
+      "lock_in_expiry": 2
+    },
+    "2024": {
+      "_total": 751,
+      "dividend_announcement": 352,
+      "book_closure": 349,
+      "rights_opening": 10,
+      "rights_closing": 9,
+      "lock_in_expiry": 31
+    },
+    "2025": {
+      "_total": 805,
+      "book_closure": 370,
+      "dividend_announcement": 372,
+      "rights_opening": 17,
+      "rights_closing": 19,
+      "lock_in_expiry": 27
+    },
+    "2026": {
+      "_total": 792,
+      "dividend_announcement": 381,
+      "book_closure": 338,
+      "rights_opening": 3,
+      "rights_closing": 3,
+      "lock_in_expiry": 67
+    },
+    "2027": {
+      "_total": 18,
+      "book_closure": 16,
+      "rights_opening": 1,
+      "rights_closing": 1
+    }
+  },
+  "null_date_entries_by_event_type": {},
+  "distinct_symbols_covered": {
+    "total": 541,
+    "by_event_type": {
+      "book_closure": 435,
+      "dividend_announcement": 384,
+      "lock_in_expiry": 112,
+      "rights_closing": 189,
+      "rights_opening": 189
+    },
+    "in_219_equity_universe": 217
+  },
+  "event_study_sample_size": {
+    "definition": "book_closure rows with date_basis === \"event_date\", date >= \"2021-12-26\", and symbol in the 219-equity universe (bar_count >= 750).",
+    "book_closure_total": 2722,
+    "book_closure_date_basis_event_date": 1793,
+    "book_closure_event_date_null_date": 0,
+    "book_closure_event_date_in_panel_window": 758,
+    "book_closure_event_date_in_panel_window_and_219_universe": 554,
+    "distinct_symbols_in_sample": 178,
+    "suspect_same_day_announced_in_sample": 0,
+    "by_source": {
+      "dividend": 504,
+      "public-offering": 45,
+      "announcement": 5
+    },
+    "by_year": {
+      "2021": 20,
+      "2022": 77,
+      "2023": 113,
+      "2024": 106,
+      "2025": 120,
+      "2026": 105,
+      "2027": 13
+    }
+  },
+  "legacy_87_announcement_rows": {
+    "target_description": "Legacy 2026-12-24 announcement?Page=1..3 rows lacking announced_at",
+    "total_targeted": 13,
+    "resolved_count": 0,
+    "unresolved_count": 13,
+    "still_missing_announced_at_in_file": 13,
+    "resolved_rows": [],
+    "unresolved_rows": [
+      {
+        "symbol": "CHCL",
+        "event_type": "dividend_announcement",
+        "date": "2026-12-14",
+        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
+      },
+      {
+        "symbol": "SKBBL",
+        "event_type": "dividend_announcement",
+        "date": "2026-12-13",
+        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
+      },
+      {
+        "symbol": "PRIN",
+        "event_type": "book_closure",
+        "date": "2026-12-11",
+        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
+      },
+      {
+        "symbol": "SWBBL",
+        "event_type": "dividend_announcement",
+        "date": "2026-12-11",
+        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
+      },
+      {
+        "symbol": "MSHL",
+        "event_type": "book_closure",
+        "date": "2026-12-11",
+        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
+      },
+      {
+        "symbol": "SMPDA",
+        "event_type": "book_closure",
+        "date": "2026-12-11",
+        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
+      },
+      {
+        "symbol": "BNT",
+        "event_type": "dividend_announcement",
+        "date": "2026-12-11",
+        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
+      },
+      {
+        "symbol": "BNL",
+        "event_type": "dividend_announcement",
+        "date": "2026-12-11",
+        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
+      },
+      {
+        "symbol": "ACLBSL",
+        "event_type": "book_closure",
+        "date": "2026-12-11",
+        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
+      },
+      {
+        "symbol": "APHL",
+        "event_type": "book_closure",
+        "date": "2026-12-11",
+        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
+      },
+      {
+        "symbol": "LLBS",
+        "event_type": "book_closure",
+        "date": "2026-12-11",
+        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
+      },
+      {
+        "symbol": "DDBL",
+        "event_type": "book_closure",
+        "date": "2026-12-10",
+        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
+      },
+      {
+        "symbol": "BHPL",
+        "event_type": "book_closure",
+        "date": "2026-12-10",
+        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
+      }
+    ]
+  },
+  "suspect_event_date_matches_announced": {
+    "count": 9,
+    "rows": [
+      {
+        "symbol": "NFCF",
+        "event_type": "book_closure",
+        "date": "2025-08-08",
+        "source": "dividend"
+      },
+      {
+        "symbol": "SLK",
+        "event_type": "book_closure",
+        "date": "2025-07-28",
+        "source": "dividend"
+      },
+      {
+        "symbol": "NFCF",
+        "event_type": "book_closure",
+        "date": "2024-09-11",
+        "source": "dividend"
+      },
+      {
+        "symbol": "KSLY",
+        "event_type": "book_closure",
+        "date": "2024-08-27",
+        "source": "dividend"
+      },
+      {
+        "symbol": "SLK",
+        "event_type": "book_closure",
+        "date": "2024-07-30",
+        "source": "dividend"
+      },
+      {
+        "symbol": "NIBLSF",
+        "event_type": "book_closure",
+        "date": "2023-07-27",
+        "source": "dividend"
+      },
+      {
+        "symbol": "NADDF",
+        "event_type": "book_closure",
+        "date": "2022-11-01",
+        "source": "dividend"
+      },
+      {
+        "symbol": "NIBLSF",
+        "event_type": "book_closure",
+        "date": "2022-08-25",
+        "source": "dividend"
+      },
+      {
+        "symbol": "NIBLSF",
+        "event_type": "book_closure",
+        "date": "2021-07-29",
+        "source": "dividend"
+      }
+    ]
+  },
+  "null_field_counts": {
+    "date": 0,
+    "date_basis": 0,
+    "announced_at_null": 917,
+    "announced_at_absent": 189,
+    "status_null_or_absent": 2110,
+    "source_status_null_or_absent": 2286,
+    "bonus_pct_null_or_absent": 3038,
+    "cash_pct_null_or_absent": 3038,
+    "total_pct_null_or_absent": 3038,
+    "right_share_ratio_null_or_absent": 5268
+  },
+  "pagination_coverage": {
+    "dividend_pages_fetched": 2,
+    "dividend_total_pages_reported_by_api": 17,
+    "public_offering_pages_fetched": 1,
+    "public_offering_total_pages_reported_by_api": 11,
+    "announcement_pages_fetched": 106,
+    "announcement_total_pages_reported_by_api": 105,
+    "announcement_date_fallback_count_last_run": 0
+  },
+  "notes": [
+    "Read-only analysis on data/; no network requests and no modification of source files.",
+    "Dates are never inferred. Null and absent fields are counted explicitly in null_field_counts and null_date_entries_by_event_type.",
+    "raw_sha256 on calendar entries is the SOURCE PAGE hash, not a per-entry hash.",
+    "Suspect rows where date === announced_at and date_basis === \"event_date\" are flagged and not rewritten."
+  ]
+}

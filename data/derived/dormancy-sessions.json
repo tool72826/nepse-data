@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T05:35:34.852Z",
+  "generated_at": "2026-12-29T07:18:53.253Z",
   "read_only_sources": {
     "universe_source": "data/derived/equity-panel-stats.json",
     "prices_dir": "data/prices",
@@ -20,7 +20,7 @@
     "first_session": "2026-05-27",
     "last_session": "2026-12-29",
     "date_basis": "row trading date (row.date ?? row.Date), fallback to file date only if row date is absent",
-    "total_rows_scanned": 50399,
+    "total_rows_scanned": 50462,
     "duplicate_symbol_date_rows_skipped": 716,
     "stale_snapshot_files": [
       {
@@ -41,30 +41,30 @@
       }
     ],
     "archive_wide_zero_volume_rows": 0,
-    "archive_wide_null_volume_rows": 7
+    "archive_wide_null_volume_rows": 0
   },
   "summary": {
     "total_symbol_sessions": 31098,
-    "total_present_bar_sessions": 30748,
-    "total_traded_sessions": 30745,
-    "total_missing_bar_sessions": 350,
+    "total_present_bar_sessions": 30786,
+    "total_traded_sessions": 30786,
+    "total_missing_bar_sessions": 312,
     "total_zero_volume_sessions": 0,
-    "total_null_volume_sessions": 3,
-    "total_non_trading_sessions": 350,
-    "missing_pct_of_symbol_sessions": 1.1255,
+    "total_null_volume_sessions": 0,
+    "total_non_trading_sessions": 312,
+    "missing_pct_of_symbol_sessions": 1.0033,
     "zero_volume_pct_of_symbol_sessions": 0,
-    "non_trading_pct_of_symbol_sessions": 1.1255,
+    "non_trading_pct_of_symbol_sessions": 1.0033,
     "ambiguous_missing_share_of_non_trading_pct": 100,
     "missing_breakdown": {
       "leading_missing_sessions": 0,
       "interior_missing_sessions": 112,
-      "trailing_missing_sessions": 238,
-      "interior_share_of_missing_pct": 32
+      "trailing_missing_sessions": 200,
+      "interior_share_of_missing_pct": 35.8974
     },
-    "symbols_with_any_missing_bar": 62,
+    "symbols_with_any_missing_bar": 26,
     "symbols_with_any_zero_volume_bar": 0,
-    "symbols_with_any_null_volume_bar": 3,
-    "symbols_complete_all_sessions": 157,
+    "symbols_with_any_null_volume_bar": 0,
+    "symbols_complete_all_sessions": 193,
     "flagged_15_consecutive_non_trading_count": 3,
     "flagged_15_missing_only_count": 3,
     "flagged_15_zero_only_count": 0,
@@ -498,86 +498,6 @@
       "flagged_15_zero_only": false
     },
     {
-      "symbol": "TRH",
-      "sector": "Hotels And Tourism",
-      "status": "active",
-      "bar_count_panel": 1150,
-      "expected_sessions": 142,
-      "present_bar_sessions": 139,
-      "traded_sessions": 139,
-      "missing_bar_sessions": 3,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 3,
-      "missing_pct_of_calendar": 2.1127,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 2.1127,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 2,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-07-02",
-        "end_date": "2026-07-02"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-07-02",
-        "end_date": "2026-07-02"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "DLBS",
-      "sector": "Microfinance",
-      "status": "active",
-      "bar_count_panel": 906,
-      "expected_sessions": 142,
-      "present_bar_sessions": 140,
-      "traded_sessions": 140,
-      "missing_bar_sessions": 2,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 2,
-      "missing_pct_of_calendar": 1.4085,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 1.4085,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 1,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-08-14",
-        "end_date": "2026-08-14"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-08-14",
-        "end_date": "2026-08-14"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
       "symbol": "SHLB",
       "sector": "Microfinance",
       "status": "active",
@@ -618,75 +538,35 @@
       "flagged_15_zero_only": false
     },
     {
-      "symbol": "ACLBSL",
-      "sector": "Microfinance",
+      "symbol": "TRH",
+      "sector": "Hotels And Tourism",
       "status": "active",
       "bar_count_panel": 1150,
       "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
+      "present_bar_sessions": 140,
+      "traded_sessions": 140,
+      "missing_bar_sessions": 2,
       "zero_volume_sessions": 0,
       "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
+      "non_trading_sessions": 2,
+      "missing_pct_of_calendar": 1.4085,
       "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
+      "non_trading_pct_of_calendar": 1.4085,
       "ambiguous_missing_share_of_non_trading_pct": 100,
       "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
+      "last_seen_in_calendar": "2026-12-29",
       "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 2,
       "longest_non_trading_run": {
         "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
+        "start_date": "2026-07-02",
+        "end_date": "2026-07-02"
       },
       "longest_missing_only_run": {
         "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "AHL",
-      "sector": "Hydro Power",
-      "status": "active",
-      "bar_count_panel": 859,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
+        "start_date": "2026-07-02",
+        "end_date": "2026-07-02"
       },
       "longest_zero_only_run": {
         "length": 0,
@@ -702,86 +582,6 @@
       "sector": "Microfinance",
       "status": "active",
       "bar_count_panel": 962,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "BARUN",
-      "sector": "Hydro Power",
-      "status": "active",
-      "bar_count_panel": 1153,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "BEDC",
-      "sector": "Hydro Power",
-      "status": "active",
-      "bar_count_panel": 807,
       "expected_sessions": 142,
       "present_bar_sessions": 141,
       "traded_sessions": 141,
@@ -858,166 +658,6 @@
       "flagged_15_zero_only": false
     },
     {
-      "symbol": "BHPL",
-      "sector": "Hydro Power",
-      "status": "active",
-      "bar_count_panel": 905,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "BNHC",
-      "sector": "Hydro Power",
-      "status": "active",
-      "bar_count_panel": 1137,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "CHL",
-      "sector": "Hydro Power",
-      "status": "active",
-      "bar_count_panel": 1153,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "DDBL",
-      "sector": "Microfinance",
-      "status": "active",
-      "bar_count_panel": 1153,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
       "symbol": "DHPL",
       "sector": "Hydro Power",
       "status": "active",
@@ -1058,50 +698,10 @@
       "flagged_15_zero_only": false
     },
     {
-      "symbol": "DOLTI",
-      "sector": "Hydro Power",
-      "status": "active",
-      "bar_count_panel": 807,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "GBLBS",
+      "symbol": "DLBS",
       "sector": "Microfinance",
       "status": "active",
-      "bar_count_panel": 1112,
+      "bar_count_panel": 906,
       "expected_sessions": 142,
       "present_bar_sessions": 141,
       "traded_sessions": 141,
@@ -1114,59 +714,19 @@
       "non_trading_pct_of_calendar": 0.7042,
       "ambiguous_missing_share_of_non_trading_pct": 100,
       "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
+      "last_seen_in_calendar": "2026-12-29",
       "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 1,
       "longest_non_trading_run": {
         "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
+        "start_date": "2026-08-14",
+        "end_date": "2026-08-14"
       },
       "longest_missing_only_run": {
         "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "GMFBS",
-      "sector": "Microfinance",
-      "status": "active",
-      "bar_count_panel": 1148,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
+        "start_date": "2026-08-14",
+        "end_date": "2026-08-14"
       },
       "longest_zero_only_run": {
         "length": 0,
@@ -1218,210 +778,10 @@
       "flagged_15_zero_only": false
     },
     {
-      "symbol": "GUFL",
-      "sector": "Finance",
-      "status": "active",
-      "bar_count_panel": 1153,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "HEI",
-      "sector": "Non Life Insurance",
-      "status": "active",
-      "bar_count_panel": 997,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
       "symbol": "HLBSL",
       "sector": "Microfinance",
       "status": "active",
       "bar_count_panel": 1153,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "ICFC",
-      "sector": "Finance",
-      "status": "active",
-      "bar_count_panel": 1153,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "KMCDB",
-      "sector": "Microfinance",
-      "status": "active",
-      "bar_count_panel": 1153,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "KSBBL",
-      "sector": "Development Banks",
-      "status": "active",
-      "bar_count_panel": 1152,
       "expected_sessions": 142,
       "present_bar_sessions": 141,
       "traded_sessions": 141,
@@ -1538,246 +898,6 @@
       "flagged_15_zero_only": false
     },
     {
-      "symbol": "MERO",
-      "sector": "Microfinance",
-      "status": "active",
-      "bar_count_panel": 1152,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "MHCL",
-      "sector": "Hydro Power",
-      "status": "active",
-      "bar_count_panel": 843,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "MKHC",
-      "sector": "Hydro Power",
-      "status": "active",
-      "bar_count_panel": 860,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "MKJC",
-      "sector": "Hydro Power",
-      "status": "active",
-      "bar_count_panel": 1151,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "MSLB",
-      "sector": "Microfinance",
-      "status": "active",
-      "bar_count_panel": 1144,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "NADEP",
-      "sector": "Microfinance",
-      "status": "active",
-      "bar_count_panel": 923,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
       "symbol": "NESDO",
       "sector": "Microfinance",
       "status": "active",
@@ -1818,530 +938,10 @@
       "flagged_15_zero_only": false
     },
     {
-      "symbol": "NFS",
-      "sector": "Finance",
-      "status": "active",
-      "bar_count_panel": 1152,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "NHDL",
-      "sector": "Hydro Power",
-      "status": "active",
-      "bar_count_panel": 1153,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "NIL",
-      "sector": "Non Life Insurance",
-      "status": "active",
-      "bar_count_panel": 1152,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "NUBL",
-      "sector": "Microfinance",
-      "status": "active",
-      "bar_count_panel": 1152,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "NYADI",
-      "sector": "Hydro Power",
-      "status": "active",
-      "bar_count_panel": 1153,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
       "symbol": "OHL",
       "sector": "Hotels And Tourism",
       "status": "active",
       "bar_count_panel": 1153,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "PROFL",
-      "sector": "Finance",
-      "status": "active",
-      "bar_count_panel": 1153,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "SICL",
-      "sector": "Non Life Insurance",
-      "status": "active",
-      "bar_count_panel": 1153,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "SIKLES",
-      "sector": "Hydro Power",
-      "status": "active",
-      "bar_count_panel": 937,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "SMATA",
-      "sector": "Microfinance",
-      "status": "active",
-      "bar_count_panel": 1151,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "SPHL",
-      "sector": "Hydro Power",
-      "status": "active",
-      "bar_count_panel": 951,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "SPL",
-      "sector": "Hydro Power",
-      "status": "active",
-      "bar_count_panel": 869,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "STC",
-      "sector": "Tradings",
-      "status": "active",
-      "bar_count_panel": 1152,
-      "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
-      "symbol": "SWMF",
-      "sector": "Microfinance",
-      "status": "active",
-      "bar_count_panel": 1064,
       "expected_sessions": 142,
       "present_bar_sessions": 141,
       "traded_sessions": 141,
@@ -2618,35 +1218,35 @@
       "flagged_15_zero_only": false
     },
     {
-      "symbol": "VLBS",
+      "symbol": "ACLBSL",
       "sector": "Microfinance",
       "status": "active",
-      "bar_count_panel": 1132,
+      "bar_count_panel": 1150,
       "expected_sessions": 142,
-      "present_bar_sessions": 141,
-      "traded_sessions": 141,
-      "missing_bar_sessions": 1,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
       "zero_volume_sessions": 0,
       "null_volume_sessions": 0,
-      "non_trading_sessions": 1,
-      "missing_pct_of_calendar": 0.7042,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
       "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 0.7042,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
       "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
+      "last_seen_in_calendar": "2026-12-29",
       "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
+      "trailing_missing_sessions": 0,
       "interior_missing_sessions": 0,
       "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
+        "length": 0,
+        "start_date": null,
+        "end_date": null
       },
       "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
+        "length": 0,
+        "start_date": null,
+        "end_date": null
       },
       "longest_zero_only_run": {
         "length": 0,
@@ -2662,6 +1262,46 @@
       "sector": "Commercial Banks",
       "status": "active",
       "bar_count_panel": 1152,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "AHL",
+      "sector": "Hydro Power",
+      "status": "active",
+      "bar_count_panel": 859,
       "expected_sessions": 142,
       "present_bar_sessions": 142,
       "traded_sessions": 142,
@@ -2978,10 +1618,90 @@
       "flagged_15_zero_only": false
     },
     {
+      "symbol": "BARUN",
+      "sector": "Hydro Power",
+      "status": "active",
+      "bar_count_panel": 1153,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
       "symbol": "BBC",
       "sector": "Tradings",
       "status": "active",
       "bar_count_panel": 1144,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "BEDC",
+      "sector": "Hydro Power",
+      "status": "active",
+      "bar_count_panel": 807,
       "expected_sessions": 142,
       "present_bar_sessions": 142,
       "traded_sessions": 142,
@@ -3062,6 +1782,86 @@
       "sector": "Hydro Power",
       "status": "active",
       "bar_count_panel": 1057,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "BHPL",
+      "sector": "Hydro Power",
+      "status": "active",
+      "bar_count_panel": 905,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "BNHC",
+      "sector": "Hydro Power",
+      "status": "active",
+      "bar_count_panel": 1137,
       "expected_sessions": 142,
       "present_bar_sessions": 142,
       "traded_sessions": 142,
@@ -3184,10 +1984,10 @@
       "bar_count_panel": 1150,
       "expected_sessions": 142,
       "present_bar_sessions": 142,
-      "traded_sessions": 141,
+      "traded_sessions": 142,
       "missing_bar_sessions": 0,
       "zero_volume_sessions": 0,
-      "null_volume_sessions": 1,
+      "null_volume_sessions": 0,
       "non_trading_sessions": 0,
       "missing_pct_of_calendar": 0,
       "zero_volume_pct_of_calendar": 0,
@@ -3300,6 +2100,46 @@
     {
       "symbol": "CHDC",
       "sector": "Investment",
+      "status": "active",
+      "bar_count_panel": 1153,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "CHL",
+      "sector": "Hydro Power",
       "status": "active",
       "bar_count_panel": 1153,
       "expected_sessions": 142,
@@ -3502,6 +2342,86 @@
       "sector": "Commercial Banks",
       "status": "active",
       "bar_count_panel": 1153,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "DDBL",
+      "sector": "Microfinance",
+      "status": "active",
+      "bar_count_panel": 1153,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "DOLTI",
+      "sector": "Hydro Power",
+      "status": "active",
+      "bar_count_panel": 807,
       "expected_sessions": 142,
       "present_bar_sessions": 142,
       "traded_sessions": 142,
@@ -3898,6 +2818,46 @@
       "flagged_15_zero_only": false
     },
     {
+      "symbol": "GBLBS",
+      "sector": "Microfinance",
+      "status": "active",
+      "bar_count_panel": 1112,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
       "symbol": "GCIL",
       "sector": "Manufacturing And Processing",
       "status": "active",
@@ -4138,8 +3098,88 @@
       "flagged_15_zero_only": false
     },
     {
+      "symbol": "GMFBS",
+      "sector": "Microfinance",
+      "status": "active",
+      "bar_count_panel": 1148,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
       "symbol": "GRDBL",
       "sector": "Development Banks",
+      "status": "active",
+      "bar_count_panel": 1153,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "GUFL",
+      "sector": "Finance",
       "status": "active",
       "bar_count_panel": 1153,
       "expected_sessions": 142,
@@ -4338,6 +3378,46 @@
       "flagged_15_zero_only": false
     },
     {
+      "symbol": "HEI",
+      "sector": "Non Life Insurance",
+      "status": "active",
+      "bar_count_panel": 997,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
       "symbol": "HHL",
       "sector": "Hydro Power",
       "status": "active",
@@ -4500,6 +3580,46 @@
     {
       "symbol": "HURJA",
       "sector": "Hydro Power",
+      "status": "active",
+      "bar_count_panel": 1153,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "ICFC",
+      "sector": "Finance",
       "status": "active",
       "bar_count_panel": 1153,
       "expected_sessions": 142,
@@ -4944,10 +4064,10 @@
       "bar_count_panel": 859,
       "expected_sessions": 142,
       "present_bar_sessions": 142,
-      "traded_sessions": 141,
+      "traded_sessions": 142,
       "missing_bar_sessions": 0,
       "zero_volume_sessions": 0,
-      "null_volume_sessions": 1,
+      "null_volume_sessions": 0,
       "non_trading_sessions": 0,
       "missing_pct_of_calendar": 0,
       "zero_volume_pct_of_calendar": 0,
@@ -5018,10 +4138,90 @@
       "flagged_15_zero_only": false
     },
     {
+      "symbol": "KMCDB",
+      "sector": "Microfinance",
+      "status": "active",
+      "bar_count_panel": 1153,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
       "symbol": "KPCL",
       "sector": "Hydro Power",
       "status": "active",
       "bar_count_panel": 1151,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "KSBBL",
+      "sector": "Development Banks",
+      "status": "active",
+      "bar_count_panel": 1152,
       "expected_sessions": 142,
       "present_bar_sessions": 142,
       "traded_sessions": 142,
@@ -5458,10 +4658,90 @@
       "flagged_15_zero_only": false
     },
     {
+      "symbol": "MERO",
+      "sector": "Microfinance",
+      "status": "active",
+      "bar_count_panel": 1152,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
       "symbol": "MFIL",
       "sector": "Finance",
       "status": "active",
       "bar_count_panel": 1152,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "MHCL",
+      "sector": "Hydro Power",
+      "status": "active",
+      "bar_count_panel": 843,
       "expected_sessions": 142,
       "present_bar_sessions": 142,
       "traded_sessions": 142,
@@ -5578,10 +4858,90 @@
       "flagged_15_zero_only": false
     },
     {
+      "symbol": "MKHC",
+      "sector": "Hydro Power",
+      "status": "active",
+      "bar_count_panel": 860,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
       "symbol": "MKHL",
       "sector": "Hydro Power",
       "status": "active",
       "bar_count_panel": 821,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "MKJC",
+      "sector": "Hydro Power",
+      "status": "active",
+      "bar_count_panel": 1151,
       "expected_sessions": 142,
       "present_bar_sessions": 142,
       "traded_sessions": 142,
@@ -5704,10 +5064,10 @@
       "bar_count_panel": 1148,
       "expected_sessions": 142,
       "present_bar_sessions": 142,
-      "traded_sessions": 141,
+      "traded_sessions": 142,
       "missing_bar_sessions": 0,
       "zero_volume_sessions": 0,
-      "null_volume_sessions": 1,
+      "null_volume_sessions": 0,
       "non_trading_sessions": 0,
       "missing_pct_of_calendar": 0,
       "zero_volume_pct_of_calendar": 0,
@@ -5782,6 +5142,46 @@
       "sector": "Finance",
       "status": "active",
       "bar_count_panel": 1151,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "MSLB",
+      "sector": "Microfinance",
+      "status": "active",
+      "bar_count_panel": 1144,
       "expected_sessions": 142,
       "present_bar_sessions": 142,
       "traded_sessions": 142,
@@ -5898,6 +5298,46 @@
       "flagged_15_zero_only": false
     },
     {
+      "symbol": "NADEP",
+      "sector": "Microfinance",
+      "status": "active",
+      "bar_count_panel": 923,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
       "symbol": "NBL",
       "sector": "Commercial Banks",
       "status": "active",
@@ -5938,7 +5378,87 @@
       "flagged_15_zero_only": false
     },
     {
+      "symbol": "NFS",
+      "sector": "Finance",
+      "status": "active",
+      "bar_count_panel": 1152,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
       "symbol": "NGPL",
+      "sector": "Hydro Power",
+      "status": "active",
+      "bar_count_panel": 1153,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "NHDL",
       "sector": "Hydro Power",
       "status": "active",
       "bar_count_panel": 1153,
@@ -6142,6 +5662,46 @@
       "sector": "Investment",
       "status": "active",
       "bar_count_panel": 1153,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "NIL",
+      "sector": "Non Life Insurance",
+      "status": "active",
+      "bar_count_panel": 1152,
       "expected_sessions": 142,
       "present_bar_sessions": 142,
       "traded_sessions": 142,
@@ -6578,6 +6138,86 @@
       "flagged_15_zero_only": false
     },
     {
+      "symbol": "NUBL",
+      "sector": "Microfinance",
+      "status": "active",
+      "bar_count_panel": 1152,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "NYADI",
+      "sector": "Hydro Power",
+      "status": "active",
+      "bar_count_panel": 1153,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
       "symbol": "PCBL",
       "sector": "Commercial Banks",
       "status": "active",
@@ -6782,6 +6422,46 @@
       "sector": "Non Life Insurance",
       "status": "active",
       "bar_count_panel": 1061,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "PROFL",
+      "sector": "Finance",
+      "status": "active",
+      "bar_count_panel": 1153,
       "expected_sessions": 142,
       "present_bar_sessions": 142,
       "traded_sessions": 142,
@@ -7858,10 +7538,90 @@
       "flagged_15_zero_only": false
     },
     {
+      "symbol": "SICL",
+      "sector": "Non Life Insurance",
+      "status": "active",
+      "bar_count_panel": 1153,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
       "symbol": "SIFC",
       "sector": "Finance",
       "status": "active",
       "bar_count_panel": 1152,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "SIKLES",
+      "sector": "Hydro Power",
+      "status": "active",
+      "bar_count_panel": 937,
       "expected_sessions": 142,
       "present_bar_sessions": 142,
       "traded_sessions": 142,
@@ -8102,6 +7862,46 @@
       "sector": "Microfinance",
       "status": "active",
       "bar_count_panel": 1106,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "SMATA",
+      "sector": "Microfinance",
+      "status": "active",
+      "bar_count_panel": 1151,
       "expected_sessions": 142,
       "present_bar_sessions": 142,
       "traded_sessions": 142,
@@ -8418,10 +8218,90 @@
       "flagged_15_zero_only": false
     },
     {
+      "symbol": "SPHL",
+      "sector": "Hydro Power",
+      "status": "active",
+      "bar_count_panel": 951,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
       "symbol": "SPIL",
       "sector": "Non Life Insurance",
       "status": "active",
       "bar_count_panel": 851,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "SPL",
+      "sector": "Hydro Power",
+      "status": "active",
+      "bar_count_panel": 869,
       "expected_sessions": 142,
       "present_bar_sessions": 142,
       "traded_sessions": 142,
@@ -8538,10 +8418,90 @@
       "flagged_15_zero_only": false
     },
     {
+      "symbol": "STC",
+      "sector": "Tradings",
+      "status": "active",
+      "bar_count_panel": 1152,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
       "symbol": "SWBBL",
       "sector": "Microfinance",
       "status": "active",
       "bar_count_panel": 1153,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "SWMF",
+      "sector": "Microfinance",
+      "status": "active",
+      "bar_count_panel": 1064,
       "expected_sessions": 142,
       "present_bar_sessions": 142,
       "traded_sessions": 142,
@@ -8902,6 +8862,46 @@
       "sector": "Microfinance",
       "status": "active",
       "bar_count_panel": 1144,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "VLBS",
+      "sector": "Microfinance",
+      "status": "active",
+      "bar_count_panel": 1132,
       "expected_sessions": 142,
       "present_bar_sessions": 142,
       "traded_sessions": 142,

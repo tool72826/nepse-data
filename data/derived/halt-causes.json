@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T05:35:35.309Z",
+  "generated_at": "2026-12-29T07:18:53.830Z",
   "description_only": true,
   "registered_in_trials_jsonl": false,
   "note": "Descriptive lookup only (not a hypothesis test). Do NOT infer a cause when no matching notice or corporate-action entry is found.",
@@ -13,14 +13,14 @@
       "2026-12-25.json",
       "2026-12-29.json"
     ],
-    "notices_total_raw_rows": 883,
-    "notices_unique_count": 437,
+    "notices_total_raw_rows": 884,
+    "notices_unique_count": 438,
     "notices_counts_by_source": {
       "sebon": 234,
-      "cdsc": 203
+      "cdsc": 204
     },
     "notices_counts_by_category": {
-      "other": 338,
+      "other": 339,
       "directive": 21,
       "circular": 55,
       "kyc": 22,
@@ -28,15 +28,15 @@
     },
     "notices_ad_date_range": {
       "min": "2015-01-04",
-      "max": "2026-12-18"
+      "max": "2026-12-29"
     },
     "notices_bs_or_non_ad_date_count": 0,
     "notices_null_date_count": 0,
     "corporate_actions_path": "data/calendar/corporate-actions.json",
     "corporate_actions_available": true,
     "corporate_actions_status": "AVAILABLE",
-    "corporate_actions_entry_count": 6195,
-    "corporate_actions_updated_at": "2026-12-29T05:31:19.943Z"
+    "corporate_actions_entry_count": 6196,
+    "corporate_actions_updated_at": "2026-12-29T06:02:11.686Z"
   },
   "symbols": [
     {
