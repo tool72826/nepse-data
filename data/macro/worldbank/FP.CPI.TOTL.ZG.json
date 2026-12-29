@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "dataset": "worldbank",
+  "indicator": "FP.CPI.TOTL.ZG",
+  "indicator_name": null,
+  "country": "NP",
+  "country_name": null,
+  "source_url": "https://api.worldbank.org/v2/country/NP/indicator/FP.CPI.TOTL.ZG?format=json&per_page=100",
+  "source_urls": [
+    "https://api.worldbank.org/v2/country/NP/indicator/FP.CPI.TOTL.ZG?format=json&per_page=100"
+  ],
+  "http_status": null,
+  "raw_sha256": null,
+  "fetched_at": "2026-12-29T06:03:53.551Z",
+  "last_updated": null,
+  "total_records": 0,
+  "non_null_count": 0,
+  "null_count": 0,
+  "min_year_non_null": null,
+  "max_year_non_null": null,
+  "latest_non_null": null,
+  "warnings": [],
+  "error": "This operation was aborted",
+  "observations": []
+}

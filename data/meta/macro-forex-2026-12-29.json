@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "dataset": "nrb_forex",
+  "run_date": "2026-12-29",
+  "fetched_at": "2026-12-29T06:03:53.551Z",
+  "from": "2020-01-01",
+  "to": "2026-12-29",
+  "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=1&per_page=100&from=2020-01-01&to=2026-12-29",
+  "source_urls": [
+    "https://www.nrb.org.np/api/forex/v1/rates?page=1&per_page=100&from=2020-01-01&to=2026-12-29"
+  ],
+  "http_status": null,
+  "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "row_count": 0,
+  "pages_fetched": 0,
+  "total_pages_reported_by_api": null,
+  "total_reported_by_api": null,
+  "written_new": 0,
+  "unchanged": 0,
+  "revisions_appended": 0,
+  "min_date": null,
+  "max_date": null,
+  "error": "NRB forex page 1 error: fetch failed",
+  "warnings": [],
+  "page_statuses": [
+    {
+      "page": 1,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=1&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": null,
+      "raw_sha256": null,
+      "row_count": 0,
+      "error": "fetch failed"
+    }
+  ]
+}

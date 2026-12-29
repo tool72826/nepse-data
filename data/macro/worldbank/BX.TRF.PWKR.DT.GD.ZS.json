@@ -1,0 +1,491 @@
+{
+  "schema_version": "1.0",
+  "dataset": "worldbank",
+  "indicator": "BX.TRF.PWKR.DT.GD.ZS",
+  "indicator_name": "Personal remittances, received (% of GDP)",
+  "country": "NP",
+  "country_name": "Nepal",
+  "source_url": "https://api.worldbank.org/v2/country/NP/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json&per_page=100",
+  "source_urls": [
+    "https://api.worldbank.org/v2/country/NP/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json&per_page=100"
+  ],
+  "http_status": 200,
+  "raw_sha256": "c4d057918002f0246baf2c07782712cce7a0314cfbf9f5316c5eef047f14f2b7",
+  "fetched_at": "2026-12-29T06:03:53.551Z",
+  "last_updated": "2026-12-16",
+  "total_records": 66,
+  "non_null_count": 33,
+  "null_count": 33,
+  "min_year_non_null": 1993,
+  "max_year_non_null": 2025,
+  "latest_non_null": {
+    "year": 2025,
+    "value": 32.3122082502615
+  },
+  "warnings": [],
+  "error": null,
+  "observations": [
+    {
+      "year": 1960,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1961,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1962,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1963,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1964,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1965,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1966,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1967,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1968,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1969,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1970,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1971,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1972,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1973,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1974,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1975,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1976,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1977,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1978,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1979,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1980,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1981,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1982,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1983,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1984,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1985,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1986,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1987,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1988,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1989,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1990,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1991,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1992,
+      "value": null,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1993,
+      "value": 1.4979366016325,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1994,
+      "value": 1.23238960951363,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1995,
+      "value": 1.29110017723861,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1996,
+      "value": 0.976652460897553,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1997,
+      "value": 1.00551241513623,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1998,
+      "value": 1.39006090699173,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 1999,
+      "value": 1.65809912429702,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2000,
+      "value": 2.02936064424625,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2001,
+      "value": 2.4468753962689,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2002,
+      "value": 11.2130196297909,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2003,
+      "value": 12.1803238824978,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2004,
+      "value": 11.3089899806632,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2005,
+      "value": 14.9051013655231,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2006,
+      "value": 16.0689646788639,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2007,
+      "value": 16.7918134796819,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2008,
+      "value": 21.7381039679629,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2009,
+      "value": 23.2076254422304,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2010,
+      "value": 21.6469852746313,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2011,
+      "value": 19.5463008559418,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2012,
+      "value": 22.0821265457679,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2013,
+      "value": 25.1947048897919,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2014,
+      "value": 25.9051136185799,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2015,
+      "value": 27.6260850017638,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2016,
+      "value": 26.9605652689539,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2017,
+      "value": 23.9135443394186,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2018,
+      "value": 25.0264204285433,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2019,
+      "value": 24.1163701264819,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2020,
+      "value": 24.2502461023192,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2021,
+      "value": 22.2775786274327,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2022,
+      "value": 22.853296719339,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2023,
+      "value": 26.2231139135394,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2024,
+      "value": 25.9924855623944,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    },
+    {
+      "year": 2025,
+      "value": 32.3122082502615,
+      "unit": null,
+      "obs_status": null,
+      "decimal": 1
+    }
+  ]
+}

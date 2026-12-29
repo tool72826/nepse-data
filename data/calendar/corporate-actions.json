@@ -1,6 +1,6 @@
 {
   "schema_version": "sharehub-corporate-actions-v1",
-  "updated_at": "2026-12-29T05:31:19.943Z",
+  "updated_at": "2026-12-29T06:02:11.686Z",
   "source_url": "https://sharehubnepal.com/data/api/v1/dividend?Page=1&Size=100",
   "source_urls": [
     "https://sharehubnepal.com/data/api/v1/dividend?Page=1&Size=100",
@@ -124,8 +124,8 @@
     "https://sharehubnepal.com/data/api/v1/announcement?Page=105&Size=100",
     "https://sharehubnepal.com/data/api/v1/announcement?Page=106&Size=100"
   ],
-  "raw_sha256": "742dd5ac1e42782e0f0599175d406ac04eb1195dd7af535704f1083ff167a43b",
-  "entry_count": 6195,
+  "raw_sha256": "e76b905170a766c155d2b2ddd0cf6b6630a1cb9207c6d9e060c0b13040bd56e9",
+  "entry_count": 6196,
   "warnings": [
     "Append-only ledger: existing entries are never overwritten or removed.",
     "date_basis is assigned per event_type (dividend_announcement -> \"published_date\"; book_closure, rights windows, lock_in_expiry -> \"event_date\"), except announcement rows falling back to announcementDate when eventDate is null use date_basis=\"announcement_date\".",
@@ -223,10 +223,10 @@
     ]
   },
   "last_run": {
-    "fetched_at": "2026-12-29T05:31:19.943Z",
-    "appended_total": 0,
+    "fetched_at": "2026-12-29T06:02:11.686Z",
+    "appended_total": 1,
     "date_basis_migrated": 0,
-    "dividend_pages_fetched": 1,
+    "dividend_pages_fetched": 2,
     "dividend_total_pages_reported_by_api": 17,
     "public_offering_pages_fetched": 1,
     "public_offering_total_pages_reported_by_api": 11,
@@ -237,15 +237,23 @@
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/dividend?Page=1&Size=100",
         "http_status": 200,
-        "raw_sha256": "2b84eb1727ff0092d136fae8112c631ca7b813202baffd9d672d9c77901a357a",
-        "extracted": 170,
+        "raw_sha256": "ebb759d7ac4272273b53420cf4500a40a23314c4d9bda8c0f71b08b63c545e90",
+        "extracted": 171,
+        "appended": 1,
+        "error": null
+      },
+      {
+        "source_url": "https://sharehubnepal.com/data/api/v1/dividend?Page=2&Size=100",
+        "http_status": 200,
+        "raw_sha256": "a14bebb75b9fd7e5b17b135b2539296b25e8c6bda32c262d1ac5163e6864c332",
+        "extracted": 177,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/public-offering?Page=1&Size=100",
         "http_status": 200,
-        "raw_sha256": "de279c72fa1c00cb0458bfd8480acecfea693e509f2906300833e0693323be3d",
+        "raw_sha256": "b90246accb81109671051c775a22a95c6692cacdf9d83418d1f7ad72a51abe30",
         "extracted": 11,
         "appended": 0,
         "error": null
@@ -253,7 +261,7 @@
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100",
         "http_status": 200,
-        "raw_sha256": "b8231656b05d8971c554535f74611c467c9e66a130d84ebab934921721c94d11",
+        "raw_sha256": "0dd83d7f26aefc41cc1d9b7f4f5267f3764a0b63af23fd7bb1f1dc4085426417",
         "extracted": 31,
         "appended": 0,
         "error": null
@@ -90654,6 +90662,22 @@
       "source_status": null,
       "title": "28th AGM Date Finalisation and Date of Share Book Closed-(NLO)",
       "attachment_url": null
+    },
+    {
+      "symbol": "SHEL",
+      "event_type": "book_closure",
+      "date": "2026-12-30",
+      "source_url": "https://sharehubnepal.com/data/api/v1/dividend?Page=1&Size=100",
+      "raw_sha256": "ebb759d7ac4272273b53420cf4500a40a23314c4d9bda8c0f71b08b63c545e90",
+      "fetched_at": "2026-12-29T06:02:11.686Z",
+      "date_basis": "event_date",
+      "announced_at": "2026-12-21",
+      "fiscal_year": "2082/2083",
+      "bonus_pct": 5,
+      "cash_pct": 0.25,
+      "total_pct": 5.25,
+      "status": "Open",
+      "source_status": "Open"
     }
   ]
 }
