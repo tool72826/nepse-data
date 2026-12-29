@@ -1,6 +1,6 @@
 {
   "schema_version": "sharehub-corporate-actions-v1",
-  "updated_at": "2026-12-28T20:48:52.960Z",
+  "updated_at": "2026-12-29T05:31:19.943Z",
   "source_url": "https://sharehubnepal.com/data/api/v1/dividend?Page=1&Size=100",
   "source_urls": [
     "https://sharehubnepal.com/data/api/v1/dividend?Page=1&Size=100",
@@ -124,691 +124,23 @@
     "https://sharehubnepal.com/data/api/v1/announcement?Page=105&Size=100",
     "https://sharehubnepal.com/data/api/v1/announcement?Page=106&Size=100"
   ],
-  "raw_sha256": "8e24d5c86088a10f4bf8cd3fe3ae7fd0c5c7ce73fb290a519e602ac2defd0ed0",
+  "raw_sha256": "742dd5ac1e42782e0f0599175d406ac04eb1195dd7af535704f1083ff167a43b",
   "entry_count": 6195,
   "warnings": [
     "Append-only ledger: existing entries are never overwritten or removed.",
     "date_basis is assigned per event_type (dividend_announcement -> \"published_date\"; book_closure, rights windows, lock_in_expiry -> \"event_date\"), except announcement rows falling back to announcementDate when eventDate is null use date_basis=\"announcement_date\".",
     "raw_sha256 on calendar entries is the SOURCE PAGE hash, not a per-entry hash.",
     "ShareHub announcement timestamps (time field) are unix MILLISECONDS when present.",
-    "Legacy 2026-12-24 announcement migration resolved 74/87 rows (date values untouched).",
     "Legacy 2026-12-24 announcement rows unresolved (13; left untouched): CHCL (dividend_announcement, 2026-12-14); SKBBL (dividend_announcement, 2026-12-13); PRIN (book_closure, 2026-12-11); SWBBL (dividend_announcement, 2026-12-11); MSHL (book_closure, 2026-12-11); SMPDA (book_closure, 2026-12-11); BNT (dividend_announcement, 2026-12-11); BNL (dividend_announcement, 2026-12-11); ACLBSL (book_closure, 2026-12-11); APHL (book_closure, 2026-12-11); LLBS (book_closure, 2026-12-11); DDBL (book_closure, 2026-12-10); BHPL (book_closure, 2026-12-10)",
     "Suspect rows with date === announced_at and date_basis=\"event_date\" (9 entries; NOT rewritten): NFCF (book_closure, 2025-08-08); SLK (book_closure, 2025-07-28); NFCF (book_closure, 2024-09-11); KSLY (book_closure, 2024-08-27); SLK (book_closure, 2024-07-30); NIBLSF (book_closure, 2023-07-27); NADDF (book_closure, 2022-11-01); NIBLSF (book_closure, 2022-08-25); NIBLSF (book_closure, 2021-07-29)",
     "Ambiguous status=\"NotAnnounced\" with bonus_pct > 0 or cash_pct > 0 (195 entries; surfaced without resolving): ADBL (dividend_announcement 2026-12-23: bonus_pct=0, cash_pct=5); CLI (dividend_announcement 2026-12-23: bonus_pct=3, cash_pct=8.5789); CIT (dividend_announcement 2026-12-23: bonus_pct=4, cash_pct=8.75); SNLI (dividend_announcement 2026-12-23: bonus_pct=0, cash_pct=10.5); ILI (dividend_announcement 2026-12-23: bonus_pct=0, cash_pct=10); PMLI (dividend_announcement 2026-12-23: bonus_pct=3, cash_pct=3); NEPSE (dividend_announcement 2026-12-23: bonus_pct=0, cash_pct=75); CDS (dividend_announcement 2026-12-23: bonus_pct=0, cash_pct=100); SRLI (dividend_announcement 2026-12-23: bonus_pct=0, cash_pct=8.8412); NTC (dividend_announcement 2026-12-22: bonus_pct=0, cash_pct=32); HATHY (dividend_announcement 2026-12-22: bonus_pct=7.6, cash_pct=0.4); SHEL (dividend_announcement 2026-12-21: bonus_pct=5, cash_pct=0.25); RFPL (dividend_announcement 2026-12-21: bonus_pct=10, cash_pct=0.53); NBL (dividend_announcement 2026-12-20: bonus_pct=2, cash_pct=4.7); NUBL (dividend_announcement 2026-12-16: bonus_pct=0, cash_pct=3.15); SLBBL (dividend_announcement 2026-12-16: bonus_pct=14.25, cash_pct=0.75); KHSL (dividend_announcement 2026-12-16: bonus_pct=15.4401, cash_pct=9.5599); SKBBL (dividend_announcement 2026-12-14: bonus_pct=7, cash_pct=5); PCBL (dividend_announcement 2026-12-14: bonus_pct=4, cash_pct=0.2105); SIFC (dividend_announcement 2026-12-08: bonus_pct=0, cash_pct=4); SWMF (dividend_announcement 2026-12-07: bonus_pct=4.75, cash_pct=0.25); NMBCAP (dividend_announcement 2026-11-27: bonus_pct=0, cash_pct=20); SMH (dividend_announcement 2026-11-13: bonus_pct=14, cash_pct=4.421); SMCL (dividend_announcement 2026-11-13: bonus_pct=5, cash_pct=5.5263); SUL (dividend_announcement 2026-10-14: bonus_pct=0, cash_pct=7.5); HBLCL (dividend_announcement 2026-10-14: bonus_pct=0, cash_pct=15); NIMBAC (dividend_announcement 2026-10-14: bonus_pct=0, cash_pct=20); KBC (dividend_announcement 2026-10-13: bonus_pct=0, cash_pct=10.5); NCHL (dividend_announcement 2026-09-28: bonus_pct=15, cash_pct=0.7895); CPPL (dividend_announcement 2026-09-23: bonus_pct=4, cash_pct=16); MSHL (dividend_announcement 2026-09-22: bonus_pct=15, cash_pct=0.789); SHEPCL (dividend_announcement 2026-09-21: bonus_pct=0, cash_pct=3.1579); NSML (dividend_announcement 2026-09-21: bonus_pct=0, cash_pct=3.75); NIL (dividend_announcement 2026-12-25: bonus_pct=2, cash_pct=10.63); NHAEL (dividend_announcement 2026-12-21: bonus_pct=10, cash_pct=5); ICRA (dividend_announcement 2026-09-16: bonus_pct=0, cash_pct=62.5); TEAM (dividend_announcement 2026-09-14: bonus_pct=3, cash_pct=2); SIDCL (dividend_announcement 2026-09-11: bonus_pct=0, cash_pct=30); ASICL (dividend_announcement 2026-09-11: bonus_pct=0, cash_pct=7.5); UMRH (dividend_announcement 2026-09-11: bonus_pct=5, cash_pct=0.2632); NABILPNP (dividend_announcement 2026-09-09: bonus_pct=0, cash_pct=8); GBIMEL (dividend_announcement 2026-09-09: bonus_pct=15, cash_pct=10); IME (dividend_announcement 2026-09-09: bonus_pct=0, cash_pct=20); MUKTINATHCAP (dividend_announcement 2026-09-03: bonus_pct=0, cash_pct=5); HSLTD (dividend_announcement 2026-08-27: bonus_pct=13, cash_pct=2.7894); VHPL (dividend_announcement 2026-08-24: bonus_pct=0, cash_pct=15); MCL (dividend_announcement 2026-08-17: bonus_pct=0, cash_pct=7); NICACL (dividend_announcement 2026-08-12: bonus_pct=0, cash_pct=50); SHLTD (dividend_announcement 2026-08-08: bonus_pct=0, cash_pct=2.5); SAPSU (dividend_announcement 2026-08-03: bonus_pct=0, cash_pct=5); RKDHL (dividend_announcement 2026-06-19: bonus_pct=0, cash_pct=5); MANDU (dividend_announcement 2026-06-02: bonus_pct=10, cash_pct=0.5263); CIGL (dividend_announcement 2026-03-22: bonus_pct=0, cash_pct=4); PHLTD (dividend_announcement 2026-03-19: bonus_pct=2.6316, cash_pct=50); UNIGLOBE (dividend_announcement 2026-03-19: bonus_pct=0.2632, cash_pct=5); HIGHLAND (dividend_announcement 2026-01-21: bonus_pct=25, cash_pct=1.3158); NHAEL (dividend_announcement 2025-12-23: bonus_pct=10, cash_pct=0.53); CYCL (dividend_announcement 2025-12-21: bonus_pct=12.76, cash_pct=0.67); BFIINL (dividend_announcement 2025-12-19: bonus_pct=0, cash_pct=14.7368); CDS (dividend_announcement 2025-12-19: bonus_pct=0, cash_pct=100); SEEL (dividend_announcement 2025-12-11: bonus_pct=0, cash_pct=3.1579); BIGIL (dividend_announcement 2025-12-01: bonus_pct=6, cash_pct=0.316); NCHL (dividend_announcement 2025-11-27: bonus_pct=15, cash_pct=0.789); KBC (dividend_announcement 2025-11-02: bonus_pct=0, cash_pct=10.5263); ICRA (dividend_announcement 2025-10-28: bonus_pct=0, cash_pct=47.3114); FONEPAY (dividend_announcement 2025-10-26: bonus_pct=0, cash_pct=19); PLO (dividend_announcement 2025-10-16: bonus_pct=0, cash_pct=10.526); CEL (dividend_announcement 2025-10-09: bonus_pct=25, cash_pct=10); RBBMBL (dividend_announcement 2025-09-26: bonus_pct=0, cash_pct=20); SNCL (dividend_announcement 2025-09-25: bonus_pct=0, cash_pct=9); SANCAP (dividend_announcement 2025-09-25: bonus_pct=0, cash_pct=12); SHLTD (dividend_announcement 2025-09-24: bonus_pct=0, cash_pct=2.5); TIME (dividend_announcement 2025-09-23: bonus_pct=14.5479, cash_pct=0); NSMBL (dividend_announcement 2025-09-23: bonus_pct=0, cash_pct=25); AHPC (dividend_announcement 2025-09-18: bonus_pct=8, cash_pct=0.421); GBIMEL (dividend_announcement 2025-09-07: bonus_pct=0, cash_pct=20); JCL (dividend_announcement 2025-09-05: bonus_pct=0, cash_pct=7); PRABHU (dividend_announcement 2025-09-05: bonus_pct=4, cash_pct=8.6316); MUKTINATHCAP (dividend_announcement 2025-09-05: bonus_pct=0, cash_pct=9); SIDCL (dividend_announcement 2025-09-04: bonus_pct=0, cash_pct=30); MSHL (dividend_announcement 2025-08-28: bonus_pct=15, cash_pct=0.789); VHPL (dividend_announcement 2025-08-21: bonus_pct=0, cash_pct=10); KCL (dividend_announcement 2025-08-15: bonus_pct=0, cash_pct=17); SIKLES (dividend_announcement 2025-08-11: bonus_pct=15, cash_pct=0.789); SLTD (dividend_announcement 2025-07-29: bonus_pct=0, cash_pct=5.754); NOCL (dividend_announcement 2025-03-21: bonus_pct=0, cash_pct=10); HIFL (dividend_announcement 2025-01-09: bonus_pct=5, cash_pct=5.5263); NEPSE (dividend_announcement 2024-12-23: bonus_pct=0, cash_pct=75); KHSL (dividend_announcement 2024-12-23: bonus_pct=0, cash_pct=20); NCHL (dividend_announcement 2024-12-22: bonus_pct=19, cash_pct=1); CDS (dividend_announcement 2024-12-22: bonus_pct=0, cash_pct=100); NRNDFL (dividend_announcement 2024-12-19: bonus_pct=0, cash_pct=4); CEL (dividend_announcement 2024-12-18: bonus_pct=8.5, cash_pct=0); NATBIL (dividend_announcement 2024-12-02: bonus_pct=0, cash_pct=5.26); NIMBAC (dividend_announcement 2024-11-29: bonus_pct=0, cash_pct=25); LCL (dividend_announcement 2024-11-28: bonus_pct=3.15, cash_pct=0); EVL (dividend_announcement 2024-11-28: bonus_pct=0, cash_pct=10); LHL (dividend_announcement 2024-11-28: bonus_pct=5.25, cash_pct=0); AADHYANTA (dividend_announcement 2024-11-26: bonus_pct=0, cash_pct=3.75); UMRH (dividend_announcement 2024-11-22: bonus_pct=4, cash_pct=0.211); KBC (dividend_announcement 2024-11-22: bonus_pct=0, cash_pct=15.7895); ICRA (dividend_announcement 2024-10-25: bonus_pct=0, cash_pct=57.3961); PRABHU (dividend_announcement 2024-10-23: bonus_pct=0, cash_pct=7.3684); CARE (dividend_announcement 2024-10-23: bonus_pct=0, cash_pct=60); SSUL (dividend_announcement 2024-10-22: bonus_pct=0, cash_pct=11); HBLCL (dividend_announcement 2024-10-22: bonus_pct=0, cash_pct=7); RSDC (dividend_announcement 2024-10-18: bonus_pct=9.5, cash_pct=0.5); SANCAP (dividend_announcement 2024-10-18: bonus_pct=0, cash_pct=12); NMBCAP (dividend_announcement 2024-10-16: bonus_pct=0, cash_pct=17); CCAIL (dividend_announcement 2024-10-06: bonus_pct=5, cash_pct=0.2632); MARUTI (dividend_announcement 2024-10-04: bonus_pct=0, cash_pct=4); SHLTD (dividend_announcement 2024-09-23: bonus_pct=0, cash_pct=2.5); NSDL (dividend_announcement 2024-09-13: bonus_pct=0, cash_pct=8); SIDCL (dividend_announcement 2024-09-12: bonus_pct=0, cash_pct=25); RBBMBL (dividend_announcement 2024-09-11: bonus_pct=0, cash_pct=18); BFIINL (dividend_announcement 2024-09-08: bonus_pct=0, cash_pct=14.74); MUKTINATHCAP (dividend_announcement 2024-09-06: bonus_pct=0, cash_pct=7.5); PLO (dividend_announcement 2024-09-04: bonus_pct=0, cash_pct=10.526); NICACL (dividend_announcement 2024-08-01: bonus_pct=0, cash_pct=52.53); NHAEL (dividend_announcement 2024-06-30: bonus_pct=10, cash_pct=10.53); AICL (dividend_announcement 2024-05-30: bonus_pct=0, cash_pct=10); YETIBL (dividend_announcement 2024-01-14: bonus_pct=100, cash_pct=100); MMFDB (dividend_announcement 2024-01-01: bonus_pct=0, cash_pct=6.23); NMBCAP (dividend_announcement 2023-12-26: bonus_pct=0, cash_pct=17); LAXMI (dividend_announcement 2023-12-26: bonus_pct=14.25, cash_pct=5.26); NEPSE (dividend_announcement 2023-12-24: bonus_pct=0, cash_pct=64); CDS (dividend_announcement 2023-12-22: bonus_pct=0, cash_pct=100); NPEL (dividend_announcement 2023-12-22: bonus_pct=0, cash_pct=5.263); JSML (dividend_announcement 2023-12-22: bonus_pct=17.4578, cash_pct=0.9188); NIMBAC (dividend_announcement 2023-12-19: bonus_pct=0, cash_pct=25); KSKL (dividend_announcement 2023-12-17: bonus_pct=0, cash_pct=20); NRNDFL (dividend_announcement 2023-12-17: bonus_pct=0, cash_pct=5); SSL (dividend_announcement 2023-12-15: bonus_pct=100, cash_pct=5.2632); SMATA (dividend_announcement 2023-12-11: bonus_pct=5.4222, cash_pct=0.2854); CEL (dividend_announcement 2023-12-05: bonus_pct=10, cash_pct=0); KBC (dividend_announcement 2023-12-04: bonus_pct=0, cash_pct=5); PTCNL (dividend_announcement 2023-11-21: bonus_pct=0, cash_pct=18); NCHL (dividend_announcement 2023-11-17: bonus_pct=28.5, cash_pct=1.5); CARE (dividend_announcement 2023-11-10: bonus_pct=0, cash_pct=80); NFML (dividend_announcement 2023-11-10: bonus_pct=0, cash_pct=4.21); DLBS (dividend_announcement 2023-11-10: bonus_pct=14.25, cash_pct=0.75); CCAIL (dividend_announcement 2023-10-20: bonus_pct=4, cash_pct=0.2105); AELTD (dividend_announcement 2023-10-20: bonus_pct=7.5, cash_pct=0); SANVI (dividend_announcement 2023-10-18: bonus_pct=0, cash_pct=5.25); NEPS (dividend_announcement 2023-10-18: bonus_pct=20, cash_pct=1.053); NICBF (dividend_announcement 2023-10-16: bonus_pct=0, cash_pct=10); MARUTI (dividend_announcement 2023-10-16: bonus_pct=0, cash_pct=10); NIIFL (dividend_announcement 2023-10-09: bonus_pct=0, cash_pct=1.0526); GIBF1 (dividend_announcement 2023-10-03: bonus_pct=0, cash_pct=5); NBF2 (dividend_announcement 2023-09-29: bonus_pct=0, cash_pct=9.6); RBBMBL (dividend_announcement 2023-09-25: bonus_pct=0, cash_pct=13.16); NMB50 (dividend_announcement 2023-09-19: bonus_pct=0, cash_pct=15); ICRA (dividend_announcement 2023-09-19: bonus_pct=0, cash_pct=59.1); UNLB (dividend_announcement 2023-09-17: bonus_pct=19, cash_pct=1); PRABHU (dividend_announcement 2023-09-15: bonus_pct=0, cash_pct=6.31); CBIL (dividend_announcement 2023-09-14: bonus_pct=0, cash_pct=12); PSF (dividend_announcement 2023-09-12: bonus_pct=0, cash_pct=9.5); SUCL (dividend_announcement 2023-09-06: bonus_pct=0, cash_pct=30); CMF2 (dividend_announcement 2023-08-27: bonus_pct=0, cash_pct=8); SIGS2 (dividend_announcement 2023-08-18: bonus_pct=0, cash_pct=6.5); KCL (dividend_announcement 2023-08-14: bonus_pct=0, cash_pct=15); SFMF (dividend_announcement 2023-08-11: bonus_pct=0, cash_pct=16); KEF (dividend_announcement 2023-08-11: bonus_pct=0, cash_pct=10); KDBY (dividend_announcement 2023-08-11: bonus_pct=0, cash_pct=6); LUK (dividend_announcement 2023-07-30: bonus_pct=0, cash_pct=9.5); NICACL (dividend_announcement 2023-07-26: bonus_pct=0, cash_pct=46); GRDBL (dividend_announcement 2023-04-10: bonus_pct=3.8, cash_pct=0.2); GLICL (dividend_announcement 2023-03-26: bonus_pct=13.2712, cash_pct=0); SMFDB (dividend_announcement 2023-02-28: bonus_pct=13.5628, cash_pct=0.7138); ADLB (dividend_announcement 2023-02-02: bonus_pct=20, cash_pct=1.05); NSLB (dividend_announcement 2023-01-16: bonus_pct=19, cash_pct=1); PICL (dividend_announcement 2023-01-03: bonus_pct=3.325, cash_pct=0.175); NIBPO (dividend_announcement 2023-01-02: bonus_pct=4, cash_pct=7); LGIL (dividend_announcement 2022-12-29: bonus_pct=6.99, cash_pct=0.3679); ULI (dividend_announcement 2022-12-28: bonus_pct=8.97, cash_pct=0); AKBSL (dividend_announcement 2022-12-26: bonus_pct=30, cash_pct=1.58); NEPSE (dividend_announcement 2022-12-22: bonus_pct=0, cash_pct=100); CDS (dividend_announcement 2022-12-22: bonus_pct=0, cash_pct=100); SIC (dividend_announcement 2022-12-21: bonus_pct=12.4, cash_pct=0.6579); CBL (dividend_announcement 2022-12-20: bonus_pct=5, cash_pct=0.26); HATHY (dividend_announcement 2022-12-19: bonus_pct=0, cash_pct=10); RMDC (dividend_announcement 2022-12-06: bonus_pct=26, cash_pct=1.3684); CCBL (dividend_announcement 2022-12-01: bonus_pct=4.75, cash_pct=0.25); HATHY (dividend_announcement 2021-12-19: bonus_pct=25, cash_pct=30); KMCDB (dividend_announcement 2020-01-03: bonus_pct=12, cash_pct=0.63); NABILP (dividend_announcement 2019-02-16: bonus_pct=12, cash_pct=22); UNL (dividend_announcement 2018-09-29: bonus_pct=0, cash_pct=700); MPFL (dividend_announcement 2015-03-18: bonus_pct=12, cash_pct=0); NBBU (dividend_announcement 2014-01-30: bonus_pct=40, cash_pct=0); MPFL (dividend_announcement 2013-03-18: bonus_pct=0, cash_pct=10); SADBL (dividend_announcement 2012-11-29: bonus_pct=0, cash_pct=11); NBBU (dividend_announcement 2012-01-30: bonus_pct=0, cash_pct=10); MFIL (dividend_announcement 2011-12-18: bonus_pct=12.5, cash_pct=0); SHL (dividend_announcement 2011-11-25: bonus_pct=20, cash_pct=32.63); NLICL (dividend_announcement 2026-12-28: bonus_pct=14, cash_pct=0.7368)"
   ],
   "legacy_migration": {
     "target_description": "Legacy 2026-12-24 announcement?Page=1..3 rows lacking announced_at",
-    "total_targeted": 87,
-    "resolved_count": 74,
+    "total_targeted": 13,
+    "resolved_count": 0,
     "unresolved_count": 13,
-    "resolved_rows": [
-      {
-        "symbol": "SMATA",
-        "event_type": "book_closure",
-        "date": "2026-12-23",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-23",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "SMH",
-        "event_type": "book_closure",
-        "date": "2026-12-23",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-23",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "JFL",
-        "event_type": "book_closure",
-        "date": "2026-12-23",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-23",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "SINDU",
-        "event_type": "book_closure",
-        "date": "2026-12-23",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-23",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "CIT",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-23",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-23",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "ADBL",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-23",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-23",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "MPFL",
-        "event_type": "book_closure",
-        "date": "2026-12-23",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-23",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "MNBBL",
-        "event_type": "book_closure",
-        "date": "2026-12-23",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-23",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "HEI",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-22",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-22",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "CLI",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-22",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-22",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "CITY",
-        "event_type": "book_closure",
-        "date": "2026-12-22",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-22",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "SNLI",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-22",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-22",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "SRLI",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-22",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-22",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "SAHAS",
-        "event_type": "book_closure",
-        "date": "2026-12-22",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-22",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "PMLI",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-22",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-22",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "EDBL",
-        "event_type": "book_closure",
-        "date": "2026-12-22",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-22",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "ILI",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-22",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-22",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "RLFL",
-        "event_type": "book_closure",
-        "date": "2026-12-22",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-22",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "USHEC",
-        "event_type": "book_closure",
-        "date": "2026-12-22",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-22",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "NIMB",
-        "event_type": "book_closure",
-        "date": "2026-12-22",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-22",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "USHEC",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-22",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-22",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "GBIME",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-22",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-22",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "KDL",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-22",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-22",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "BHDC",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-22",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-22",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "SNORL",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-22",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-22",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "HATHY",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-22",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-22",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "SWMF",
-        "event_type": "book_closure",
-        "date": "2026-12-22",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-22",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "NTC",
-        "event_type": "book_closure",
-        "date": "2026-12-21",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-21",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "NTC",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-21",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-21",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "PCBL",
-        "event_type": "book_closure",
-        "date": "2026-12-21",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-21",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "SAHAS",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-21",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-21",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "TRH",
-        "event_type": "book_closure",
-        "date": "2026-12-21",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-21",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "NFS",
-        "event_type": "book_closure",
-        "date": "2026-12-21",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-21",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "SAGAR",
-        "event_type": "book_closure",
-        "date": "2026-12-21",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-21",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100"
-      },
-      {
-        "symbol": "MATRI",
-        "event_type": "book_closure",
-        "date": "2026-12-21",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-21",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "RHPL",
-        "event_type": "book_closure",
-        "date": "2026-12-21",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-21",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "MATRI",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-21",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-21",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "NBL",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-20",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-20",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "DLBS",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-20",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-20",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "SYPNL",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-20",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-20",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "SYPNL",
-        "event_type": "book_closure",
-        "date": "2026-12-20",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-20",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "JHAPA",
-        "event_type": "book_closure",
-        "date": "2026-12-20",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-20",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "SAGAR",
-        "event_type": "book_closure",
-        "date": "2026-12-20",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-20",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "GUFL",
-        "event_type": "book_closure",
-        "date": "2026-12-19",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-19",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "KMCDB",
-        "event_type": "book_closure",
-        "date": "2026-12-19",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-19",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "UNHPL",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-18",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-18",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "UNHPL",
-        "event_type": "book_closure",
-        "date": "2026-12-18",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-18",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "GMFIL",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-18",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-18",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "ENL",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-18",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-18",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "MERO",
-        "event_type": "book_closure",
-        "date": "2026-12-18",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-18",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "SMATA",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-18",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-18",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "GMFBS",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-18",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-18",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "SWBBL",
-        "event_type": "book_closure",
-        "date": "2026-12-17",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-17",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "LBBL",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-17",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-17",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "BNL",
-        "event_type": "book_closure",
-        "date": "2026-12-17",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-17",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "BNT",
-        "event_type": "book_closure",
-        "date": "2026-12-17",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-17",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "EBL",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-17",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-17",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "EDBL",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-17",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-17",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "MEPDL",
-        "event_type": "book_closure",
-        "date": "2026-12-16",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-16",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "MEPDL",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-16",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-16",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "MHL",
-        "event_type": "book_closure",
-        "date": "2026-12-16",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-16",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "NGPL",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-16",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-16",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "IHL",
-        "event_type": "book_closure",
-        "date": "2026-12-16",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-16",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100"
-      },
-      {
-        "symbol": "TRH",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-16",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-16",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
-      },
-      {
-        "symbol": "SLBBL",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-16",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-16",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
-      },
-      {
-        "symbol": "ALBSL",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-15",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-15",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
-      },
-      {
-        "symbol": "NUBL",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-15",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-15",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
-      },
-      {
-        "symbol": "NIMB",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-15",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-15",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
-      },
-      {
-        "symbol": "SAIL",
-        "event_type": "book_closure",
-        "date": "2026-12-15",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-15",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
-      },
-      {
-        "symbol": "NHDL",
-        "event_type": "book_closure",
-        "date": "2026-12-15",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-15",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
-      },
-      {
-        "symbol": "UPCL",
-        "event_type": "book_closure",
-        "date": "2026-12-15",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-15",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
-      },
-      {
-        "symbol": "JBBL",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-15",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-15",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
-      },
-      {
-        "symbol": "DORDI",
-        "event_type": "book_closure",
-        "date": "2026-12-14",
-        "old_date_basis": "event_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-14",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
-      },
-      {
-        "symbol": "PCBL",
-        "event_type": "dividend_announcement",
-        "date": "2026-12-14",
-        "old_date_basis": "published_date",
-        "new_date_basis": "announcement_date",
-        "announced_at": "2026-12-14",
-        "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100"
-      }
-    ],
+    "resolved_rows": [],
     "unresolved_rows": [
       {
         "symbol": "CHCL",
@@ -891,229 +223,133 @@
     ]
   },
   "last_run": {
-    "fetched_at": "2026-12-28T20:48:52.960Z",
-    "appended_total": 1700,
+    "fetched_at": "2026-12-29T05:31:19.943Z",
+    "appended_total": 0,
     "date_basis_migrated": 0,
-    "dividend_pages_fetched": 2,
+    "dividend_pages_fetched": 1,
     "dividend_total_pages_reported_by_api": 17,
-    "public_offering_pages_fetched": 12,
+    "public_offering_pages_fetched": 1,
     "public_offering_total_pages_reported_by_api": 11,
     "announcement_pages_fetched": 106,
     "announcement_total_pages_reported_by_api": 105,
-    "announcement_date_fallback_count": 1696,
+    "announcement_date_fallback_count": 0,
     "sources": [
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/dividend?Page=1&Size=100",
         "http_status": 200,
         "raw_sha256": "2b84eb1727ff0092d136fae8112c631ca7b813202baffd9d672d9c77901a357a",
         "extracted": 170,
-        "appended": 4,
-        "error": null
-      },
-      {
-        "source_url": "https://sharehubnepal.com/data/api/v1/dividend?Page=2&Size=100",
-        "http_status": 200,
-        "raw_sha256": "a14bebb75b9fd7e5b17b135b2539296b25e8c6bda32c262d1ac5163e6864c332",
-        "extracted": 177,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/public-offering?Page=1&Size=100",
         "http_status": 200,
-        "raw_sha256": "665c14018834969d79717825126158e9b69161dc99d3c8e31f17182d28daacfd",
+        "raw_sha256": "de279c72fa1c00cb0458bfd8480acecfea693e509f2906300833e0693323be3d",
         "extracted": 11,
-        "appended": 0,
-        "error": null
-      },
-      {
-        "source_url": "https://sharehubnepal.com/data/api/v1/public-offering?Page=2&Size=100",
-        "http_status": 200,
-        "raw_sha256": "faaadd31f4ead29ed1579c20b4c3de158bc9ad866fc85cd40bbea13d886d82f3",
-        "extracted": 45,
-        "appended": 0,
-        "error": null
-      },
-      {
-        "source_url": "https://sharehubnepal.com/data/api/v1/public-offering?Page=3&Size=100",
-        "http_status": 200,
-        "raw_sha256": "2a92a64d02fff5e14a1f02f7f93fa5ae73fe7b057d5cc1fa6084f2e962d97f88",
-        "extracted": 63,
-        "appended": 0,
-        "error": null
-      },
-      {
-        "source_url": "https://sharehubnepal.com/data/api/v1/public-offering?Page=4&Size=100",
-        "http_status": 200,
-        "raw_sha256": "f4135ca2b12eba43e5c5a2759b04eb71f3a43c075af8336e5ce2f444b69c447f",
-        "extracted": 6,
-        "appended": 0,
-        "error": null
-      },
-      {
-        "source_url": "https://sharehubnepal.com/data/api/v1/public-offering?Page=5&Size=100",
-        "http_status": 200,
-        "raw_sha256": "7117e00875bc962be03254b4b69a733407e7e0f09504856b830ddf2b76e6efe2",
-        "extracted": 39,
-        "appended": 0,
-        "error": null
-      },
-      {
-        "source_url": "https://sharehubnepal.com/data/api/v1/public-offering?Page=6&Size=100",
-        "http_status": 200,
-        "raw_sha256": "83e2e99f509c909a4e990b9e71a434fa00322bd2c6df4a7370fa882b515831a2",
-        "extracted": 65,
-        "appended": 0,
-        "error": null
-      },
-      {
-        "source_url": "https://sharehubnepal.com/data/api/v1/public-offering?Page=7&Size=100",
-        "http_status": 200,
-        "raw_sha256": "cd4bbc58fcd2db6504f1a9044a70e80af38fc240616888ec3f121df23b51622a",
-        "extracted": 108,
-        "appended": 0,
-        "error": null
-      },
-      {
-        "source_url": "https://sharehubnepal.com/data/api/v1/public-offering?Page=8&Size=100",
-        "http_status": 200,
-        "raw_sha256": "202f83a1ffe16a4ae352731325264844990b5857d7a69f96f7c75b6ad5ab6ef9",
-        "extracted": 222,
-        "appended": 0,
-        "error": null
-      },
-      {
-        "source_url": "https://sharehubnepal.com/data/api/v1/public-offering?Page=9&Size=100",
-        "http_status": 200,
-        "raw_sha256": "9b3d07e2e74087aae75b4c03346896998dbb1d1c763d6477be5029602e45b5e9",
-        "extracted": 201,
-        "appended": 0,
-        "error": null
-      },
-      {
-        "source_url": "https://sharehubnepal.com/data/api/v1/public-offering?Page=10&Size=100",
-        "http_status": 200,
-        "raw_sha256": "042061cfe0889783f7955bcd49fc34511f9cb8561ede3fb1b76ff90849af80ce",
-        "extracted": 153,
-        "appended": 0,
-        "error": null
-      },
-      {
-        "source_url": "https://sharehubnepal.com/data/api/v1/public-offering?Page=11&Size=100",
-        "http_status": 200,
-        "raw_sha256": "e19f551912ef3ea8ee39c7de74c6e2b4cf1af12a151e3e91355527bf1a34e86e",
-        "extracted": 36,
-        "appended": 0,
-        "error": null
-      },
-      {
-        "source_url": "https://sharehubnepal.com/data/api/v1/public-offering?Page=12&Size=100",
-        "http_status": 200,
-        "raw_sha256": "f035e0b5b87986df460a7bca58d14cd4fc3dbcc1e888dcf7f826c5fca4ba349c",
-        "extracted": 0,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100",
         "http_status": 200,
-        "raw_sha256": "19cbb3cd920d39cc419bdbd34885dfd47c852e6fd27191e9c1d60a4d855261b9",
-        "extracted": 38,
-        "appended": 16,
+        "raw_sha256": "b8231656b05d8971c554535f74611c467c9e66a130d84ebab934921721c94d11",
+        "extracted": 31,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=2&Size=100",
         "http_status": 200,
-        "raw_sha256": "526f6569f0fcd69cecdbc4ade9d3b5b317d52420e2e350fb28e5e009d99a9cc1",
-        "extracted": 31,
+        "raw_sha256": "7d6d8045973dfc8fdda24a83307bfd8ad3eed149ad0eeb2edb2de3b3cf27d466",
+        "extracted": 32,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=3&Size=100",
         "http_status": 200,
-        "raw_sha256": "1e51a8fe5fb4ae40c78d147757281e3018411fd4c404a5d9fa0c5ea6f7784555",
-        "extracted": 25,
+        "raw_sha256": "445974340c91a1de3882b9588a00940f3788b5d2b4625b35a0d0f4e6c77b0495",
+        "extracted": 30,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=4&Size=100",
         "http_status": 200,
-        "raw_sha256": "2cee3bd03662affe6499ef0eb731f2334d09e42f13035a38dea09b832a6a5b39",
-        "extracted": 29,
+        "raw_sha256": "da75887d9d61db995101ea1643c83423710069165188fc8b907ef60c23414c85",
+        "extracted": 24,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=5&Size=100",
         "http_status": 200,
-        "raw_sha256": "1d291171066b89145f6fd79ea581942dae3691fd148bca4522bff8a6ce2b2d1d",
-        "extracted": 26,
+        "raw_sha256": "4f8374ba5806d53e7a09144b2cb23421c3c80c5aa0d41ade70457a59fd03277f",
+        "extracted": 24,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=6&Size=100",
         "http_status": 200,
-        "raw_sha256": "871b8dad6334b2fcfc7a4ab99051c2b9d92dcf5ee34b451b61e559359ac68b9d",
-        "extracted": 31,
+        "raw_sha256": "2e99af6b7675c26e4ef1b22a49e505126c2085dfaa526997e1d42ab11f8dc321",
+        "extracted": 37,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=7&Size=100",
         "http_status": 200,
-        "raw_sha256": "b7b13a669009ba4ba165cd20889c0f86fa30bcaaa3de04f6b9786ed172d9abb8",
-        "extracted": 26,
+        "raw_sha256": "44ba3af2af01be82fac2a944597d9ec294206cc93a01777307507ed0850dcb47",
+        "extracted": 25,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=8&Size=100",
         "http_status": 200,
-        "raw_sha256": "2dcdd9f7f775bcb9b67a92f8b084d760f2c89b841796e56d72302dfac40a6ae1",
-        "extracted": 18,
+        "raw_sha256": "fe186117ba8be06e1a55dd2ed061c5c45291302be90dc8ebad7d6cdd61e7047b",
+        "extracted": 19,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=9&Size=100",
         "http_status": 200,
-        "raw_sha256": "423a8dae43e0e63661fce516fbe7c1e9f9b9fd67458c98896223e8f390f09fe4",
-        "extracted": 30,
+        "raw_sha256": "73673d4b46068c0986e15663a7c391125424efb8463b7bcb87b17a1de8153a06",
+        "extracted": 24,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=10&Size=100",
         "http_status": 200,
-        "raw_sha256": "6eb3c3fe6e6952a72198524377955209d5a7850c204d057b61d78ef46d2cf2ab",
-        "extracted": 32,
+        "raw_sha256": "a999996ec53379e12c75523ec1cdb101ae0818a8ba78c50cb22978e3123c598a",
+        "extracted": 35,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=11&Size=100",
         "http_status": 200,
-        "raw_sha256": "e895b9d5026e5a3425ce4adf05ac942d262c573a70e5f0665e71bf8ee38f81b7",
-        "extracted": 29,
+        "raw_sha256": "b2b80ed1e2c98f98c18aa2e07ce6c5eb07bb1ebb1e5119f310947a9048df14cf",
+        "extracted": 30,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=12&Size=100",
         "http_status": 200,
-        "raw_sha256": "04c03b6a3f0e1efe985fc1fc5e846525b70f93a24f096b4a4727c31a3101ba13",
-        "extracted": 35,
+        "raw_sha256": "30a6b76f1e4bea2cb7a37cb4c592aa4fb9569b87898a6b497bdd499bcb791e2a",
+        "extracted": 38,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=13&Size=100",
         "http_status": 200,
-        "raw_sha256": "8dbd2a9616323ec411a1ff6d7cc55b97528f6f73405dd9ef618655e0ac931dc6",
+        "raw_sha256": "48d78f6512ba47476c497b9f026a23583488936b5118761d0d30aaaa9ba979ae",
         "extracted": 9,
         "appended": 0,
         "error": null
@@ -1121,743 +357,743 @@
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=14&Size=100",
         "http_status": 200,
-        "raw_sha256": "d20485738e9d361d06d2420bf53f65a692817063d70bb307b0ec7f9136584ce5",
-        "extracted": 16,
+        "raw_sha256": "c345264093380dfaa1ab2919dc30158a9d3528a717ed30b9d55498cd46ad3b94",
+        "extracted": 17,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=15&Size=100",
         "http_status": 200,
-        "raw_sha256": "c1c426fb3a82141c888afa41921edf2ebc0fde15a8d036f2fb1daa33142f0e9b",
-        "extracted": 10,
+        "raw_sha256": "c0dde67b57b6fdd7513610b775ae7f9631feddf0e2a7ba1abc38146b80ce59f2",
+        "extracted": 8,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=16&Size=100",
         "http_status": 200,
-        "raw_sha256": "0f949f7c2d46e7bb799c247e874689fb3b59cee39702551c45ae1283b7ee0c30",
-        "extracted": 12,
+        "raw_sha256": "3496247a6d9ec6a7fbcb3d15e8d047b42f724f5a70951c8b55166c85021687ac",
+        "extracted": 11,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=17&Size=100",
         "http_status": 200,
-        "raw_sha256": "8591c4c9e4767dd3bcd5802b36bb33e8279de638ee4779f04ce83be0991a0aec",
-        "extracted": 22,
+        "raw_sha256": "c97377b1926b77c89d1ef038a82632cbb564d6258fcaf71f36d3253cd0d06236",
+        "extracted": 21,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=18&Size=100",
         "http_status": 200,
-        "raw_sha256": "9f0264da240af743ace45e7767ba8b777fe25923d1a58518a5891d28db5f102b",
-        "extracted": 35,
+        "raw_sha256": "6c9988f6445055765eec356831cb9d016f98027a64f362b565500c39f03f100a",
+        "extracted": 36,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=19&Size=100",
         "http_status": 200,
-        "raw_sha256": "5c2d7e826f47dfca4734d3f59dac7fd21d15e0a1c67c53f4613ebf555d861ce2",
-        "extracted": 34,
+        "raw_sha256": "289bad2fcf4677821fa076f6a354129a7a47f7fc1dcc3a9e6cdf6d46b67b4b3e",
+        "extracted": 31,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=20&Size=100",
         "http_status": 200,
-        "raw_sha256": "61813d574227efc5fe279167262ec8f45a13325791ac34c17a89229b37273eb3",
-        "extracted": 13,
+        "raw_sha256": "def45a731956b04813d5d59151ce74191b9bac16504558487425c0a50ce5ba75",
+        "extracted": 17,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=21&Size=100",
         "http_status": 200,
-        "raw_sha256": "a0a4ee21fcec38da820b5dfc53cc4690ee968c8eb0cd58433f9986f806292d84",
-        "extracted": 6,
-        "appended": 3,
+        "raw_sha256": "6867dc4975c9a6ec1abf9f9dc520cb414083a01aa3c66b2489de66a2d457577d",
+        "extracted": 8,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=22&Size=100",
         "http_status": 200,
-        "raw_sha256": "beea489a5cf1c25e669557358d5b973533348a4200f731a6cac8101e42f450f9",
-        "extracted": 5,
-        "appended": 3,
+        "raw_sha256": "3c464b44310f21ea2cc69b7f782f1b4ae5005cc09958c070c492b86081636cfa",
+        "extracted": 4,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=23&Size=100",
         "http_status": 200,
-        "raw_sha256": "86e18787e218e362081c5c8489f4c67d14807545756045c0cb6a77b774eb71f8",
-        "extracted": 15,
-        "appended": 12,
+        "raw_sha256": "118cc4ad0867981e2df78d9673f42f8c6ac7d0ec8a4b3c73dc77b3c2470e7123",
+        "extracted": 14,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=24&Size=100",
         "http_status": 200,
-        "raw_sha256": "ed2e4b045de8fca19d144a1463fef51a127d616447a090d53e49fa398474eb14",
-        "extracted": 31,
-        "appended": 29,
+        "raw_sha256": "2cdd978d29e881b92bacd27dcac0b66d9c97042ea59d6739edaced2263e38164",
+        "extracted": 26,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=25&Size=100",
         "http_status": 200,
-        "raw_sha256": "908482fec8110d09908f885401961f6783c0bc2e9fb54117f003507b72672546",
-        "extracted": 41,
-        "appended": 33,
+        "raw_sha256": "cea26c21b0276d81f736927bc210fe7742bcc58de2a2b0f40ee9e665d3ead760",
+        "extracted": 43,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=26&Size=100",
         "http_status": 200,
-        "raw_sha256": "39310e3ef40e219df93fb0bf2f577c87a7c0617000e1b4b382132b307be85572",
-        "extracted": 41,
-        "appended": 32,
+        "raw_sha256": "56a28ee7a4e1d9d5c453cbe3f6574235132ee0dbf2023d6e9fd0ade4b51f1927",
+        "extracted": 40,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=27&Size=100",
         "http_status": 200,
-        "raw_sha256": "b52cf38bded6d518c274b91aaca25a6caaa66a73b025cea4005cfd1b583e2888",
-        "extracted": 25,
-        "appended": 22,
+        "raw_sha256": "2b8a844f870140414ff55251d7c1f900520426fd549c7dbea0a33da871ba15ad",
+        "extracted": 28,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=28&Size=100",
         "http_status": 200,
-        "raw_sha256": "f7d664baa9490bcc02e0bdb3ed3a083ce9f57a39fdb20e702e180a0350007c57",
-        "extracted": 27,
-        "appended": 19,
+        "raw_sha256": "e25bd94bb42f947f471a2dbaac2c9f2d241d0f6b9030db027bf93ae8ba251ff1",
+        "extracted": 28,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=29&Size=100",
         "http_status": 200,
-        "raw_sha256": "dcb68e20de42c9d49c95b5bd516f6f7445a755a3976eb3ba5fb497724a0e04b8",
-        "extracted": 17,
-        "appended": 12,
+        "raw_sha256": "57edf6c245338b38cacb480b9cf06872117a16e2708488c8b86ab4a409b58b9d",
+        "extracted": 14,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=30&Size=100",
         "http_status": 200,
-        "raw_sha256": "c10006ce4449b5fcb1ffcddbeb553b0af1ddb9e8bd4d7d1c7ca54f0870011868",
-        "extracted": 14,
-        "appended": 11,
+        "raw_sha256": "20e8f7cfdc7c5c1201d442a8e36b63be585153418a5ba9bb8a8004b345a35f6a",
+        "extracted": 18,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=31&Size=100",
         "http_status": 200,
-        "raw_sha256": "1171635dacbd0bb1c5d7664f8848746725bc4dda3c984ce1685c88b20e43222d",
+        "raw_sha256": "214b79a0417c4cf638f103c1b17ce19710e5c5165f4d1321601001d04ff8476f",
         "extracted": 24,
-        "appended": 17,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=32&Size=100",
         "http_status": 200,
-        "raw_sha256": "86745afacbcab5bea1cc7f71ec41260e4d5418cbc16f9a044a3a6ae194f374ef",
-        "extracted": 21,
-        "appended": 14,
+        "raw_sha256": "e837261b51b4cdd07575b31fa8318321af306562776cf57a6715bbb53e7201fb",
+        "extracted": 19,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=33&Size=100",
         "http_status": 200,
-        "raw_sha256": "5df7b04f37d2e24197babe5d1106a0ba69cb868ee704f111321a75181106ab69",
-        "extracted": 35,
-        "appended": 29,
+        "raw_sha256": "40b3715ed054bf9c717c379b8821acf943cadd62a993c16fb83c68546e4d9d76",
+        "extracted": 36,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=34&Size=100",
         "http_status": 200,
-        "raw_sha256": "26d38824df4d85bdc64866c8dc8b6d17b60bf195d303aef5018a78ba9d4b6a5a",
+        "raw_sha256": "a3836c14c278eaa42e1900a2aed21721edf36bdeda0a87a38436f21d89e6fd27",
         "extracted": 6,
-        "appended": 6,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=35&Size=100",
         "http_status": 200,
-        "raw_sha256": "1007decd7e60bb6f5872ea9195be737ddb03c1296845c8a50b88f2ed57a0346d",
-        "extracted": 25,
-        "appended": 20,
+        "raw_sha256": "18a8fca5a7ec00e26e0ee05d3104c9a009f6ef475d8763348c4e1e0ffe723be2",
+        "extracted": 23,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=36&Size=100",
         "http_status": 200,
-        "raw_sha256": "2f48783cc5a28be8ab1b39106496b28f0c2f7a69b4fd3e204ddd99ac42a985a2",
-        "extracted": 17,
-        "appended": 15,
+        "raw_sha256": "bdd570a6435006f48b5dc13c6f3e17fa0c532adb640d9736fe02b67cdb9cfd3a",
+        "extracted": 19,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=37&Size=100",
         "http_status": 200,
-        "raw_sha256": "907f721347a4d1c965418f24e7e7c8d390633cdebdf342be6e05e1e5b5fa9316",
-        "extracted": 28,
-        "appended": 22,
+        "raw_sha256": "762b4240fec87eae66f4cdfef6eec750d878a9e12407c440929b684925c7a545",
+        "extracted": 29,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=38&Size=100",
         "http_status": 200,
-        "raw_sha256": "aa7a06fbca4b6ab60b66105b7ac948ae4b37070dcfa272dd8e9c5135e871e530",
-        "extracted": 17,
-        "appended": 16,
+        "raw_sha256": "878918726fea8b0f5acbc7e0eaac28f1dacb42fcebd566e67543846b8c01d8b3",
+        "extracted": 16,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=39&Size=100",
         "http_status": 200,
-        "raw_sha256": "68d9b0377fdb8bc9d8bd505f8986b6b08fd57e655b06b8c31fdda0e5921af3fd",
+        "raw_sha256": "4d1abb035140dc5c3e5805a8be6dc3b92286652f03d6b4ffcdbd01c53da2f4ca",
         "extracted": 23,
-        "appended": 23,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=40&Size=100",
         "http_status": 200,
-        "raw_sha256": "f226823e16b64196bddd966dca42709c3ec1b566d196ceb58b6d551d551983d5",
-        "extracted": 25,
-        "appended": 23,
+        "raw_sha256": "d54a579010044c4860860e2fac986913a4a016f430675ef2dbfeeb587b82ec40",
+        "extracted": 24,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=41&Size=100",
         "http_status": 200,
-        "raw_sha256": "24f37d1de80791b7a731323eaf16e09bf2e925e9207b3b6d01bd505e328780b7",
-        "extracted": 18,
-        "appended": 16,
+        "raw_sha256": "616d4cf534ea67057da4dae2c6b8b10c0bb9b292d6e2d7fd5f566aea8a7a783e",
+        "extracted": 21,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=42&Size=100",
         "http_status": 200,
-        "raw_sha256": "30ad055d9a69b22799061a621d99f42bca7aa18eb733eec2f8a65046d3504cdc",
-        "extracted": 14,
-        "appended": 12,
+        "raw_sha256": "a3cb3928d90f9bdbe2bfd6f6e4ca73e652babbc495b8929c23287dc9e664ac65",
+        "extracted": 13,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=43&Size=100",
         "http_status": 200,
-        "raw_sha256": "e19bfbb6d8b975cc527622efc17c777e38c68b509e77ea6bf36a8f170e31684b",
-        "extracted": 5,
-        "appended": 4,
+        "raw_sha256": "bc2f12641cc96321b63073897bf2ba455b5b0f232333dd86c65c1c4be01d0d29",
+        "extracted": 6,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=44&Size=100",
         "http_status": 200,
-        "raw_sha256": "d9a02b902faa2821ca94346be55641240371b27e5943b365ab5fbf0cce49a5dd",
+        "raw_sha256": "45d7e93a5599c789c0d1f0553b1b3cdd9c52ed0ddb55e3e99e7b9f70b82288e7",
         "extracted": 14,
-        "appended": 12,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=45&Size=100",
         "http_status": 200,
-        "raw_sha256": "5b82517764562378bd9a471641b33fa6dbeedb778cefbbed74254389eb9e08d1",
-        "extracted": 37,
-        "appended": 28,
+        "raw_sha256": "f4ced5e0d35c5dded90b1a900539bc10f13d48282bb272dd17864920ad486614",
+        "extracted": 33,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=46&Size=100",
         "http_status": 200,
-        "raw_sha256": "2131d712aa3cd84a6ab14cf43a4d933792e22cbcea58261a107658cefeb5129c",
-        "extracted": 46,
-        "appended": 38,
+        "raw_sha256": "28a257f1c4094f4a3dcffd04ad0783862306d655a9fbd51a1e4574c9ae71568d",
+        "extracted": 45,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=47&Size=100",
         "http_status": 200,
-        "raw_sha256": "1326c17fdc770f2e88d6ea1c0ef9bdf2fc91138425be31de01e6924c8f07070f",
-        "extracted": 43,
-        "appended": 34,
+        "raw_sha256": "3123365ac4f93ed5fd76624bb121a1d2e55e9817507f62a38d3551f07b11f3f6",
+        "extracted": 41,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=48&Size=100",
         "http_status": 200,
-        "raw_sha256": "a7ca6f3ef32fa64774bbc463f8acffd1aeec3f8260019c56e3b4055a6fbb7cc5",
-        "extracted": 37,
-        "appended": 23,
+        "raw_sha256": "95124ba4919abb1b2d86267c35f1c6d09e9334aa05845362ce8c2846e98b34b0",
+        "extracted": 40,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=49&Size=100",
         "http_status": 200,
-        "raw_sha256": "781ffa3904276f81182154b9da39f86699dc29201ca5cdd6a899d58469ff4f5d",
-        "extracted": 20,
-        "appended": 17,
+        "raw_sha256": "421cf3025bbbd06e1308535369b9695fb4c9d7fc020e4c5b4f145256670110bb",
+        "extracted": 22,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=50&Size=100",
         "http_status": 200,
-        "raw_sha256": "079f96973a12cf241a05b1eb7d8540f94db9a8c7f157865585ad3594094ab76c",
+        "raw_sha256": "4f772af01ce0e25e9ad22ff7d0dfc0e5c3219186981ce47e374229c8ba5fe514",
         "extracted": 20,
-        "appended": 14,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=51&Size=100",
         "http_status": 200,
-        "raw_sha256": "3a236b43566d04f015609838c4f3715bf57d7370601e42b11f56c25b706b8144",
-        "extracted": 34,
-        "appended": 28,
+        "raw_sha256": "85a869c50085af41744c9580f51a86c1e128a4c9cbcd6bc478f55cb82567fd3a",
+        "extracted": 30,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=52&Size=100",
         "http_status": 200,
-        "raw_sha256": "d584b7d4f768cb4c9f8ceae1b2438d68cbdc474dcc976d71e067ffeee368dbb9",
-        "extracted": 31,
-        "appended": 23,
+        "raw_sha256": "e3cb5094f44fd56b088fc34e250ce2a2f6375651c592f59d8ac936fef3cc38b1",
+        "extracted": 35,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=53&Size=100",
         "http_status": 200,
-        "raw_sha256": "9cc4e84984169cb2700a976cc98492058372895b02661076fa3156d8d41dd223",
-        "extracted": 16,
-        "appended": 12,
+        "raw_sha256": "9d1154e35ca719a7554905b631766a249e935c1036d1db40168c49b7fddee50b",
+        "extracted": 18,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=54&Size=100",
         "http_status": 200,
-        "raw_sha256": "66678698d33e6c4db3c6d4fd68dd67405d2c59f520926ab0fd0b3fad9858f575",
-        "extracted": 11,
-        "appended": 10,
+        "raw_sha256": "a47dfd0c899518a3a5c2209540ee139c87d23e19b107d862d889e6d222717046",
+        "extracted": 9,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=55&Size=100",
         "http_status": 200,
-        "raw_sha256": "c0a355e06cc95096a5e5b530f5788386baed9bf9ed5cf09b52aeac7cca4156dc",
-        "extracted": 19,
-        "appended": 18,
+        "raw_sha256": "f5d60c3a56f3e6861f231fdb9319a1a1312eb8449dec28fbf5e4816a066b2a63",
+        "extracted": 18,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=56&Size=100",
         "http_status": 200,
-        "raw_sha256": "158ace5719fffe0689088eaeb1b981312d01a7ac567209583a6977bd2b89a877",
-        "extracted": 20,
-        "appended": 19,
+        "raw_sha256": "b413d07d4246ac56b021b1e4c6455812d69da432ae33632d482443983c4fe859",
+        "extracted": 21,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=57&Size=100",
         "http_status": 200,
-        "raw_sha256": "a4ac5d02031824e4c440f5b32e4699fb34685517adf9a1591faa3686ecf5a408",
-        "extracted": 20,
-        "appended": 15,
+        "raw_sha256": "14550d52f6218adf4c7c2172fff07a0f5b2d0d515e2b805b4f4e68ce2fde4bb9",
+        "extracted": 19,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=58&Size=100",
         "http_status": 200,
-        "raw_sha256": "d366f967e6275ca4e5558756186d2a6074b445baa4c8dcbc58e7b60347a1d8c0",
-        "extracted": 29,
-        "appended": 27,
+        "raw_sha256": "0206b5914820c04c374b5dbdf36930918328d215304dd9e021cb5f16fb9969ef",
+        "extracted": 30,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=59&Size=100",
         "http_status": 200,
-        "raw_sha256": "2c9edc4c03982839ece49af9b8620aaf3d5393382b59cd55cafb7e0192663d04",
-        "extracted": 31,
-        "appended": 28,
+        "raw_sha256": "6e96dc902732533d160d366e51cbee2cd978ff741bd0868f6a030fa0c0a1c5cf",
+        "extracted": 27,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=60&Size=100",
         "http_status": 200,
-        "raw_sha256": "a6aa5f579c5743629230584eed6464b364fcf46b1ef60a9bc85eb1a8d5a0229b",
-        "extracted": 25,
-        "appended": 24,
+        "raw_sha256": "79e268bbdadaf42c6d6a06d0596ba9503149b126adc8c3eb09d86b988ad87f28",
+        "extracted": 26,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=61&Size=100",
         "http_status": 200,
-        "raw_sha256": "fa04c32619365d395c3471f5f96a07145296e5ec3142e7d5d925f783187234b8",
-        "extracted": 18,
-        "appended": 16,
+        "raw_sha256": "fafc29b5939e9b35b2b24856bc78738d041cbf397c03397affadfe3a8636b1e5",
+        "extracted": 21,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=62&Size=100",
         "http_status": 200,
-        "raw_sha256": "edb6ec6ea539ee6a2d4d0315f96edef022ca724f7b931e2a228f570acab1c07a",
+        "raw_sha256": "f99ae6704702f77c6109d9eb4913c991237ce1864fbd46e9ea51be37740df00a",
         "extracted": 7,
-        "appended": 6,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=63&Size=100",
         "http_status": 200,
-        "raw_sha256": "19184a9dcd24ae6c1f1841c37aed53130d2ebd6adeb29138cf3c83a6dab37570",
-        "extracted": 15,
-        "appended": 13,
+        "raw_sha256": "ada9dd7595436949a8109e41e0e1242e46438006434877c8c669a9e2376f4e81",
+        "extracted": 16,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=64&Size=100",
         "http_status": 200,
-        "raw_sha256": "6590a53310f00cec6d6dc1b399ea7dc94e89e6cd9ef6a6ccc41e4085551ac102",
-        "extracted": 16,
-        "appended": 16,
+        "raw_sha256": "206512009beb02b5d2e13776beb7d7a84cdc9e53026d332b1ac145a915c5f04c",
+        "extracted": 14,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=65&Size=100",
         "http_status": 200,
-        "raw_sha256": "df52c060055bf25592c63b98571c32eee2d96ce6b9e0878a0927d938ed74c129",
-        "extracted": 42,
-        "appended": 36,
+        "raw_sha256": "00a0b9385feb6a563284dfd8335cdb9827e343c2626f484ecefb9d9e7aab4136",
+        "extracted": 41,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=66&Size=100",
         "http_status": 200,
-        "raw_sha256": "b7ee2cf4b1c20beb137da053957182e33cd4edf99d97a370146568d6d961354d",
-        "extracted": 31,
-        "appended": 28,
+        "raw_sha256": "3dc852fa20153f5c1a4621467d605c59cf5208abd40ce5d46eeaeba97bf09931",
+        "extracted": 33,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=67&Size=100",
         "http_status": 200,
-        "raw_sha256": "ee83e5c12f680fa3b596635111884624e95311f8417eb7e3f5884211ad9c1658",
+        "raw_sha256": "469e3c799b82942461aada38d5e085475fd69c3b8ef645bd6b6aa0f39c261ed5",
         "extracted": 28,
-        "appended": 23,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=68&Size=100",
         "http_status": 200,
-        "raw_sha256": "68923f9fc9a303cd684f206649b24b36214fd0d06541c4b379debf6132ece7f2",
-        "extracted": 24,
-        "appended": 16,
+        "raw_sha256": "c1c1565892b2140a4c12ef347ed3c71474053543da71ac1740cdc445e44126e9",
+        "extracted": 25,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=69&Size=100",
         "http_status": 200,
-        "raw_sha256": "0c39b82eb1c484d1c4db9bcfb306e921253802f88636701903afde187d41f38e",
-        "extracted": 17,
-        "appended": 13,
+        "raw_sha256": "c8d8435f9362233eac2c409454e83335aa2546bb9501621bc3af31687a34c984",
+        "extracted": 16,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=70&Size=100",
         "http_status": 200,
-        "raw_sha256": "788a92a404a85053c9d9da4604dcd3e801969b57a228b6e07c047500d2eada53",
-        "extracted": 22,
-        "appended": 14,
+        "raw_sha256": "2332a277d4e677287ce66253ea139d9237a888d2308f2573b35304c118db3073",
+        "extracted": 23,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=71&Size=100",
         "http_status": 200,
-        "raw_sha256": "e0382967e3364fca565de8a40ff96690a0c3680f1fa955be6a41778ba9ea25c3",
+        "raw_sha256": "f94bdde349ef17c5aac34f59270119f45b05e383f119321dee8d04ecb4fbd925",
         "extracted": 16,
-        "appended": 12,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=72&Size=100",
         "http_status": 200,
-        "raw_sha256": "39f30e246c007e05fc6326156c89ff86570595f7827e29d2d835a0518d8dc2ba",
+        "raw_sha256": "53f64d15bce74b5e84c69812347d796d238f466400d4bc20cee64f7e55a88977",
         "extracted": 9,
-        "appended": 9,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=73&Size=100",
         "http_status": 200,
-        "raw_sha256": "529d9a4d87d0922828c8d8ccdb6f5aa7dd8ecb7493b5eac26574d12aff89fb7e",
-        "extracted": 15,
-        "appended": 12,
+        "raw_sha256": "f02d59bab876f9abcce277c207399587633adff4179923c116ef59da88dd539b",
+        "extracted": 12,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=74&Size=100",
         "http_status": 200,
-        "raw_sha256": "47d22fb5a35d44d11511cb3577edff2922af3487212be94f00f30895e2826173",
+        "raw_sha256": "b2a5369e60067d4cdb6e6b92fe8682b8852582fa83c94c9ed3cfa449bcab6b95",
         "extracted": 18,
-        "appended": 16,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=75&Size=100",
         "http_status": 200,
-        "raw_sha256": "96d167faf55955dc4c732f7ceb410f3a3a45c8d37b27f8a5750ca7ea6051eca0",
-        "extracted": 32,
-        "appended": 19,
+        "raw_sha256": "9c3ac93f38a44ddabca2bc37d0e08a7275ebe274af29334862d384d10bdeb8e0",
+        "extracted": 35,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=76&Size=100",
         "http_status": 200,
-        "raw_sha256": "c6f920d9aac2c3bb2a05e8be244af4d60fed5d3f729cb3e5b12a62aad0bf59a0",
-        "extracted": 18,
-        "appended": 10,
+        "raw_sha256": "c745c9000610a74c55af50ae402464bd94e8268e78900175919f1aaa73747550",
+        "extracted": 15,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=77&Size=100",
         "http_status": 200,
-        "raw_sha256": "3179e3165badc7da2ab28a3762c95a2006c2e17b245edc196d6262d656e5d14d",
-        "extracted": 18,
-        "appended": 13,
+        "raw_sha256": "aa6fe44a61b3ed62a9dd95338437d99ba0eff3c342c39610bee7bf45db1c65e0",
+        "extracted": 19,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=78&Size=100",
         "http_status": 200,
-        "raw_sha256": "5cfbf87403cc7c4fb838c4ba4316b3d89eff3a654ba1b7fd9703944e280d5ed0",
-        "extracted": 24,
-        "appended": 22,
+        "raw_sha256": "fd77dca53829c6633d8d51f493d0de24c84151e98489ef9f6b0dd07c4b4e1dda",
+        "extracted": 25,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=79&Size=100",
         "http_status": 200,
-        "raw_sha256": "d766d144b8a6d536e83fc66faf8cc5a8174ac6f6340526d3f02c3502e33f331f",
-        "extracted": 27,
-        "appended": 25,
+        "raw_sha256": "b9e4519f1fb4cd857c8ea13c1ba51c6d792e5567c03904012b4450967a4c8f62",
+        "extracted": 21,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=80&Size=100",
         "http_status": 200,
-        "raw_sha256": "d287884cb755b614d15dbf8c06d867a1d4a8d246df2cc195596bcaa91f1cf003",
-        "extracted": 26,
-        "appended": 23,
+        "raw_sha256": "247838ec12de5f104ffe6c7a05c46eabb279ee57bf731c42eee55c8459a563b3",
+        "extracted": 30,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=81&Size=100",
         "http_status": 200,
-        "raw_sha256": "0324ec210c6fd2edbd3815122eecbce3f8ee6a8a1d28eaf54cad86bc7f3db911",
-        "extracted": 24,
-        "appended": 21,
+        "raw_sha256": "a5865b1a4c0ef02d7b0bcbf1fd32eb556784e9d211adce156e0fd7e5a62eb32a",
+        "extracted": 23,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=82&Size=100",
         "http_status": 200,
-        "raw_sha256": "65e2bb6afd31862ad10aedb62f28a34f22826d9cc894c9d40a38824a85c62262",
-        "extracted": 22,
-        "appended": 21,
+        "raw_sha256": "bc670da7446e8a74674438c0adf32f86dc555737281782533ccce186edd0efe3",
+        "extracted": 23,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=83&Size=100",
         "http_status": 200,
-        "raw_sha256": "a45e6eb959abff3bc98cbc17e5d3e98813bab1d10617af30126b7b6213b49cf6",
-        "extracted": 19,
-        "appended": 16,
+        "raw_sha256": "57dc58e69ff63c74982f7c3b914c481f751774528a234686b2cbb997cb3ef358",
+        "extracted": 22,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=84&Size=100",
         "http_status": 200,
-        "raw_sha256": "c0f8ea4b79298b3f811d0237fa1bb66785bd577db8383eb57b30c09ef290f1c7",
-        "extracted": 18,
-        "appended": 12,
+        "raw_sha256": "5e4ef3ac85362385c54b6c37b58995de720f076022a2f18f88e2a3cacd93fb01",
+        "extracted": 17,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=85&Size=100",
         "http_status": 200,
-        "raw_sha256": "640c67e5b88a99a5a2884b169dfee31586f0dc02e1cdd1c4591d0a286441c290",
-        "extracted": 12,
-        "appended": 9,
+        "raw_sha256": "9e72816eed69a070c8d628d3da8daf0377153aaaf80c97343a6e7480f0865d72",
+        "extracted": 13,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=86&Size=100",
         "http_status": 200,
-        "raw_sha256": "3b7ce3d2919eccfd7f27cede955f51c9ab20243226ec250c7e6c320d237edfcb",
-        "extracted": 36,
-        "appended": 33,
+        "raw_sha256": "ef0dec694bc8282310aacf5a40ce0c1b023f0d1497f433c73ef3258790676709",
+        "extracted": 32,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=87&Size=100",
         "http_status": 200,
-        "raw_sha256": "682b8e8fb7880038e4b39145fa216c31123575253a1f606bf9389a3b07cd5c35",
-        "extracted": 32,
-        "appended": 19,
+        "raw_sha256": "4d2298904a6571b96c60d3b5eb7853344a697332609cccec9783a0ef0a1c284b",
+        "extracted": 34,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=88&Size=100",
         "http_status": 200,
-        "raw_sha256": "3d26469be09f4f551bd16f90c1a410a0bdb712780bcd4bf3312246c1637896a9",
-        "extracted": 36,
-        "appended": 30,
+        "raw_sha256": "88be021f86f556207fd7606cf86c0a528ceec70912e7dd9c9a08efa5ea5a1d05",
+        "extracted": 34,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=89&Size=100",
         "http_status": 200,
-        "raw_sha256": "0a683020a83b4cac59dbc9ce224224d71089fd0aae1642f709fdcc1897a3872d",
-        "extracted": 27,
-        "appended": 27,
+        "raw_sha256": "83f980fe8a60a254203384ffc4f9e702b100b63247b7fe05cc6f05c7e61deed7",
+        "extracted": 28,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=90&Size=100",
         "http_status": 200,
-        "raw_sha256": "4cdd675932ae2cd9c0534685ef3de5f0836152b6da878650d7d858c426b69f4e",
-        "extracted": 16,
-        "appended": 16,
+        "raw_sha256": "8370d98dea743423b7e82e6de7c4db6f68a757c6a405984d78945b616a306d35",
+        "extracted": 18,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=91&Size=100",
         "http_status": 200,
-        "raw_sha256": "cab0e90adef73959c1af04dd0962b7a04d6f76165f9a63f115829c39b79fa1dd",
-        "extracted": 21,
-        "appended": 18,
+        "raw_sha256": "a65d08018893ebfa02294430911741d0363e2e4dd768c48141143f780ffe55d4",
+        "extracted": 20,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=92&Size=100",
         "http_status": 200,
-        "raw_sha256": "926befa0b6aa7514a376c62babc456d9807c38e189deb430e6b1c56d62e8132e",
-        "extracted": 20,
-        "appended": 20,
+        "raw_sha256": "608ccde48df2e004dcbc48c192ce0ec7442e7818b63ba30ce11fb08ef6653c18",
+        "extracted": 18,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=93&Size=100",
         "http_status": 200,
-        "raw_sha256": "9508ec8f483362627a0e3ccd32e2c865adcc9ebcc85fea4e8eacb7e92cb7bc39",
-        "extracted": 19,
-        "appended": 18,
+        "raw_sha256": "ccfbc5d4da2ee099a9fdcb5e52d8f7685f9d312d282da6184eebc38e74a4c286",
+        "extracted": 22,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=94&Size=100",
         "http_status": 200,
-        "raw_sha256": "4f5b3dd74062953e56f450460462bf59e5a628380024687c6c00f5bacd513a08",
-        "extracted": 20,
-        "appended": 18,
+        "raw_sha256": "44b0590f036d9a6b98504da96bf3f269bebf0421b1ee9cf714e977c8a2b935aa",
+        "extracted": 18,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=95&Size=100",
         "http_status": 200,
-        "raw_sha256": "844b5e0bd4feec9f2333d89c08e3bb590dbbedb77519b2eda075bd5066a51c1f",
-        "extracted": 34,
-        "appended": 22,
+        "raw_sha256": "964ed9c407b42b03a8d37500a3ccefdb342dc60135c1efcbd00dd2f0dec0dd2e",
+        "extracted": 30,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=96&Size=100",
         "http_status": 200,
-        "raw_sha256": "556c42c071f50537a30b5f32fcf4859550ef9dbef8537fdc25181ba7dceba16e",
-        "extracted": 39,
-        "appended": 30,
+        "raw_sha256": "051774852f3b2506026ad2f841a3d82bb0a670b0c16cc865e14c5079894f9869",
+        "extracted": 38,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=97&Size=100",
         "http_status": 200,
-        "raw_sha256": "29415447d55221e608254f4d3674a6b04b449fd50980c4b77885d539e9654e26",
-        "extracted": 37,
-        "appended": 28,
+        "raw_sha256": "9c439a1e7954a91838fff6d2978acc803075ae57a314bb27d4ed64cbddae7136",
+        "extracted": 41,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=98&Size=100",
         "http_status": 200,
-        "raw_sha256": "5632ec29518b0961d23131e7f6f4c61c25fe3c3c9dda3a755646865d469c32eb",
-        "extracted": 20,
-        "appended": 17,
+        "raw_sha256": "4e1a1b3a5e0c2c4cbb855cbf0fa94c540ce7c30447a3b59f16aeec954f88334c",
+        "extracted": 22,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=99&Size=100",
         "http_status": 200,
-        "raw_sha256": "db6a7c2575f24818c1e3c3acb92ab002f681e276fda66aacb35b54cfe9f46512",
-        "extracted": 24,
-        "appended": 23,
+        "raw_sha256": "22c53e818c61ee6a0eac58613a806d3dadb3777e4dcf450734216890f5133db1",
+        "extracted": 16,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=100&Size=100",
         "http_status": 200,
-        "raw_sha256": "64104660888273a4c944101664033d7bbee9fe19a507d83252aba994b9b0a668",
-        "extracted": 47,
-        "appended": 46,
+        "raw_sha256": "0ce3fc904ac18a22f4565a8875abdb2e999cd47c01da61dd5274fa4e84cc89b7",
+        "extracted": 51,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=101&Size=100",
         "http_status": 200,
-        "raw_sha256": "bca814326606f79d1f7dd47b3bf15615c869c36fabaebe2a0d93d1cf7156991e",
-        "extracted": 39,
-        "appended": 39,
+        "raw_sha256": "161e7dc6fd03a6a2fa52d0590c6c380063b2c791d7c8892da15896380e9e3ba8",
+        "extracted": 43,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=102&Size=100",
         "http_status": 200,
-        "raw_sha256": "cba9d203e90e747f6832a0570441c94afae9762cd322a7713ab3ab139d6a00f2",
-        "extracted": 40,
-        "appended": 38,
+        "raw_sha256": "865ca9ee86c588fc775ffd010aed32693c0b5a5c57058626c20f15cb178c0ec8",
+        "extracted": 35,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=103&Size=100",
         "http_status": 200,
-        "raw_sha256": "7d96f97ed64782e7c7fc79c4fcd339676bf4c52fc48712ea1f58840ecb27e4f6",
-        "extracted": 41,
-        "appended": 40,
+        "raw_sha256": "97ae5645a32c6d72d199f1bf8c047733127673e3c91a566e5ffeab2faf8ddbd1",
+        "extracted": 46,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=104&Size=100",
         "http_status": 200,
-        "raw_sha256": "15958603817e992598267086e71423b0c57a1a2985ce5ae69a890849b07174b2",
-        "extracted": 14,
-        "appended": 14,
+        "raw_sha256": "0b492bb9344b3eab5b08f01a6fa9951dae4d70cef8c8e51261ecd55d8926e9ae",
+        "extracted": 16,
+        "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=105&Size=100",
         "http_status": 200,
-        "raw_sha256": "f2657baecd0843b74a541d440c098ef54e8dbe6dee813effeb140e7832abbb21",
-        "extracted": 0,
+        "raw_sha256": "d2e6f0e9076942574e6bfe853bacb2b2c0e2e88d957ff4eb60ce8575651a3fb0",
+        "extracted": 1,
         "appended": 0,
         "error": null
       },
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=106&Size=100",
         "http_status": 200,
-        "raw_sha256": "444fd245ad2d2c19b66ffd9373aa2493bc03fda18a122748c1728bb3418c77a9",
+        "raw_sha256": "55893ed7328997e8c267ab74ebe22f579975b5ea7d8caad4d1d98855dfd5a6da",
         "extracted": 0,
         "appended": 0,
         "error": null

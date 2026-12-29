@@ -1,19 +1,19 @@
 {
   "date": "2026-12-29",
   "status": "ok",
-  "fetched_at": "2026-12-28T20:48:51.148Z",
+  "fetched_at": "2026-12-29T05:31:18.296Z",
   "source_url": "https://sharehubnepal.com/live/api/v1/nepselive/live-nepse",
   "http_status": 200,
-  "row_count": 350,
-  "raw_sha256": "86d34a6ef262baa957f4d24f02f3756d8dab005f23fe145f31d5e3f15483abe2",
+  "row_count": 232,
+  "raw_sha256": "814fc6941a35df79297781c63495e6a4b89f846d46166d6fc452cc27974cbf99",
   "schema_version": "sharehub-live-v1-unadjusted",
   "price_basis": "UNADJUSTED",
   "gaps": [],
   "warnings": [
     "Prices are UNADJUSTED. ShareHub isAdjust is NON-FUNCTIONAL; do not label this series \"adjusted\".",
     "viking303/nepse-data and ShareHub share merolagani upstream — NOT independent corroboration.",
-    "ShareHub lastUpdatedDateTime date(s) [2026-12-28] do not match target date 2026-12-29; market may be closed or feed stale.",
-    "ShareHub live v1 does not return an official Close field; close is kept null (not aliased to LTP)."
+    "ShareHub live v1 does not return an official Close field; close is kept null (not aliased to LTP).",
+    "Row count 232 outside typical ~400 range (300-500)."
   ],
   "fallback_used": false,
   "attempts": [
@@ -21,8 +21,8 @@
       "source_url": "https://sharehubnepal.com/live/api/v1/nepselive/live-nepse",
       "http_status": 200,
       "error": null,
-      "row_count": 350,
-      "raw_sha256": "86d34a6ef262baa957f4d24f02f3756d8dab005f23fe145f31d5e3f15483abe2"
+      "row_count": 232,
+      "raw_sha256": "814fc6941a35df79297781c63495e6a4b89f846d46166d6fc452cc27974cbf99"
     }
   ]
 }
