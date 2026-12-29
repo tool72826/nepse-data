@@ -1,0 +1,209 @@
+{
+  "date": "2023-04-26",
+  "published_on": "2023-04-26 00:00:12",
+  "modified_on": "2023-04-25 17:30:03",
+  "rates": [
+    {
+      "currency": {
+        "iso3": "INR",
+        "name": "Indian Rupee",
+        "unit": 100
+      },
+      "buy": "160.00",
+      "sell": "160.15"
+    },
+    {
+      "currency": {
+        "iso3": "USD",
+        "name": "U.S. Dollar",
+        "unit": 1
+      },
+      "buy": "130.77",
+      "sell": "131.37"
+    },
+    {
+      "currency": {
+        "iso3": "EUR",
+        "name": "European Euro",
+        "unit": 1
+      },
+      "buy": "144.07",
+      "sell": "144.73"
+    },
+    {
+      "currency": {
+        "iso3": "GBP",
+        "name": "UK Pound Sterling",
+        "unit": 1
+      },
+      "buy": "162.71",
+      "sell": "163.46"
+    },
+    {
+      "currency": {
+        "iso3": "CHF",
+        "name": "Swiss Franc",
+        "unit": 1
+      },
+      "buy": "147.18",
+      "sell": "147.86"
+    },
+    {
+      "currency": {
+        "iso3": "AUD",
+        "name": "Australian Dollar",
+        "unit": 1
+      },
+      "buy": "87.05",
+      "sell": "87.45"
+    },
+    {
+      "currency": {
+        "iso3": "CAD",
+        "name": "Canadian Dollar",
+        "unit": 1
+      },
+      "buy": "96.17",
+      "sell": "96.61"
+    },
+    {
+      "currency": {
+        "iso3": "SGD",
+        "name": "Singapore Dollar",
+        "unit": 1
+      },
+      "buy": "97.83",
+      "sell": "98.28"
+    },
+    {
+      "currency": {
+        "iso3": "JPY",
+        "name": "Japanese Yen",
+        "unit": 10
+      },
+      "buy": "9.75",
+      "sell": "9.80"
+    },
+    {
+      "currency": {
+        "iso3": "CNY",
+        "name": "Chinese Yuan",
+        "unit": 1
+      },
+      "buy": "18.89",
+      "sell": "18.98"
+    },
+    {
+      "currency": {
+        "iso3": "SAR",
+        "name": "Saudi Arabian Riyal",
+        "unit": 1
+      },
+      "buy": "34.86",
+      "sell": "35.02"
+    },
+    {
+      "currency": {
+        "iso3": "QAR",
+        "name": "Qatari Riyal",
+        "unit": 1
+      },
+      "buy": "35.79",
+      "sell": "35.95"
+    },
+    {
+      "currency": {
+        "iso3": "THB",
+        "name": "Thai Baht",
+        "unit": 1
+      },
+      "buy": "3.80",
+      "sell": "3.81"
+    },
+    {
+      "currency": {
+        "iso3": "AED",
+        "name": "UAE Dirham",
+        "unit": 1
+      },
+      "buy": "35.61",
+      "sell": "35.77"
+    },
+    {
+      "currency": {
+        "iso3": "MYR",
+        "name": "Malaysian Ringgit",
+        "unit": 1
+      },
+      "buy": "29.41",
+      "sell": "29.54"
+    },
+    {
+      "currency": {
+        "iso3": "KRW",
+        "name": "South Korean Won",
+        "unit": 100
+      },
+      "buy": "9.77",
+      "sell": "9.82"
+    },
+    {
+      "currency": {
+        "iso3": "SEK",
+        "name": "Swedish Kroner",
+        "unit": 1
+      },
+      "buy": "12.74",
+      "sell": "12.80"
+    },
+    {
+      "currency": {
+        "iso3": "DKK",
+        "name": "Danish Kroner",
+        "unit": 1
+      },
+      "buy": "19.33",
+      "sell": "19.42"
+    },
+    {
+      "currency": {
+        "iso3": "HKD",
+        "name": "Hong Kong Dollar",
+        "unit": 1
+      },
+      "buy": "16.66",
+      "sell": "16.74"
+    },
+    {
+      "currency": {
+        "iso3": "KWD",
+        "name": "Kuwaity Dinar",
+        "unit": 1
+      },
+      "buy": "427.05",
+      "sell": "429.01"
+    },
+    {
+      "currency": {
+        "iso3": "BHD",
+        "name": "Bahrain Dinar",
+        "unit": 1
+      },
+      "buy": "346.87",
+      "sell": "348.46"
+    },
+    {
+      "currency": {
+        "iso3": "OMR",
+        "name": "Omani Rial",
+        "unit": 1
+      },
+      "buy": null,
+      "sell": null
+    }
+  ],
+  "raw_sha256": "9b8fff28cdbe5325840857929b6e1fc9e71605aea80ba827dc956fba65eb70b3",
+  "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=13&per_page=100&from=2020-01-01&to=2026-12-29",
+  "fetched_at": "2026-12-29T08:03:30.023Z",
+  "revisions": []
+}

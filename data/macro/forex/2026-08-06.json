@@ -1,0 +1,418 @@
+{
+  "date": "2026-08-06",
+  "published_on": "2026-08-06 00:00:24",
+  "modified_on": "2026-08-05 15:54:21",
+  "rates": [
+    {
+      "currency": {
+        "iso3": "INR",
+        "name": "Indian Rupee",
+        "unit": 100
+      },
+      "buy": "160.00",
+      "sell": "160.15"
+    },
+    {
+      "currency": {
+        "iso3": "USD",
+        "name": "U.S. Dollar",
+        "unit": 1
+      },
+      "buy": "151.90",
+      "sell": "152.50"
+    },
+    {
+      "currency": {
+        "iso3": "EUR",
+        "name": "European Euro",
+        "unit": 1
+      },
+      "buy": "175.26",
+      "sell": "175.95"
+    },
+    {
+      "currency": {
+        "iso3": "GBP",
+        "name": "UK Pound Sterling",
+        "unit": 1
+      },
+      "buy": "204.57",
+      "sell": "205.38"
+    },
+    {
+      "currency": {
+        "iso3": "CHF",
+        "name": "Swiss Franc",
+        "unit": 1
+      },
+      "buy": "187.66",
+      "sell": "188.40"
+    },
+    {
+      "currency": {
+        "iso3": "AUD",
+        "name": "Australian Dollar",
+        "unit": 1
+      },
+      "buy": "107.01",
+      "sell": "107.44"
+    },
+    {
+      "currency": {
+        "iso3": "CAD",
+        "name": "Canadian Dollar",
+        "unit": 1
+      },
+      "buy": "107.99",
+      "sell": "108.42"
+    },
+    {
+      "currency": {
+        "iso3": "SGD",
+        "name": "Singapore Dollar",
+        "unit": 1
+      },
+      "buy": "118.47",
+      "sell": "118.94"
+    },
+    {
+      "currency": {
+        "iso3": "JPY",
+        "name": "Japanese Yen",
+        "unit": 10
+      },
+      "buy": "9.63",
+      "sell": "9.67"
+    },
+    {
+      "currency": {
+        "iso3": "CNY",
+        "name": "Chinese Yuan",
+        "unit": 1
+      },
+      "buy": "22.51",
+      "sell": "22.60"
+    },
+    {
+      "currency": {
+        "iso3": "SAR",
+        "name": "Saudi Arabian Riyal",
+        "unit": 1
+      },
+      "buy": "40.45",
+      "sell": "40.60"
+    },
+    {
+      "currency": {
+        "iso3": "QAR",
+        "name": "Qatari Riyal",
+        "unit": 1
+      },
+      "buy": "41.66",
+      "sell": "41.83"
+    },
+    {
+      "currency": {
+        "iso3": "THB",
+        "name": "Thai Baht",
+        "unit": 1
+      },
+      "buy": "4.57",
+      "sell": "4.59"
+    },
+    {
+      "currency": {
+        "iso3": "AED",
+        "name": "UAE Dirham",
+        "unit": 1
+      },
+      "buy": "41.36",
+      "sell": "41.52"
+    },
+    {
+      "currency": {
+        "iso3": "MYR",
+        "name": "Malaysian Ringgit",
+        "unit": 1
+      },
+      "buy": "37.11",
+      "sell": "37.26"
+    },
+    {
+      "currency": {
+        "iso3": "KRW",
+        "name": "South Korean Won",
+        "unit": 100
+      },
+      "buy": "10.66",
+      "sell": "10.70"
+    },
+    {
+      "currency": {
+        "iso3": "SEK",
+        "name": "Swedish Kroner",
+        "unit": 1
+      },
+      "buy": "15.94",
+      "sell": "16.01"
+    },
+    {
+      "currency": {
+        "iso3": "DKK",
+        "name": "Danish Kroner",
+        "unit": 1
+      },
+      "buy": "23.45",
+      "sell": "23.54"
+    },
+    {
+      "currency": {
+        "iso3": "HKD",
+        "name": "Hong Kong Dollar",
+        "unit": 1
+      },
+      "buy": "19.37",
+      "sell": "19.44"
+    },
+    {
+      "currency": {
+        "iso3": "KWD",
+        "name": "Kuwaity Dinar",
+        "unit": 1
+      },
+      "buy": "494.63",
+      "sell": "496.58"
+    },
+    {
+      "currency": {
+        "iso3": "BHD",
+        "name": "Bahrain Dinar",
+        "unit": 1
+      },
+      "buy": "402.86",
+      "sell": "404.46"
+    },
+    {
+      "currency": {
+        "iso3": "OMR",
+        "name": "Omani Rial",
+        "unit": 1
+      },
+      "buy": "394.53",
+      "sell": "396.09"
+    }
+  ],
+  "raw_sha256": "0990118253289e921e4cabffec98ff67efa87f0e9a964bbfa13f3ab1ed249d63",
+  "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=25&per_page=100&from=2020-01-01&to=2026-12-29",
+  "fetched_at": "2026-12-29T08:03:30.023Z",
+  "revisions": [
+    {
+      "archived_at": "2026-12-29T08:03:30.023Z",
+      "published_on": "2026-08-06 00:00:10",
+      "modified_on": "2026-08-05 14:15:30",
+      "rates": [
+        {
+          "currency": {
+            "iso3": "INR",
+            "name": "Indian Rupee",
+            "unit": 100
+          },
+          "buy": null,
+          "sell": null
+        },
+        {
+          "currency": {
+            "iso3": "USD",
+            "name": "U.S. Dollar",
+            "unit": 1
+          },
+          "buy": null,
+          "sell": null
+        },
+        {
+          "currency": {
+            "iso3": "EUR",
+            "name": "European Euro",
+            "unit": 1
+          },
+          "buy": null,
+          "sell": null
+        },
+        {
+          "currency": {
+            "iso3": "GBP",
+            "name": "UK Pound Sterling",
+            "unit": 1
+          },
+          "buy": null,
+          "sell": null
+        },
+        {
+          "currency": {
+            "iso3": "CHF",
+            "name": "Swiss Franc",
+            "unit": 1
+          },
+          "buy": null,
+          "sell": null
+        },
+        {
+          "currency": {
+            "iso3": "AUD",
+            "name": "Australian Dollar",
+            "unit": 1
+          },
+          "buy": null,
+          "sell": null
+        },
+        {
+          "currency": {
+            "iso3": "CAD",
+            "name": "Canadian Dollar",
+            "unit": 1
+          },
+          "buy": null,
+          "sell": null
+        },
+        {
+          "currency": {
+            "iso3": "SGD",
+            "name": "Singapore Dollar",
+            "unit": 1
+          },
+          "buy": null,
+          "sell": null
+        },
+        {
+          "currency": {
+            "iso3": "JPY",
+            "name": "Japanese Yen",
+            "unit": 10
+          },
+          "buy": null,
+          "sell": null
+        },
+        {
+          "currency": {
+            "iso3": "CNY",
+            "name": "Chinese Yuan",
+            "unit": 1
+          },
+          "buy": null,
+          "sell": null
+        },
+        {
+          "currency": {
+            "iso3": "SAR",
+            "name": "Saudi Arabian Riyal",
+            "unit": 1
+          },
+          "buy": null,
+          "sell": null
+        },
+        {
+          "currency": {
+            "iso3": "QAR",
+            "name": "Qatari Riyal",
+            "unit": 1
+          },
+          "buy": null,
+          "sell": null
+        },
+        {
+          "currency": {
+            "iso3": "THB",
+            "name": "Thai Baht",
+            "unit": 1
+          },
+          "buy": null,
+          "sell": null
+        },
+        {
+          "currency": {
+            "iso3": "AED",
+            "name": "UAE Dirham",
+            "unit": 1
+          },
+          "buy": null,
+          "sell": null
+        },
+        {
+          "currency": {
+            "iso3": "MYR",
+            "name": "Malaysian Ringgit",
+            "unit": 1
+          },
+          "buy": null,
+          "sell": null
+        },
+        {
+          "currency": {
+            "iso3": "KRW",
+            "name": "South Korean Won",
+            "unit": 100
+          },
+          "buy": null,
+          "sell": null
+        },
+        {
+          "currency": {
+            "iso3": "SEK",
+            "name": "Swedish Kroner",
+            "unit": 1
+          },
+          "buy": null,
+          "sell": null
+        },
+        {
+          "currency": {
+            "iso3": "DKK",
+            "name": "Danish Kroner",
+            "unit": 1
+          },
+          "buy": null,
+          "sell": null
+        },
+        {
+          "currency": {
+            "iso3": "HKD",
+            "name": "Hong Kong Dollar",
+            "unit": 1
+          },
+          "buy": null,
+          "sell": null
+        },
+        {
+          "currency": {
+            "iso3": "KWD",
+            "name": "Kuwaity Dinar",
+            "unit": 1
+          },
+          "buy": null,
+          "sell": null
+        },
+        {
+          "currency": {
+            "iso3": "BHD",
+            "name": "Bahrain Dinar",
+            "unit": 1
+          },
+          "buy": null,
+          "sell": null
+        },
+        {
+          "currency": {
+            "iso3": "OMR",
+            "name": "Omani Rial",
+            "unit": 1
+          },
+          "buy": null,
+          "sell": null
+        }
+      ],
+      "raw_sha256": "9c267f4bfcbfcb5991edd18798ef725f00d28f84e2a66a9033d5203984dcf61c",
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=25&per_page=100&from=2020-01-01&to=2026-12-29",
+      "fetched_at": "2026-12-29T08:03:30.023Z"
+    }
+  ]
+}

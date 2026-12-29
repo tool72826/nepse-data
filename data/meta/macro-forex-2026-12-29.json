@@ -2,34 +2,265 @@
   "schema_version": "1.0",
   "dataset": "nrb_forex",
   "run_date": "2026-12-29",
-  "fetched_at": "2026-12-29T06:03:53.551Z",
+  "fetched_at": "2026-12-29T08:03:30.023Z",
   "from": "2020-01-01",
   "to": "2026-12-29",
   "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=1&per_page=100&from=2020-01-01&to=2026-12-29",
   "source_urls": [
-    "https://www.nrb.org.np/api/forex/v1/rates?page=1&per_page=100&from=2020-01-01&to=2026-12-29"
+    "https://www.nrb.org.np/api/forex/v1/rates?page=1&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=2&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=3&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=4&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=5&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=6&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=7&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=8&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=9&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=10&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=11&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=12&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=13&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=14&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=15&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=16&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=17&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=18&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=19&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=20&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=21&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=22&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=23&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=24&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=25&per_page=100&from=2020-01-01&to=2026-12-29",
+    "https://www.nrb.org.np/api/forex/v1/rates?page=26&per_page=100&from=2020-01-01&to=2026-12-29"
   ],
-  "http_status": null,
-  "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "row_count": 0,
-  "pages_fetched": 0,
-  "total_pages_reported_by_api": null,
-  "total_reported_by_api": null,
-  "written_new": 0,
+  "http_status": 200,
+  "raw_sha256": "5c314537d210d6585464280a405e7bd128839140f1457eac60be6ea5d0baa003",
+  "row_count": 2556,
+  "pages_fetched": 26,
+  "total_pages_reported_by_api": 26,
+  "total_reported_by_api": 2556,
+  "written_new": 2551,
   "unchanged": 0,
-  "revisions_appended": 0,
-  "min_date": null,
-  "max_date": null,
-  "error": "NRB forex page 1 error: fetch failed",
-  "warnings": [],
+  "revisions_appended": 4,
+  "min_date": "2020-01-01",
+  "max_date": "2026-12-29",
+  "error": null,
+  "warnings": [
+    "Duplicate date 2020-02-23 encountered within single run on page 2 (same_hash=false)",
+    "Skipped forex record on page 2 with invalid date: 2020-06.25",
+    "Duplicate date 2020-02-28 encountered within single run on page 3 (same_hash=false)",
+    "Duplicate date 2020-02-29 encountered within single run on page 3 (same_hash=false)",
+    "Duplicate date 2026-08-06 encountered within single run on page 25 (same_hash=false)"
+  ],
   "page_statuses": [
     {
       "page": 1,
       "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=1&per_page=100&from=2020-01-01&to=2026-12-29",
-      "http_status": null,
-      "raw_sha256": null,
-      "row_count": 0,
-      "error": "fetch failed"
+      "http_status": 200,
+      "raw_sha256": "985fb7fefec25ae16de1939473751516f93bf57910f92eac62d2d603264bf667",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 2,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=2&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "373637da4639af5ef7eaa707d510b95f6366d07da16e27e235a596e230160c5c",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 3,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=3&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "a270439ee122b8f9d5b641cfe7949ab0e0844e0ee6d8823831ee1693ff2ca822",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 4,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=4&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "d653125189a578a233f5e7572016b6080c49a66264d4b160c45befc72c91cfd7",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 5,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=5&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "464c94130062a24c3eb4ed2f85041ab7e8ae92f01c674835dafe68f099f94780",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 6,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=6&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "4cf9946166793a42e8f34ef8c4ea4fd6660512435546ac817845e6c050c76a5f",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 7,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=7&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "736d650722d8bed859a28461caf4380714e158b8b2e360b7f0fafef06f446824",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 8,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=8&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "e9d83af8e02728aae1dfbf2b749e48e684f6ff582d4de32682883f439bea29fb",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 9,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=9&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "694e6a52d7349cdd669ca2abdf029837dec6f9824045e5d3841179d7b6257597",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 10,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=10&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "62ae0a1672ca45fc41ddfaaeba496edac373e51507ae21bf40e12031fb941b59",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 11,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=11&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "889f17780af97d113bb8edf1620b3c8b731f20821ad548d5e409a0b0ab8fbea7",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 12,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=12&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "9b31dc3911c450c9648d0d3d2dd2ff5432a25221fccb7c954fd11450e21ef415",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 13,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=13&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "c5723d573cbae5bfb4431d6300f855c33e916243b88b3d8490ba596365b49aa0",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 14,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=14&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "d63125a1f1b0e1f782ae4f53a46bc23ba2914dcbf459c26d8bc5f6c4c5b2f647",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 15,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=15&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "ca95103ecef38434316b7cc01d325826475e01e4365c54c08b47f20f621a86b3",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 16,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=16&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "cfb0062da1fc79ff36094c15c5fe0be4cb99194be971d23a079d19c657765690",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 17,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=17&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "2cfb1648fd37e75533f1812a29cb9821f372d6db9973d2c04293f7e93d085633",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 18,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=18&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "ca0ca72284b1ce5944564322efd91c49e253e15e0300f8d734293b5fa1cd19ca",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 19,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=19&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "e1ad2ff1e0beff8e565b7325ab76a9f920019c71c119fceb7670c8037c24fdfa",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 20,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=20&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "40a9bda2fbf8ec1d96b428b152eb56e56319eeb5331d3432924675eb6a7fbfee",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 21,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=21&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "d85cd740ded67aa1db22774c5f30d5cbb9c79997cf2061d5c124bf5437a5cc16",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 22,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=22&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "efda98e4463a5f0b864e029abdf44b0810f2e1855406babdf6ed1b1ed7b756b7",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 23,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=23&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "6631cfca17048a25a61ef2cee20d2155285354dda64e57b0dad70aec54560816",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 24,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=24&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "41854e3d26660ba9996113c7b949c47163e601417dd7802a01f104795138a0a4",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 25,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=25&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "f72fc6a08b53334754f71aaf5c856ff5b599879abbc9904ad07068aad5ee0512",
+      "row_count": 100,
+      "error": null
+    },
+    {
+      "page": 26,
+      "source_url": "https://www.nrb.org.np/api/forex/v1/rates?page=26&per_page=100&from=2020-01-01&to=2026-12-29",
+      "http_status": 200,
+      "raw_sha256": "9f814044be67b601b8ceba904cad45ee61d8453e9327272605e5d065f141be03",
+      "row_count": 56,
+      "error": null
     }
   ]
 }
