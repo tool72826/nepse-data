@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T10:02:36.388Z",
+  "generated_at": "2026-12-29T11:14:02.650Z",
   "read_only_sources": {
     "universe_source": "data/derived/equity-panel-stats.json",
     "prices_dir": "data/prices",

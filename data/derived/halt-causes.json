@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T10:02:36.951Z",
+  "generated_at": "2026-12-29T11:14:03.171Z",
   "description_only": true,
   "registered_in_trials_jsonl": false,
   "note": "Descriptive lookup only (not a hypothesis test). Do NOT infer a cause when no matching notice or corporate-action entry is found.",
