@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T13:56:51.652Z",
+  "generated_at": "2026-12-29T18:59:18.344Z",
   "read_only_sources": {
     "universe_source": "data/derived/equity-panel-stats.json",
     "prices_dir": "data/prices",
@@ -20,7 +20,7 @@
     "first_session": "2026-05-27",
     "last_session": "2026-12-29",
     "date_basis": "row trading date (row.date ?? row.Date), fallback to file date only if row date is absent",
-    "total_rows_scanned": 50508,
+    "total_rows_scanned": 50526,
     "duplicate_symbol_date_rows_skipped": 716,
     "stale_snapshot_files": [
       {
@@ -41,30 +41,30 @@
       }
     ],
     "archive_wide_zero_volume_rows": 0,
-    "archive_wide_null_volume_rows": 1
+    "archive_wide_null_volume_rows": 0
   },
   "summary": {
     "total_symbol_sessions": 31098,
-    "total_present_bar_sessions": 30801,
-    "total_traded_sessions": 30801,
-    "total_missing_bar_sessions": 297,
+    "total_present_bar_sessions": 30804,
+    "total_traded_sessions": 30804,
+    "total_missing_bar_sessions": 294,
     "total_zero_volume_sessions": 0,
     "total_null_volume_sessions": 0,
-    "total_non_trading_sessions": 297,
-    "missing_pct_of_symbol_sessions": 0.955,
+    "total_non_trading_sessions": 294,
+    "missing_pct_of_symbol_sessions": 0.9454,
     "zero_volume_pct_of_symbol_sessions": 0,
-    "non_trading_pct_of_symbol_sessions": 0.955,
+    "non_trading_pct_of_symbol_sessions": 0.9454,
     "ambiguous_missing_share_of_non_trading_pct": 100,
     "missing_breakdown": {
       "leading_missing_sessions": 0,
       "interior_missing_sessions": 112,
-      "trailing_missing_sessions": 185,
-      "interior_share_of_missing_pct": 37.7104
+      "trailing_missing_sessions": 182,
+      "interior_share_of_missing_pct": 38.0952
     },
-    "symbols_with_any_missing_bar": 13,
+    "symbols_with_any_missing_bar": 12,
     "symbols_with_any_zero_volume_bar": 0,
     "symbols_with_any_null_volume_bar": 0,
-    "symbols_complete_all_sessions": 206,
+    "symbols_complete_all_sessions": 207,
     "flagged_15_consecutive_non_trading_count": 3,
     "flagged_15_missing_only_count": 3,
     "flagged_15_zero_only_count": 0,
@@ -303,20 +303,20 @@
       "status": "active",
       "bar_count_panel": 1030,
       "expected_sessions": 142,
-      "present_bar_sessions": 104,
-      "traded_sessions": 104,
-      "missing_bar_sessions": 38,
+      "present_bar_sessions": 105,
+      "traded_sessions": 105,
+      "missing_bar_sessions": 37,
       "zero_volume_sessions": 0,
       "null_volume_sessions": 0,
-      "non_trading_sessions": 38,
-      "missing_pct_of_calendar": 26.7606,
+      "non_trading_sessions": 37,
+      "missing_pct_of_calendar": 26.0563,
       "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 26.7606,
+      "non_trading_pct_of_calendar": 26.0563,
       "ambiguous_missing_share_of_non_trading_pct": 100,
       "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
+      "last_seen_in_calendar": "2026-12-29",
       "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
+      "trailing_missing_sessions": 0,
       "interior_missing_sessions": 37,
       "longest_non_trading_run": {
         "length": 7,
@@ -498,46 +498,6 @@
       "flagged_15_zero_only": false
     },
     {
-      "symbol": "SHLB",
-      "sector": "Microfinance",
-      "status": "active",
-      "bar_count_panel": 913,
-      "expected_sessions": 142,
-      "present_bar_sessions": 140,
-      "traded_sessions": 140,
-      "missing_bar_sessions": 2,
-      "zero_volume_sessions": 0,
-      "null_volume_sessions": 0,
-      "non_trading_sessions": 2,
-      "missing_pct_of_calendar": 1.4085,
-      "zero_volume_pct_of_calendar": 0,
-      "non_trading_pct_of_calendar": 1.4085,
-      "ambiguous_missing_share_of_non_trading_pct": 100,
-      "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
-      "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 1,
-      "longest_non_trading_run": {
-        "length": 1,
-        "start_date": "2026-11-04",
-        "end_date": "2026-11-04"
-      },
-      "longest_missing_only_run": {
-        "length": 1,
-        "start_date": "2026-11-04",
-        "end_date": "2026-11-04"
-      },
-      "longest_zero_only_run": {
-        "length": 0,
-        "start_date": null,
-        "end_date": null
-      },
-      "flagged_15_consecutive_non_trading": false,
-      "flagged_15_missing_only": false,
-      "flagged_15_zero_only": false
-    },
-    {
       "symbol": "TRH",
       "sector": "Hotels And Tourism",
       "status": "active",
@@ -658,10 +618,10 @@
       "flagged_15_zero_only": false
     },
     {
-      "symbol": "OHL",
-      "sector": "Hotels And Tourism",
+      "symbol": "SHLB",
+      "sector": "Microfinance",
       "status": "active",
-      "bar_count_panel": 1153,
+      "bar_count_panel": 913,
       "expected_sessions": 142,
       "present_bar_sessions": 141,
       "traded_sessions": 141,
@@ -674,19 +634,19 @@
       "non_trading_pct_of_calendar": 0.7042,
       "ambiguous_missing_share_of_non_trading_pct": 100,
       "first_seen_in_calendar": "2026-05-27",
-      "last_seen_in_calendar": "2026-12-23",
+      "last_seen_in_calendar": "2026-12-29",
       "leading_missing_sessions": 0,
-      "trailing_missing_sessions": 1,
-      "interior_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 1,
       "longest_non_trading_run": {
         "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
+        "start_date": "2026-11-04",
+        "end_date": "2026-11-04"
       },
       "longest_missing_only_run": {
         "length": 1,
-        "start_date": "2026-12-29",
-        "end_date": "2026-12-29"
+        "start_date": "2026-11-04",
+        "end_date": "2026-11-04"
       },
       "longest_zero_only_run": {
         "length": 0,
@@ -5940,6 +5900,46 @@
     {
       "symbol": "NYADI",
       "sector": "Hydro Power",
+      "status": "active",
+      "bar_count_panel": 1153,
+      "expected_sessions": 142,
+      "present_bar_sessions": 142,
+      "traded_sessions": 142,
+      "missing_bar_sessions": 0,
+      "zero_volume_sessions": 0,
+      "null_volume_sessions": 0,
+      "non_trading_sessions": 0,
+      "missing_pct_of_calendar": 0,
+      "zero_volume_pct_of_calendar": 0,
+      "non_trading_pct_of_calendar": 0,
+      "ambiguous_missing_share_of_non_trading_pct": null,
+      "first_seen_in_calendar": "2026-05-27",
+      "last_seen_in_calendar": "2026-12-29",
+      "leading_missing_sessions": 0,
+      "trailing_missing_sessions": 0,
+      "interior_missing_sessions": 0,
+      "longest_non_trading_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_missing_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "longest_zero_only_run": {
+        "length": 0,
+        "start_date": null,
+        "end_date": null
+      },
+      "flagged_15_consecutive_non_trading": false,
+      "flagged_15_missing_only": false,
+      "flagged_15_zero_only": false
+    },
+    {
+      "symbol": "OHL",
+      "sector": "Hotels And Tourism",
       "status": "active",
       "bar_count_panel": 1153,
       "expected_sessions": 142,

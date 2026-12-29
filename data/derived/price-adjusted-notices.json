@@ -1,50 +1,50 @@
 {
   "schema_version": "1.2",
-  "generated_at": "2026-12-29T13:56:54.476Z",
+  "generated_at": "2026-12-29T18:59:20.357Z",
   "trial_id": "TRIAL-0010",
   "prior_trial_id": "TRIAL-0009",
   "evidence_tier": "SOURCE_CONFIRMED",
   "evidence_tier_note": "NEPSE notice text accessed via ShareHub API (not official nepalstock.com host).",
   "config_modified": false,
   "read_only_source": "data/calendar/corporate-actions.json",
-  "source_calendar_entry_count": 14612,
+  "source_calendar_entry_count": 14624,
   "title_regex": "/price\\s*adjusted|adjusted\\s*price/i",
-  "matched_notice_count": 511,
+  "matched_notice_count": 515,
   "counts_by_kind": {
     "RIGHTS": 16,
-    "BONUS": 171,
+    "BONUS": 175,
     "CASH_ONLY": 17,
     "UNPARSED_NO_RS": 306,
     "UNSPECIFIED_PCT": 1
   },
   "date_span_all_matched": {
     "first_date": "2022-01-18",
-    "last_date": "2026-12-28",
+    "last_date": "2026-12-29",
     "counts_by_year": {
       "2022": 80,
       "2023": 127,
       "2024": 102,
       "2025": 120,
-      "2026": 82
+      "2026": 86
     }
   },
   "date_span_parsed_with_rs": {
-    "count": 205,
+    "count": 209,
     "first_date": "2022-02-24",
-    "last_date": "2026-12-28",
+    "last_date": "2026-12-29",
     "counts_by_year": {
       "2022": 31,
       "2023": 77,
       "2024": 35,
       "2025": 2,
-      "2026": 60
+      "2026": 64
     }
   },
   "bonus_formula_test": {
     "formula": "predicted = previous_close_rs / (1 + bonus_pct / 100); exact = |round(predicted, 2) - adjusted_price_rs| <= 0.01",
     "tolerance_rs": 0.01,
-    "n_parsed": 171,
-    "n_exact": 171,
+    "n_parsed": 175,
+    "n_exact": 175,
     "n_non_exact": 0,
     "exact_rate": 1,
     "non_exact_rows": []
@@ -547,13 +547,13 @@
       "tolerance_rs": 0.01,
       "note": "ledger_cash_pct directly equals Rs per share only under Rs 100 face value (used strictly as the requested hypothesis formula)."
     },
-    "n_bonus_notices_total": 171,
+    "n_bonus_notices_total": 175,
     "match_method_counts": {
-      "nearest_120d_prior": 164,
+      "nearest_120d_prior": 168,
       "unmatched": 7
     },
     "n_unmatched": 7,
-    "n_missing_ledger_pct": 29,
+    "n_missing_ledger_pct": 30,
     "n_excluded_bonus_pct_mismatch": 4,
     "groups": {
       "A_cash_zero_control": {
@@ -564,15 +564,15 @@
         "fits_neither": 0
       },
       "B_tax_cover_uninformative": {
-        "n": 83,
-        "fits_bonus_only": 83,
+        "n": 85,
+        "fits_bonus_only": 85,
         "fits_bonus_cash": 0,
         "fits_both": 0,
         "fits_neither": 0
       },
       "C_genuine_cash_decisive": {
-        "n": 45,
-        "fits_bonus_only": 45,
+        "n": 46,
+        "fits_bonus_only": 46,
         "fits_bonus_cash": 0,
         "fits_both": 0,
         "fits_neither": 0,
@@ -582,7 +582,7 @@
     "group_C_discrimination_margin": {
       "tolerance_rs": 0.01,
       "bonus_only_abs_diff_rs": {
-        "n": 45,
+        "n": 46,
         "min": 0,
         "p25": 0,
         "median": 0,
@@ -590,27 +590,27 @@
         "max": 0
       },
       "bonus_cash_abs_diff_rs": {
-        "n": 45,
+        "n": 46,
         "min": 0.03,
-        "p25": 4.33,
-        "median": 6.02,
-        "p75": 9.53,
+        "p25": 4.0825,
+        "median": 5.945,
+        "p75": 9.5275,
         "max": 25.32
       },
       "min_margin_vs_tolerance": 3,
-      "p25_margin_vs_tolerance": 433,
-      "median_margin_vs_tolerance": 602
+      "p25_margin_vs_tolerance": 408.25,
+      "median_margin_vs_tolerance": 594.5
     },
     "match_ambiguity": {
       "window_days": 120,
       "all_nearest_120d_prior": {
-        "n_total": 164,
-        "n_unambiguous": 75,
-        "n_ambiguous": 89,
+        "n_total": 168,
+        "n_unambiguous": 77,
+        "n_ambiguous": 91,
         "candidate_count_histogram": {
-          "1": 75,
-          "2": 63,
-          "3": 8,
+          "1": 77,
+          "2": 64,
+          "3": 9,
           "5": 17,
           "9": 1
         },
@@ -3700,16 +3700,81 @@
                 "status": null
               }
             ]
+          },
+          {
+            "notice_date": "2026-12-29",
+            "symbol": "USHEC",
+            "group": "B_tax_cover_uninformative",
+            "window_candidate_count": 2,
+            "chosen_announcement_date": "2026-12-23",
+            "chosen_fiscal_year": "2082/2083",
+            "window_candidates": [
+              {
+                "date": "2026-12-23",
+                "days_before_notice": 6,
+                "fiscal_year": "2082/2083",
+                "bonus_pct": 15,
+                "cash_pct": 0.7894,
+                "total_pct": 15.7894,
+                "status": "Open"
+              },
+              {
+                "date": "2026-12-22",
+                "days_before_notice": 7,
+                "fiscal_year": null,
+                "bonus_pct": null,
+                "cash_pct": null,
+                "total_pct": null,
+                "status": null
+              }
+            ]
+          },
+          {
+            "notice_date": "2026-12-29",
+            "symbol": "SWBBL",
+            "group": "MISSING_LEDGER_PCT",
+            "window_candidate_count": 3,
+            "chosen_announcement_date": "2026-12-11",
+            "chosen_fiscal_year": null,
+            "window_candidates": [
+              {
+                "date": "2026-12-11",
+                "days_before_notice": 18,
+                "fiscal_year": null,
+                "bonus_pct": null,
+                "cash_pct": null,
+                "total_pct": null,
+                "status": null
+              },
+              {
+                "date": "2026-11-23",
+                "days_before_notice": 36,
+                "fiscal_year": "2082/2083",
+                "bonus_pct": 4.75,
+                "cash_pct": 0.25,
+                "total_pct": 5,
+                "status": "Open"
+              },
+              {
+                "date": "2026-11-22",
+                "days_before_notice": 37,
+                "fiscal_year": null,
+                "bonus_pct": null,
+                "cash_pct": null,
+                "total_pct": null,
+                "status": null
+              }
+            ]
           }
         ]
       },
       "group_C_genuine_cash_decisive": {
-        "total_n": 45,
-        "n_unambiguous": 21,
+        "total_n": 46,
+        "n_unambiguous": 22,
         "n_ambiguous": 24,
         "unambiguous_subset_fit": {
-          "n": 21,
-          "fits_bonus_only": 21,
+          "n": 22,
+          "fits_bonus_only": 22,
           "fits_bonus_cash": 0,
           "fits_both": 0,
           "fits_neither": 0
@@ -4516,7 +4581,7 @@
       "ledger_rewritten": false,
       "swapped_fields_detection": {
         "rule": "ledger_bonus_pct != null && ledger_cash_pct != null && ledger_total_pct != null && notice_bonus_pct != null && |ledger_bonus_pct + ledger_cash_pct - ledger_total_pct| <= 1e-4 && |notice_bonus_pct - ledger_cash_pct| <= 1e-6 && |ledger_bonus_pct - ledger_cash_pct| > 1e-6",
-        "checked_matched_rows": 164,
+        "checked_matched_rows": 168,
         "detected_count": 1,
         "rows": [
           {
@@ -6896,6 +6961,66 @@
         "bonus_cash_abs_diff_rs": null,
         "fits_bonus_only": true,
         "fits_bonus_cash": null
+      },
+      {
+        "notice_date": "2026-12-29",
+        "symbol": "SWBBL",
+        "title_raw": "Price Adjusted - Swabalamban Laghubitta Bittiya Sanstha Limited (SWBBL)",
+        "text_plain": "Adjusted price of Swabalamban Laghubitta Bittiya Sanstha Limited (SWBBL) is Rs.637.61 for 4.75% Bonus shares on previous closing price of Rs.667.90",
+        "match_method": "nearest_120d_prior",
+        "window_candidate_count": 3,
+        "is_unambiguous_match": false,
+        "window_candidates": [
+          {
+            "date": "2026-12-11",
+            "days_before_notice": 18,
+            "fiscal_year": null,
+            "bonus_pct": null,
+            "cash_pct": null,
+            "total_pct": null,
+            "status": null
+          },
+          {
+            "date": "2026-11-23",
+            "days_before_notice": 36,
+            "fiscal_year": "2082/2083",
+            "bonus_pct": 4.75,
+            "cash_pct": 0.25,
+            "total_pct": 5,
+            "status": "Open"
+          },
+          {
+            "date": "2026-11-22",
+            "days_before_notice": 37,
+            "fiscal_year": null,
+            "bonus_pct": null,
+            "cash_pct": null,
+            "total_pct": null,
+            "status": null
+          }
+        ],
+        "notice_fiscal_year": null,
+        "ledger_fiscal_year": null,
+        "ledger_announcement_date": "2026-12-11",
+        "days_before_notice": 18,
+        "ledger_status": null,
+        "ledger_bonus_pct": null,
+        "ledger_cash_pct": null,
+        "ledger_total_pct": null,
+        "notice_bonus_pct": 4.75,
+        "previous_close_rs": 667.9,
+        "adjusted_price_rs": 637.61,
+        "bonus_pct_mismatch": null,
+        "swapped_fields_detected": false,
+        "tax_cover_ratio": null,
+        "is_tax_cover": false,
+        "group": "MISSING_LEDGER_PCT",
+        "bonus_only_pred": 637.61,
+        "bonus_cash_pred": null,
+        "bonus_only_abs_diff_rs": 0,
+        "bonus_cash_abs_diff_rs": null,
+        "fits_bonus_only": true,
+        "fits_bonus_cash": null
       }
     ],
     "group_C_rows": [
@@ -9020,6 +9145,48 @@
         "bonus_cash_pred": 4683.18,
         "bonus_only_abs_diff_rs": 0,
         "bonus_cash_abs_diff_rs": 0.46,
+        "fits_bonus_only": true,
+        "fits_bonus_cash": false
+      },
+      {
+        "notice_date": "2026-12-29",
+        "symbol": "SHEL",
+        "title_raw": "Price Adjusted - Singati Hydro Energy Limited (SHEL)",
+        "text_plain": "Adjusted price of Singati Hydro Energy Limited (SHEL) is Rs.288.86 for 5% Bonus shares on previous closing price of Rs.303.30",
+        "match_method": "nearest_120d_prior",
+        "window_candidate_count": 1,
+        "is_unambiguous_match": true,
+        "window_candidates": [
+          {
+            "date": "2026-12-21",
+            "days_before_notice": 8,
+            "fiscal_year": "2082/2083",
+            "bonus_pct": 5,
+            "cash_pct": 0.25,
+            "total_pct": 5.25,
+            "status": "NotAnnounced"
+          }
+        ],
+        "notice_fiscal_year": null,
+        "ledger_fiscal_year": "2082/2083",
+        "ledger_announcement_date": "2026-12-21",
+        "days_before_notice": 8,
+        "ledger_status": "NotAnnounced",
+        "ledger_bonus_pct": 5,
+        "ledger_cash_pct": 0.25,
+        "ledger_total_pct": 5.25,
+        "notice_bonus_pct": 5,
+        "previous_close_rs": 303.3,
+        "adjusted_price_rs": 288.86,
+        "bonus_pct_mismatch": false,
+        "swapped_fields_detected": false,
+        "tax_cover_ratio": 0.95,
+        "is_tax_cover": false,
+        "group": "C_genuine_cash_decisive",
+        "bonus_only_pred": 288.86,
+        "bonus_cash_pred": 288.62,
+        "bonus_only_abs_diff_rs": 0,
+        "bonus_cash_abs_diff_rs": 0.24,
         "fits_bonus_only": true,
         "fits_bonus_cash": false
       }
@@ -17531,6 +17698,201 @@
         "bonus_cash_abs_diff_rs": 0.83,
         "fits_bonus_only": true,
         "fits_bonus_cash": false
+      },
+      {
+        "notice_date": "2026-12-29",
+        "symbol": "USHEC",
+        "title_raw": "Price Adjusted - Upper Solu Hydro Electric Company Limited (USHEC)",
+        "text_plain": "Adjusted price of Upper Solu Hydro Electric Company Limited (USHEC) is Rs.454.78 for 15% Bonus shares on previous closing price of Rs.523.00",
+        "match_method": "nearest_120d_prior",
+        "window_candidate_count": 2,
+        "is_unambiguous_match": false,
+        "window_candidates": [
+          {
+            "date": "2026-12-23",
+            "days_before_notice": 6,
+            "fiscal_year": "2082/2083",
+            "bonus_pct": 15,
+            "cash_pct": 0.7894,
+            "total_pct": 15.7894,
+            "status": "Open"
+          },
+          {
+            "date": "2026-12-22",
+            "days_before_notice": 7,
+            "fiscal_year": null,
+            "bonus_pct": null,
+            "cash_pct": null,
+            "total_pct": null,
+            "status": null
+          }
+        ],
+        "notice_fiscal_year": null,
+        "ledger_fiscal_year": "2082/2083",
+        "ledger_announcement_date": "2026-12-23",
+        "days_before_notice": 6,
+        "ledger_status": "Open",
+        "ledger_bonus_pct": 15,
+        "ledger_cash_pct": 0.7894,
+        "ledger_total_pct": 15.7894,
+        "notice_bonus_pct": 15,
+        "previous_close_rs": 523,
+        "adjusted_price_rs": 454.78,
+        "bonus_pct_mismatch": false,
+        "swapped_fields_detected": false,
+        "tax_cover_ratio": 0.999907,
+        "is_tax_cover": true,
+        "group": "B_tax_cover_uninformative",
+        "bonus_only_pred": 454.78,
+        "bonus_cash_pred": 454.1,
+        "bonus_only_abs_diff_rs": 0,
+        "bonus_cash_abs_diff_rs": 0.68,
+        "fits_bonus_only": true,
+        "fits_bonus_cash": false
+      },
+      {
+        "notice_date": "2026-12-29",
+        "symbol": "SHEL",
+        "title_raw": "Price Adjusted - Singati Hydro Energy Limited (SHEL)",
+        "text_plain": "Adjusted price of Singati Hydro Energy Limited (SHEL) is Rs.288.86 for 5% Bonus shares on previous closing price of Rs.303.30",
+        "match_method": "nearest_120d_prior",
+        "window_candidate_count": 1,
+        "is_unambiguous_match": true,
+        "window_candidates": [
+          {
+            "date": "2026-12-21",
+            "days_before_notice": 8,
+            "fiscal_year": "2082/2083",
+            "bonus_pct": 5,
+            "cash_pct": 0.25,
+            "total_pct": 5.25,
+            "status": "NotAnnounced"
+          }
+        ],
+        "notice_fiscal_year": null,
+        "ledger_fiscal_year": "2082/2083",
+        "ledger_announcement_date": "2026-12-21",
+        "days_before_notice": 8,
+        "ledger_status": "NotAnnounced",
+        "ledger_bonus_pct": 5,
+        "ledger_cash_pct": 0.25,
+        "ledger_total_pct": 5.25,
+        "notice_bonus_pct": 5,
+        "previous_close_rs": 303.3,
+        "adjusted_price_rs": 288.86,
+        "bonus_pct_mismatch": false,
+        "swapped_fields_detected": false,
+        "tax_cover_ratio": 0.95,
+        "is_tax_cover": false,
+        "group": "C_genuine_cash_decisive",
+        "bonus_only_pred": 288.86,
+        "bonus_cash_pred": 288.62,
+        "bonus_only_abs_diff_rs": 0,
+        "bonus_cash_abs_diff_rs": 0.24,
+        "fits_bonus_only": true,
+        "fits_bonus_cash": false
+      },
+      {
+        "notice_date": "2026-12-29",
+        "symbol": "SWMF",
+        "title_raw": "Price Adjusted - Suryodaya Womi Laghubitta Bittiya Sanstha Limited (SWMF)",
+        "text_plain": "Adjusted price of Suryodaya Womi Laghubitta Bittiya Sanstha Limited (SWMF) is Rs.543.20 for 4.75% Bonus shares on previous closing price of Rs.569",
+        "match_method": "nearest_120d_prior",
+        "window_candidate_count": 1,
+        "is_unambiguous_match": true,
+        "window_candidates": [
+          {
+            "date": "2026-12-07",
+            "days_before_notice": 22,
+            "fiscal_year": "2082/2083",
+            "bonus_pct": 4.75,
+            "cash_pct": 0.25,
+            "total_pct": 5,
+            "status": "NotAnnounced"
+          }
+        ],
+        "notice_fiscal_year": null,
+        "ledger_fiscal_year": "2082/2083",
+        "ledger_announcement_date": "2026-12-07",
+        "days_before_notice": 22,
+        "ledger_status": "NotAnnounced",
+        "ledger_bonus_pct": 4.75,
+        "ledger_cash_pct": 0.25,
+        "ledger_total_pct": 5,
+        "notice_bonus_pct": 4.75,
+        "previous_close_rs": 569,
+        "adjusted_price_rs": 543.2,
+        "bonus_pct_mismatch": false,
+        "swapped_fields_detected": false,
+        "tax_cover_ratio": 1,
+        "is_tax_cover": true,
+        "group": "B_tax_cover_uninformative",
+        "bonus_only_pred": 543.2,
+        "bonus_cash_pred": 542.96,
+        "bonus_only_abs_diff_rs": 0,
+        "bonus_cash_abs_diff_rs": 0.24,
+        "fits_bonus_only": true,
+        "fits_bonus_cash": false
+      },
+      {
+        "notice_date": "2026-12-29",
+        "symbol": "SWBBL",
+        "title_raw": "Price Adjusted - Swabalamban Laghubitta Bittiya Sanstha Limited (SWBBL)",
+        "text_plain": "Adjusted price of Swabalamban Laghubitta Bittiya Sanstha Limited (SWBBL) is Rs.637.61 for 4.75% Bonus shares on previous closing price of Rs.667.90",
+        "match_method": "nearest_120d_prior",
+        "window_candidate_count": 3,
+        "is_unambiguous_match": false,
+        "window_candidates": [
+          {
+            "date": "2026-12-11",
+            "days_before_notice": 18,
+            "fiscal_year": null,
+            "bonus_pct": null,
+            "cash_pct": null,
+            "total_pct": null,
+            "status": null
+          },
+          {
+            "date": "2026-11-23",
+            "days_before_notice": 36,
+            "fiscal_year": "2082/2083",
+            "bonus_pct": 4.75,
+            "cash_pct": 0.25,
+            "total_pct": 5,
+            "status": "Open"
+          },
+          {
+            "date": "2026-11-22",
+            "days_before_notice": 37,
+            "fiscal_year": null,
+            "bonus_pct": null,
+            "cash_pct": null,
+            "total_pct": null,
+            "status": null
+          }
+        ],
+        "notice_fiscal_year": null,
+        "ledger_fiscal_year": null,
+        "ledger_announcement_date": "2026-12-11",
+        "days_before_notice": 18,
+        "ledger_status": null,
+        "ledger_bonus_pct": null,
+        "ledger_cash_pct": null,
+        "ledger_total_pct": null,
+        "notice_bonus_pct": 4.75,
+        "previous_close_rs": 667.9,
+        "adjusted_price_rs": 637.61,
+        "bonus_pct_mismatch": null,
+        "swapped_fields_detected": false,
+        "tax_cover_ratio": null,
+        "is_tax_cover": false,
+        "group": "MISSING_LEDGER_PCT",
+        "bonus_only_pred": 637.61,
+        "bonus_cash_pred": null,
+        "bonus_only_abs_diff_rs": 0,
+        "bonus_cash_abs_diff_rs": null,
+        "fits_bonus_only": true,
+        "fits_bonus_cash": null
       }
     ]
   },
@@ -32346,6 +32708,122 @@
       "bonus_predicted_rounded_2": null,
       "bonus_abs_diff_rs": null,
       "bonus_exact_within_0_01": null,
+      "rights_R_forward": null,
+      "rights_R_reverse": null,
+      "rights_sub_forward": null,
+      "rights_sub_reverse": null,
+      "cash_adjusted_equals_prev": null,
+      "cash_prev_minus_adjusted_rs": null,
+      "cash_implied_face_value": null
+    },
+    {
+      "date": "2026-12-29",
+      "year": "2026",
+      "symbol": "USHEC",
+      "event_type": "exchange_alert",
+      "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100",
+      "raw_sha256": "e43bf99e3e8f9ad0b2d7b23d7f7adbf9beac4d4c6a450f76f0e4a99d57904da3",
+      "title_raw": "Price Adjusted - Upper Solu Hydro Electric Company Limited (USHEC)",
+      "details_raw": "<p><span style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">Adjusted price of&nbsp;</span>Upper Solu Hydro Electric Company Limited (USHEC)<span style=\"color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;\">&nbsp;</span><span style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">is Rs.454.78 for 15% Bonus shares on previous closing price of Rs.523.00</span><br class=\"Apple-interchange-newline\"></p>",
+      "text_plain": "Adjusted price of Upper Solu Hydro Electric Company Limited (USHEC) is Rs.454.78 for 15% Bonus shares on previous closing price of Rs.523.00",
+      "adjusted_price_rs": 454.78,
+      "previous_close_rs": 523,
+      "bonus_pct": 15,
+      "rights_pct": null,
+      "right_share_ratio": null,
+      "cash_pct": null,
+      "notice_kind": "BONUS",
+      "bonus_predicted_rs": 454.782609,
+      "bonus_predicted_rounded_2": 454.78,
+      "bonus_abs_diff_rs": 0,
+      "bonus_exact_within_0_01": true,
+      "rights_R_forward": null,
+      "rights_R_reverse": null,
+      "rights_sub_forward": null,
+      "rights_sub_reverse": null,
+      "cash_adjusted_equals_prev": null,
+      "cash_prev_minus_adjusted_rs": null,
+      "cash_implied_face_value": null
+    },
+    {
+      "date": "2026-12-29",
+      "year": "2026",
+      "symbol": "SHEL",
+      "event_type": "exchange_alert",
+      "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100",
+      "raw_sha256": "e43bf99e3e8f9ad0b2d7b23d7f7adbf9beac4d4c6a450f76f0e4a99d57904da3",
+      "title_raw": "Price Adjusted - Singati Hydro Energy Limited (SHEL)",
+      "details_raw": "<p><span style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">Adjusted price of&nbsp;</span>Singati Hydro Energy Limited (SHEL) <span style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">is Rs.288.86 for 5% Bonus shares on previous closing price of Rs.303.30</span><br style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\" class=\"Apple-interchange-newline\"></p>",
+      "text_plain": "Adjusted price of Singati Hydro Energy Limited (SHEL) is Rs.288.86 for 5% Bonus shares on previous closing price of Rs.303.30",
+      "adjusted_price_rs": 288.86,
+      "previous_close_rs": 303.3,
+      "bonus_pct": 5,
+      "rights_pct": null,
+      "right_share_ratio": null,
+      "cash_pct": null,
+      "notice_kind": "BONUS",
+      "bonus_predicted_rs": 288.857143,
+      "bonus_predicted_rounded_2": 288.86,
+      "bonus_abs_diff_rs": 0,
+      "bonus_exact_within_0_01": true,
+      "rights_R_forward": null,
+      "rights_R_reverse": null,
+      "rights_sub_forward": null,
+      "rights_sub_reverse": null,
+      "cash_adjusted_equals_prev": null,
+      "cash_prev_minus_adjusted_rs": null,
+      "cash_implied_face_value": null
+    },
+    {
+      "date": "2026-12-29",
+      "year": "2026",
+      "symbol": "SWMF",
+      "event_type": "exchange_alert",
+      "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100",
+      "raw_sha256": "e43bf99e3e8f9ad0b2d7b23d7f7adbf9beac4d4c6a450f76f0e4a99d57904da3",
+      "title_raw": "Price Adjusted - Suryodaya Womi Laghubitta Bittiya Sanstha Limited (SWMF)",
+      "details_raw": "<p><span style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">Adjusted price of&nbsp;</span>Suryodaya Womi Laghubitta Bittiya Sanstha Limited (SWMF)<span style=\"color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;\">&nbsp;</span><span style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">is Rs.543.20 for 4.75% Bonus shares on previous closing price of Rs.569</span></p>",
+      "text_plain": "Adjusted price of Suryodaya Womi Laghubitta Bittiya Sanstha Limited (SWMF) is Rs.543.20 for 4.75% Bonus shares on previous closing price of Rs.569",
+      "adjusted_price_rs": 543.2,
+      "previous_close_rs": 569,
+      "bonus_pct": 4.75,
+      "rights_pct": null,
+      "right_share_ratio": null,
+      "cash_pct": null,
+      "notice_kind": "BONUS",
+      "bonus_predicted_rs": 543.198091,
+      "bonus_predicted_rounded_2": 543.2,
+      "bonus_abs_diff_rs": 0,
+      "bonus_exact_within_0_01": true,
+      "rights_R_forward": null,
+      "rights_R_reverse": null,
+      "rights_sub_forward": null,
+      "rights_sub_reverse": null,
+      "cash_adjusted_equals_prev": null,
+      "cash_prev_minus_adjusted_rs": null,
+      "cash_implied_face_value": null
+    },
+    {
+      "date": "2026-12-29",
+      "year": "2026",
+      "symbol": "SWBBL",
+      "event_type": "exchange_alert",
+      "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100",
+      "raw_sha256": "e43bf99e3e8f9ad0b2d7b23d7f7adbf9beac4d4c6a450f76f0e4a99d57904da3",
+      "title_raw": "Price Adjusted - Swabalamban Laghubitta Bittiya Sanstha Limited (SWBBL)",
+      "details_raw": "<p><span style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">Adjusted price of&nbsp;</span>Swabalamban Laghubitta Bittiya Sanstha Limited (SWBBL)<span style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">&nbsp;is Rs.637.61 for 4.75% Bonus shares on previous closing price of Rs.667.90</span></p>",
+      "text_plain": "Adjusted price of Swabalamban Laghubitta Bittiya Sanstha Limited (SWBBL) is Rs.637.61 for 4.75% Bonus shares on previous closing price of Rs.667.90",
+      "adjusted_price_rs": 637.61,
+      "previous_close_rs": 667.9,
+      "bonus_pct": 4.75,
+      "rights_pct": null,
+      "right_share_ratio": null,
+      "cash_pct": null,
+      "notice_kind": "BONUS",
+      "bonus_predicted_rs": 637.613365,
+      "bonus_predicted_rounded_2": 637.61,
+      "bonus_abs_diff_rs": 0,
+      "bonus_exact_within_0_01": true,
       "rights_R_forward": null,
       "rights_R_reverse": null,
       "rights_sub_forward": null,

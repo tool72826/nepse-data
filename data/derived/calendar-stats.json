@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-29T13:56:55.032Z",
+  "generated_at": "2026-12-29T18:59:20.805Z",
   "read_only_sources": {
     "calendar_file": "data/calendar/corporate-actions.json",
-    "calendar_updated_at": "2026-12-29T08:01:01.169Z",
+    "calendar_updated_at": "2026-12-29T17:57:25.136Z",
     "panel_stats_file": "data/derived/equity-panel-stats.json",
     "universe_min_bar_count": 750,
     "universe_219_count": 219,
     "price_panel_window_start": "2021-12-26"
   },
-  "total_entries": 14612,
+  "total_entries": 14624,
   "entries_by_event_type_x_date_basis": {
     "dividend_announcement": {
-      "_total": 2719,
-      "published_date": 1678,
+      "_total": 2720,
+      "published_date": 1679,
       "announcement_date": 1041
     },
     "book_closure": {
-      "_total": 2726,
-      "event_date": 1796,
+      "_total": 2728,
+      "event_date": 1798,
       "announcement_date": 930
     },
     "rights_opening": {
@@ -33,16 +33,16 @@
       "announcement_date": 128
     },
     "other_announcement": {
-      "_total": 6717,
-      "announcement_date": 6717
+      "_total": 6722,
+      "announcement_date": 6722
     },
     "trading_resumption": {
       "_total": 15,
       "announcement_date": 15
     },
     "exchange_alert": {
-      "_total": 1598,
-      "announcement_date": 1598
+      "_total": 1602,
+      "announcement_date": 1602
     },
     "trading_halt": {
       "_total": 81,
@@ -52,14 +52,14 @@
   "date_range_per_event_type": {
     "dividend_announcement": {
       "min_date": "2011-09-06",
-      "max_date": "2026-12-28",
-      "count": 2719,
+      "max_date": "2026-12-29",
+      "count": 2720,
       "null_date_count": 0
     },
     "book_closure": {
       "min_date": "2011-06-03",
       "max_date": "2027-01-07",
-      "count": 2726,
+      "count": 2728,
       "null_date_count": 0
     },
     "rights_opening": {
@@ -83,7 +83,7 @@
     "other_announcement": {
       "min_date": "2021-06-13",
       "max_date": "2026-12-29",
-      "count": 6717,
+      "count": 6722,
       "null_date_count": 0
     },
     "trading_resumption": {
@@ -94,8 +94,8 @@
     },
     "exchange_alert": {
       "min_date": "2021-08-01",
-      "max_date": "2026-12-28",
-      "count": 1598,
+      "max_date": "2026-12-29",
+      "count": 1602,
       "null_date_count": 0
     },
     "trading_halt": {
@@ -234,20 +234,20 @@
       "trading_halt": 3
     },
     "2026": {
-      "_total": 2655,
-      "dividend_announcement": 382,
+      "_total": 2665,
+      "dividend_announcement": 383,
       "book_closure": 339,
       "rights_opening": 3,
       "rights_closing": 3,
       "lock_in_expiry": 67,
-      "other_announcement": 1600,
+      "other_announcement": 1605,
       "trading_resumption": 7,
-      "exchange_alert": 248,
+      "exchange_alert": 252,
       "trading_halt": 6
     },
     "2027": {
-      "_total": 21,
-      "book_closure": 19,
+      "_total": 23,
+      "book_closure": 21,
       "rights_opening": 1,
       "rights_closing": 1
     }
@@ -258,7 +258,7 @@
     "by_event_type": {
       "book_closure": 435,
       "dividend_announcement": 384,
-      "exchange_alert": 409,
+      "exchange_alert": 410,
       "lock_in_expiry": 112,
       "other_announcement": 327,
       "rights_closing": 189,
@@ -270,15 +270,15 @@
   },
   "event_study_sample_size": {
     "definition": "book_closure rows with date_basis === \"event_date\", date >= \"2021-12-26\", and symbol in the 219-equity universe (bar_count >= 750).",
-    "book_closure_total": 2726,
-    "book_closure_date_basis_event_date": 1796,
+    "book_closure_total": 2728,
+    "book_closure_date_basis_event_date": 1798,
     "book_closure_event_date_null_date": 0,
-    "book_closure_event_date_in_panel_window": 761,
-    "book_closure_event_date_in_panel_window_and_219_universe": 556,
+    "book_closure_event_date_in_panel_window": 763,
+    "book_closure_event_date_in_panel_window_and_219_universe": 558,
     "distinct_symbols_in_sample": 178,
     "suspect_same_day_announced_in_sample": 0,
     "by_source": {
-      "dividend": 506,
+      "dividend": 508,
       "public-offering": 45,
       "announcement": 5
     },
@@ -289,7 +289,7 @@
       "2024": 106,
       "2025": 120,
       "2026": 105,
-      "2027": 15
+      "2027": 17
     }
   },
   "legacy_87_announcement_rows": {
@@ -444,21 +444,21 @@
     "date_basis": 0,
     "announced_at_null": 917,
     "announced_at_absent": 189,
-    "status_null_or_absent": 10523,
-    "source_status_null_or_absent": 10699,
-    "bonus_pct_null_or_absent": 11451,
-    "cash_pct_null_or_absent": 11451,
-    "total_pct_null_or_absent": 11451,
-    "right_share_ratio_null_or_absent": 13684
+    "status_null_or_absent": 10532,
+    "source_status_null_or_absent": 10708,
+    "bonus_pct_null_or_absent": 11460,
+    "cash_pct_null_or_absent": 11460,
+    "total_pct_null_or_absent": 11460,
+    "right_share_ratio_null_or_absent": 13696
   },
   "pagination_coverage": {
     "dividend_pages_fetched": 2,
-    "dividend_total_pages_reported_by_api": 17,
+    "dividend_total_pages_reported_by_api": 18,
     "public_offering_pages_fetched": 1,
     "public_offering_total_pages_reported_by_api": 11,
     "announcement_pages_fetched": 106,
     "announcement_total_pages_reported_by_api": 105,
-    "announcement_date_fallback_count_last_run": 8413
+    "announcement_date_fallback_count_last_run": 9
   },
   "notes": [
     "Read-only analysis on data/; no network requests and no modification of source files.",
