@@ -1,9 +1,9 @@
 {
   "date": "2026-12-29",
-  "fetched_at": "2026-12-29T08:01:00.416Z",
+  "fetched_at": "2026-12-29T17:57:24.357Z",
   "source_url": "https://sharehubnepal.com/data/api/v1/mutual-fund/nav",
   "http_status": 200,
-  "raw_sha256": "03d3c49ff5b2682fa4ea643ee466d6bb017e58aa087840bcc1630df26dbf45a1",
+  "raw_sha256": "ec602bd78317abfdbb3d8d4e087f3c1605322c344e3c3d6d9a9939f3de8341b9",
   "schema_version": "sharehub-mutual-fund-nav-v1",
   "row_count": 77,
   "nav_date_advanced_count": 1,
@@ -30,12 +30,12 @@
       "weekly_date": "2026-12-11",
       "monthly_nav": 10.82,
       "monthly_date": "Kartik 2083",
-      "ltp": 10.01,
-      "published_date": "2026-12-28",
-      "discount_percent": -7.57,
+      "ltp": 10,
+      "published_date": "2026-12-29",
+      "discount_percent": -7.58,
       "is_matured": false,
       "maturity_date": "2027-11-08",
-      "fund_manager": null,
+      "fund_manager": "Siddhartha Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -53,12 +53,12 @@
       "weekly_date": "2026-12-11",
       "monthly_nav": 9.76,
       "monthly_date": "Kartik 2083",
-      "ltp": 9.2,
-      "published_date": "2026-12-28",
-      "discount_percent": -4.56,
+      "ltp": 9.15,
+      "published_date": "2026-12-29",
+      "discount_percent": -4.49,
       "is_matured": false,
       "maturity_date": "2029-05-31",
-      "fund_manager": null,
+      "fund_manager": "Nabil Investment Banking Ltd.",
       "fund_sponsor": null
     },
     {
@@ -76,12 +76,12 @@
       "weekly_date": "2026-12-11",
       "monthly_nav": 10.7,
       "monthly_date": "Kartik 2083",
-      "ltp": 10,
-      "published_date": "2026-12-22",
-      "discount_percent": -6.63,
+      "ltp": 10.01,
+      "published_date": "2026-12-29",
+      "discount_percent": -6.19,
       "is_matured": false,
       "maturity_date": "2029-08-26",
-      "fund_manager": null,
+      "fund_manager": "Siddhartha Capital Ltd.",
       "fund_sponsor": null
     },
     {
@@ -100,11 +100,11 @@
       "monthly_nav": 10.15,
       "monthly_date": "Kartik 2083",
       "ltp": 9.19,
-      "published_date": "2026-12-23",
+      "published_date": "2026-12-29",
       "discount_percent": -8.28,
       "is_matured": false,
       "maturity_date": "2029-08-27",
-      "fund_manager": null,
+      "fund_manager": "NIC Asia Capital",
       "fund_sponsor": null
     },
     {
@@ -127,7 +127,7 @@
       "discount_percent": -2.38,
       "is_matured": false,
       "maturity_date": "2029-11-04",
-      "fund_manager": null,
+      "fund_manager": "Sunrise Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -145,12 +145,12 @@
       "weekly_date": "2026-12-11",
       "monthly_nav": 10.2,
       "monthly_date": "Mangsir 2083",
-      "ltp": 9.55,
-      "published_date": "2026-12-28",
-      "discount_percent": -6.37,
+      "ltp": 9.7,
+      "published_date": "2026-12-29",
+      "discount_percent": -4.9,
       "is_matured": false,
       "maturity_date": "2030-08-14",
-      "fund_manager": null,
+      "fund_manager": "Laxmi Capital Market Ltd.",
       "fund_sponsor": null
     },
     {
@@ -169,11 +169,11 @@
       "monthly_nav": 10.19,
       "monthly_date": "Kartik 2083",
       "ltp": 9.2,
-      "published_date": "2026-12-28",
+      "published_date": "2026-12-29",
       "discount_percent": -7.44,
       "is_matured": false,
       "maturity_date": "2028-02-23",
-      "fund_manager": null,
+      "fund_manager": "Sanima Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -191,12 +191,12 @@
       "weekly_date": "2026-12-11",
       "monthly_nav": 10.23,
       "monthly_date": "Mangsir 2083",
-      "ltp": 9.65,
-      "published_date": "2026-12-28",
-      "discount_percent": -5.67,
+      "ltp": 9.62,
+      "published_date": "2026-12-29",
+      "discount_percent": -5.96,
       "is_matured": false,
       "maturity_date": "2031-03-18",
-      "fund_manager": null,
+      "fund_manager": "Kumari Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -214,12 +214,12 @@
       "weekly_date": "2026-12-11",
       "monthly_nav": 9.88,
       "monthly_date": "Mangsir 2083",
-      "ltp": 8.9,
-      "published_date": "2026-12-28",
-      "discount_percent": -9.92,
+      "ltp": 9.05,
+      "published_date": "2026-12-29",
+      "discount_percent": -8.4,
       "is_matured": false,
       "maturity_date": "2031-03-26",
-      "fund_manager": null,
+      "fund_manager": "Sunrise Capital Ltd.",
       "fund_sponsor": null
     },
     {
@@ -238,11 +238,11 @@
       "monthly_nav": 12.48,
       "monthly_date": "Mangsir 2083",
       "ltp": 11.8,
-      "published_date": "2026-12-28",
+      "published_date": "2026-12-29",
       "discount_percent": -5.45,
       "is_matured": false,
       "maturity_date": "2028-06-21",
-      "fund_manager": null,
+      "fund_manager": "Prabhu Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -260,12 +260,12 @@
       "weekly_date": "2026-12-11",
       "monthly_nav": 9.86,
       "monthly_date": "Kartik 2083",
-      "ltp": 8.64,
-      "published_date": "2026-12-28",
-      "discount_percent": -10.47,
+      "ltp": 8.89,
+      "published_date": "2026-12-29",
+      "discount_percent": -7.88,
       "is_matured": false,
       "maturity_date": "2031-05-29",
-      "fund_manager": null,
+      "fund_manager": "NIBL Ace Capital Ltd",
       "fund_sponsor": null
     },
     {
@@ -284,11 +284,11 @@
       "monthly_nav": 9.43,
       "monthly_date": "Kartik 2083",
       "ltp": 8.73,
-      "published_date": "2026-12-28",
+      "published_date": "2026-12-29",
       "discount_percent": -5.42,
       "is_matured": false,
       "maturity_date": "2028-07-05",
-      "fund_manager": null,
+      "fund_manager": "NIC Asia Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -306,12 +306,12 @@
       "weekly_date": "2026-10-02",
       "monthly_nav": 10.22,
       "monthly_date": "Kartik 2083",
-      "ltp": 9.19,
-      "published_date": "2026-12-28",
-      "discount_percent": -8.37,
+      "ltp": 9.15,
+      "published_date": "2026-12-29",
+      "discount_percent": -8.77,
       "is_matured": false,
       "maturity_date": "2028-07-23",
-      "fund_manager": null,
+      "fund_manager": "RBB Merchant Bank Ltd",
       "fund_sponsor": null
     },
     {
@@ -329,12 +329,12 @@
       "weekly_date": "2026-12-11",
       "monthly_nav": 9.95,
       "monthly_date": "Kartik 2083",
-      "ltp": 8.98,
-      "published_date": "2026-12-28",
-      "discount_percent": -8.18,
+      "ltp": 9,
+      "published_date": "2026-12-29",
+      "discount_percent": -7.5,
       "is_matured": false,
       "maturity_date": "2031-09-23",
-      "fund_manager": null,
+      "fund_manager": "Nabil Investment Banking Limited",
       "fund_sponsor": null
     },
     {
@@ -352,12 +352,12 @@
       "weekly_date": "2026-12-11",
       "monthly_nav": 9.74,
       "monthly_date": "Kartik 2083",
-      "ltp": 9.51,
-      "published_date": "2026-12-28",
-      "discount_percent": -0.11,
+      "ltp": 9.2,
+      "published_date": "2026-12-29",
+      "discount_percent": -3.36,
       "is_matured": false,
       "maturity_date": "2031-09-08",
-      "fund_manager": null,
+      "fund_manager": "Mega Capital Markets Ltd",
       "fund_sponsor": null
     },
     {
@@ -375,12 +375,12 @@
       "weekly_date": "2026-12-11",
       "monthly_nav": 10.91,
       "monthly_date": "Mangsir 2083",
-      "ltp": 10.19,
-      "published_date": "2026-12-28",
-      "discount_percent": -6.6,
+      "ltp": 10.2,
+      "published_date": "2026-12-29",
+      "discount_percent": -6.51,
       "is_matured": false,
       "maturity_date": "2032-07-25",
-      "fund_manager": null,
+      "fund_manager": "Kumari Capital Ltd.",
       "fund_sponsor": null
     },
     {
@@ -399,11 +399,11 @@
       "monthly_nav": 10.13,
       "monthly_date": "Kartik 2083",
       "ltp": 8.91,
-      "published_date": "2026-12-28",
+      "published_date": "2026-12-29",
       "discount_percent": -10.18,
       "is_matured": false,
       "maturity_date": "2029-06-15",
-      "fund_manager": null,
+      "fund_manager": "NIC Asia Capital Ltd.",
       "fund_sponsor": null
     },
     {
@@ -421,12 +421,12 @@
       "weekly_date": "2026-10-02",
       "monthly_nav": 10.73,
       "monthly_date": "Kartik 2083",
-      "ltp": 9.99,
-      "published_date": "2026-12-28",
-      "discount_percent": -6.9,
+      "ltp": 9.97,
+      "published_date": "2026-12-29",
+      "discount_percent": -7.08,
       "is_matured": false,
       "maturity_date": "2032-07-28",
-      "fund_manager": null,
+      "fund_manager": "Global IME Capital Ltd",
       "fund_sponsor": null
     },
     {
@@ -442,14 +442,14 @@
       "daily_date": null,
       "weekly_nav": 10.64,
       "weekly_date": "2026-12-11",
-      "monthly_nav": 10.78,
-      "monthly_date": "Kartik 2083",
-      "ltp": 10.16,
-      "published_date": "2026-12-28",
-      "discount_percent": -3.97,
+      "monthly_nav": 10.58,
+      "monthly_date": "Mangsir 2083",
+      "ltp": 10.2,
+      "published_date": "2026-12-29",
+      "discount_percent": -3.59,
       "is_matured": false,
       "maturity_date": "2032-09-01",
-      "fund_manager": null,
+      "fund_manager": "NMB Capital Ltd.",
       "fund_sponsor": null
     },
     {
@@ -468,11 +468,11 @@
       "monthly_nav": 10.18,
       "monthly_date": "Kartik 2083",
       "ltp": 9.19,
-      "published_date": "2026-12-28",
+      "published_date": "2026-12-29",
       "discount_percent": -7.45,
       "is_matured": false,
       "maturity_date": "2033-11-27",
-      "fund_manager": null,
+      "fund_manager": "Sanima Capital Ltd",
       "fund_sponsor": null
     },
     {
@@ -491,11 +491,11 @@
       "monthly_nav": 10.02,
       "monthly_date": "Kartik 2083",
       "ltp": 9,
-      "published_date": "2026-12-28",
+      "published_date": "2026-12-29",
       "discount_percent": -8.72,
       "is_matured": false,
       "maturity_date": "2033-01-17",
-      "fund_manager": null,
+      "fund_manager": "NIBL Ace Capital Ltd",
       "fund_sponsor": null
     },
     {
@@ -514,11 +514,11 @@
       "monthly_nav": 9.88,
       "monthly_date": "Mangsir 2083",
       "ltp": 9.05,
-      "published_date": "2026-12-28",
+      "published_date": "2026-12-29",
       "discount_percent": -8.4,
       "is_matured": false,
       "maturity_date": "2032-02-12",
-      "fund_manager": null,
+      "fund_manager": "Sunrise Capital Ltd.",
       "fund_sponsor": null
     },
     {
@@ -536,12 +536,12 @@
       "weekly_date": "2026-12-04",
       "monthly_nav": 13.54,
       "monthly_date": "Mangsir 2083",
-      "ltp": 12.85,
-      "published_date": "2026-12-28",
-      "discount_percent": -5.1,
+      "ltp": 12.9,
+      "published_date": "2026-12-29",
+      "discount_percent": -4.73,
       "is_matured": false,
       "maturity_date": "2032-03-14",
-      "fund_manager": null,
+      "fund_manager": "Prabhu Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -560,11 +560,11 @@
       "monthly_nav": 10.07,
       "monthly_date": "Kartik 2083",
       "ltp": 8.92,
-      "published_date": "2026-12-28",
+      "published_date": "2026-12-29",
       "discount_percent": -11.42,
       "is_matured": false,
       "maturity_date": "2033-05-14",
-      "fund_manager": null,
+      "fund_manager": "Citizens Capital Ltd",
       "fund_sponsor": null
     },
     {
@@ -583,11 +583,11 @@
       "monthly_nav": 11.08,
       "monthly_date": "Kartik 2083",
       "ltp": 10.8,
-      "published_date": "2026-12-28",
-      "discount_percent": -2.35,
+      "published_date": "2026-12-29",
+      "discount_percent": -2.09,
       "is_matured": false,
       "maturity_date": "2033-04-30",
-      "fund_manager": null,
+      "fund_manager": "Siddhartha Capital Ltd.",
       "fund_sponsor": null
     },
     {
@@ -610,7 +610,7 @@
       "discount_percent": -8.89,
       "is_matured": false,
       "maturity_date": "2033-05-21",
-      "fund_manager": null,
+      "fund_manager": "RBB Merchant Banking Ltd.",
       "fund_sponsor": null
     },
     {
@@ -628,12 +628,12 @@
       "weekly_date": "2026-12-11",
       "monthly_nav": 9.91,
       "monthly_date": "Mangsir 2083",
-      "ltp": 8.8,
-      "published_date": "2026-12-28",
-      "discount_percent": -11.2,
+      "ltp": 9.06,
+      "published_date": "2026-12-29",
+      "discount_percent": -8.58,
       "is_matured": false,
       "maturity_date": "2033-09-03",
-      "fund_manager": null,
+      "fund_manager": "Laxmi Capital Market Ltd",
       "fund_sponsor": null
     },
     {
@@ -651,12 +651,12 @@
       "weekly_date": "2026-10-02",
       "monthly_nav": 11.02,
       "monthly_date": "Mangsir 2083",
-      "ltp": 11.89,
-      "published_date": "2026-12-28",
-      "discount_percent": 7.89,
+      "ltp": 11.8,
+      "published_date": "2026-12-29",
+      "discount_percent": 7.08,
       "is_matured": false,
       "maturity_date": "2033-10-01",
-      "fund_manager": null,
+      "fund_manager": "Himalayan Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -674,12 +674,12 @@
       "weekly_date": "2026-12-11",
       "monthly_nav": 10.03,
       "monthly_date": "Kartik 2083",
-      "ltp": 8.88,
-      "published_date": "2026-12-28",
-      "discount_percent": -9.2,
+      "ltp": 9.1,
+      "published_date": "2026-12-29",
+      "discount_percent": -6.95,
       "is_matured": false,
       "maturity_date": "2030-11-20",
-      "fund_manager": null,
+      "fund_manager": "Nic Asia Capital Ltd.",
       "fund_sponsor": null
     },
     {
@@ -697,12 +697,12 @@
       "weekly_date": "2026-12-11",
       "monthly_nav": 9.56,
       "monthly_date": "Kartik 2083",
-      "ltp": 8.52,
-      "published_date": "2026-12-28",
-      "discount_percent": -8.49,
+      "ltp": 8.71,
+      "published_date": "2026-12-29",
+      "discount_percent": -6.44,
       "is_matured": false,
       "maturity_date": "2036-02-07",
-      "fund_manager": null,
+      "fund_manager": "NIMB Ace Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -721,11 +721,11 @@
       "monthly_nav": 9.77,
       "monthly_date": "Mangsir 2083",
       "ltp": 9.1,
-      "published_date": "2026-12-28",
+      "published_date": "2026-12-29",
       "discount_percent": -6.86,
       "is_matured": false,
       "maturity_date": "2034-03-19",
-      "fund_manager": null,
+      "fund_manager": "Kumari Capital Ltd",
       "fund_sponsor": null
     },
     {
@@ -744,11 +744,11 @@
       "monthly_nav": 9.8,
       "monthly_date": "Mangsir 2083",
       "ltp": 8.94,
-      "published_date": "2026-12-28",
+      "published_date": "2026-12-29",
       "discount_percent": -8.78,
       "is_matured": false,
       "maturity_date": "2034-12-19",
-      "fund_manager": null,
+      "fund_manager": "Muktinath Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -764,14 +764,14 @@
       "daily_date": null,
       "weekly_nav": 10.04,
       "weekly_date": "2026-10-02",
-      "monthly_nav": 10.23,
-      "monthly_date": "Kartik 2083",
+      "monthly_nav": 9.96,
+      "monthly_date": "Mangsir 2083",
       "ltp": 9.11,
-      "published_date": "2026-12-28",
+      "published_date": "2026-12-29",
       "discount_percent": -8.53,
       "is_matured": false,
       "maturity_date": "2035-01-02",
-      "fund_manager": null,
+      "fund_manager": "Garima Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -787,14 +787,14 @@
       "daily_date": null,
       "weekly_nav": 10.12,
       "weekly_date": "2026-12-04",
-      "monthly_nav": 10.12,
-      "monthly_date": "Kartik 2083",
-      "ltp": 9,
-      "published_date": "2026-12-28",
-      "discount_percent": -10.36,
+      "monthly_nav": 10.04,
+      "monthly_date": "Mangsir 2083",
+      "ltp": 9.45,
+      "published_date": "2026-12-29",
+      "discount_percent": -5.88,
       "is_matured": false,
       "maturity_date": "2035-02-27",
-      "fund_manager": null,
+      "fund_manager": "NMB Capital Ltd",
       "fund_sponsor": null
     },
     {
@@ -813,11 +813,11 @@
       "monthly_nav": 10.39,
       "monthly_date": "Kartik 2083",
       "ltp": 9.55,
-      "published_date": "2026-12-28",
+      "published_date": "2026-12-29",
       "discount_percent": -6.65,
       "is_matured": false,
       "maturity_date": "2037-03-27",
-      "fund_manager": null,
+      "fund_manager": "RBB Merchant Banking Limited",
       "fund_sponsor": null
     },
     {
@@ -836,11 +836,11 @@
       "monthly_nav": 10.51,
       "monthly_date": "Kartik 2083",
       "ltp": 9.38,
-      "published_date": "2026-12-28",
+      "published_date": "2026-12-29",
       "discount_percent": -8.58,
       "is_matured": false,
       "maturity_date": "2035-05-02",
-      "fund_manager": null,
+      "fund_manager": "Reliable Investment and Merchant Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -858,12 +858,12 @@
       "weekly_date": "2026-10-02",
       "monthly_nav": 10.26,
       "monthly_date": "Kartik 2083",
-      "ltp": 8.9,
-      "published_date": "2026-12-28",
-      "discount_percent": -13.26,
+      "ltp": 9.01,
+      "published_date": "2026-12-29",
+      "discount_percent": -12.18,
       "is_matured": false,
       "maturity_date": "2035-07-18",
-      "fund_manager": null,
+      "fund_manager": "Global IME Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -881,12 +881,12 @@
       "weekly_date": "2026-09-11",
       "monthly_nav": 8.63,
       "monthly_date": "Kartik 2083",
-      "ltp": 8.15,
-      "published_date": "2026-12-28",
-      "discount_percent": -2.74,
+      "ltp": 8.3,
+      "published_date": "2026-12-29",
+      "discount_percent": -0.95,
       "is_matured": false,
       "maturity_date": "2035-09-15",
-      "fund_manager": null,
+      "fund_manager": "Himalayan Investment Banker Limited",
       "fund_sponsor": null
     },
     {
@@ -904,12 +904,12 @@
       "weekly_date": "2026-10-02",
       "monthly_nav": 10.22,
       "monthly_date": "Kartik 2083",
-      "ltp": 9.01,
-      "published_date": "2026-12-28",
-      "discount_percent": -9.54,
+      "ltp": 9.5,
+      "published_date": "2026-12-29",
+      "discount_percent": -4.62,
       "is_matured": false,
       "maturity_date": "2037-11-12",
-      "fund_manager": null,
+      "fund_manager": "RBB Merchant Banking Limited",
       "fund_sponsor": null
     },
     {
@@ -928,11 +928,11 @@
       "monthly_nav": 9.69,
       "monthly_date": "Mangsir 2083",
       "ltp": 8.9,
-      "published_date": "2026-12-28",
+      "published_date": "2026-12-29",
       "discount_percent": -8.15,
       "is_matured": false,
       "maturity_date": "2036-02-02",
-      "fund_manager": null,
+      "fund_manager": "Nepal Life Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -951,11 +951,11 @@
       "monthly_nav": 9.65,
       "monthly_date": "Kartik 2083",
       "ltp": 8.62,
-      "published_date": "2026-12-28",
+      "published_date": "2026-12-29",
       "discount_percent": -10.67,
       "is_matured": false,
       "maturity_date": "2036-01-18",
-      "fund_manager": null,
+      "fund_manager": "Citizens Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -973,12 +973,12 @@
       "weekly_date": "2026-12-11",
       "monthly_nav": 10.41,
       "monthly_date": "Kartik 2083",
-      "ltp": 9.61,
-      "published_date": "2026-12-28",
-      "discount_percent": -8.39,
+      "ltp": 9.72,
+      "published_date": "2026-12-29",
+      "discount_percent": -7.43,
       "is_matured": false,
       "maturity_date": "2038-06-18",
-      "fund_manager": null,
+      "fund_manager": "Siddhartha Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -996,12 +996,12 @@
       "weekly_date": "2026-12-11",
       "monthly_nav": 9.99,
       "monthly_date": "Mangsir 2083",
-      "ltp": 9.07,
-      "published_date": "2026-12-28",
-      "discount_percent": -9.21,
+      "ltp": 9.37,
+      "published_date": "2026-12-29",
+      "discount_percent": -6.21,
       "is_matured": false,
       "maturity_date": "2038-06-18",
-      "fund_manager": null,
+      "fund_manager": "Laxmi Sunrise Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -1019,12 +1019,12 @@
       "weekly_date": "2026-12-04",
       "monthly_nav": 10.2,
       "monthly_date": "Kartik 2083",
-      "ltp": 9.07,
-      "published_date": "2026-12-28",
-      "discount_percent": -9.75,
+      "ltp": 9.34,
+      "published_date": "2026-12-29",
+      "discount_percent": -7.06,
       "is_matured": false,
       "maturity_date": "2036-06-18",
-      "fund_manager": null,
+      "fund_manager": "Sanima Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -1042,12 +1042,12 @@
       "weekly_date": "2026-10-02",
       "monthly_nav": 10.06,
       "monthly_date": "Kartik 2083",
-      "ltp": 8.96,
-      "published_date": "2026-12-28",
-      "discount_percent": -10.04,
+      "ltp": 9,
+      "published_date": "2026-12-29",
+      "discount_percent": -9.64,
       "is_matured": false,
       "maturity_date": "2036-06-18",
-      "fund_manager": null,
+      "fund_manager": "Reliable Investment and Merchant Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -1065,12 +1065,12 @@
       "weekly_date": "2026-12-11",
       "monthly_nav": 10.02,
       "monthly_date": "Kartik 2083",
-      "ltp": 8.92,
-      "published_date": "2026-12-28",
-      "discount_percent": -10.53,
+      "ltp": 9,
+      "published_date": "2026-12-29",
+      "discount_percent": -9.73,
       "is_matured": false,
       "maturity_date": "2036-10-07",
-      "fund_manager": null,
+      "fund_manager": "NIC Asia Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -1088,12 +1088,12 @@
       "weekly_date": null,
       "monthly_nav": 9.92,
       "monthly_date": "Mangsir 2083",
-      "ltp": 9.03,
-      "published_date": "2026-12-28",
-      "discount_percent": -8.97,
+      "ltp": 9.15,
+      "published_date": "2026-12-29",
+      "discount_percent": -7.76,
       "is_matured": false,
       "maturity_date": "2036-10-13",
-      "fund_manager": null,
+      "fund_manager": "Muktinath Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -1178,8 +1178,8 @@
       "daily_date": "2026-12-21",
       "weekly_nav": 10.24,
       "weekly_date": "2026-12-11",
-      "monthly_nav": 10.33,
-      "monthly_date": "Kartik 2083",
+      "monthly_nav": 10.17,
+      "monthly_date": "Mangsir 2083",
       "ltp": null,
       "published_date": null,
       "discount_percent": null,
@@ -1408,8 +1408,8 @@
       "daily_date": "2026-12-21",
       "weekly_nav": 9.79,
       "weekly_date": "2026-10-09",
-      "monthly_nav": 9.89,
-      "monthly_date": "Kartik 2083",
+      "monthly_nav": 9.72,
+      "monthly_date": "Mangsir 2083",
       "ltp": null,
       "published_date": null,
       "discount_percent": null,
@@ -1438,7 +1438,7 @@
       "discount_percent": 1.05,
       "is_matured": true,
       "maturity_date": "2023-03-24",
-      "fund_manager": null,
+      "fund_manager": "Global IME Capital Ltd.",
       "fund_sponsor": null
     },
     {
@@ -1461,7 +1461,7 @@
       "discount_percent": -5.21,
       "is_matured": true,
       "maturity_date": "2024-06-12",
-      "fund_manager": null,
+      "fund_manager": "Laxmi Capital Market Llimited",
       "fund_sponsor": null
     },
     {
@@ -1484,7 +1484,7 @@
       "discount_percent": -6.38,
       "is_matured": true,
       "maturity_date": "2017-12-24",
-      "fund_manager": null,
+      "fund_manager": "Siddhartha Capital Ltd.and Growmore Merchant Banker Ltd.",
       "fund_sponsor": null
     },
     {
@@ -1507,7 +1507,7 @@
       "discount_percent": -5.95,
       "is_matured": true,
       "maturity_date": "2020-03-25",
-      "fund_manager": null,
+      "fund_manager": "Laxmi Capital Market Ltd.",
       "fund_sponsor": null
     },
     {
@@ -1530,7 +1530,7 @@
       "discount_percent": -4.99,
       "is_matured": true,
       "maturity_date": "2024-01-11",
-      "fund_manager": null,
+      "fund_manager": "NIBL Capital Markets Limited.",
       "fund_sponsor": null
     },
     {
@@ -1553,7 +1553,7 @@
       "discount_percent": 41.51,
       "is_matured": true,
       "maturity_date": "2022-01-06",
-      "fund_manager": null,
+      "fund_manager": "NIBL Capital Mrkets Ltd.",
       "fund_sponsor": null
     },
     {
@@ -1576,7 +1576,7 @@
       "discount_percent": -5.17,
       "is_matured": true,
       "maturity_date": "2023-10-26",
-      "fund_manager": null,
+      "fund_manager": "NMB Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -1599,7 +1599,7 @@
       "discount_percent": -2.82,
       "is_matured": true,
       "maturity_date": "2019-10-20",
-      "fund_manager": null,
+      "fund_manager": "NMB Capital Ltd.",
       "fund_sponsor": null
     },
     {
@@ -1622,7 +1622,7 @@
       "discount_percent": -4.91,
       "is_matured": true,
       "maturity_date": "2018-04-12",
-      "fund_manager": null,
+      "fund_manager": "Nabil Investment Banking Ltd.",
       "fund_sponsor": null
     },
     {
@@ -1645,7 +1645,7 @@
       "discount_percent": -3.98,
       "is_matured": true,
       "maturity_date": "2023-11-06",
-      "fund_manager": null,
+      "fund_manager": "Nabil Investment Banking Limited.",
       "fund_sponsor": null
     },
     {
@@ -1668,7 +1668,7 @@
       "discount_percent": -3.35,
       "is_matured": true,
       "maturity_date": "2024-12-26",
-      "fund_manager": null,
+      "fund_manager": "Sanima Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -1691,7 +1691,7 @@
       "discount_percent": -4.15,
       "is_matured": true,
       "maturity_date": "2019-07-22",
-      "fund_manager": null,
+      "fund_manager": "Siddhartha Capital Ltd.and Growmore Merchant Banker Ltd.",
       "fund_sponsor": null
     },
     {
@@ -1714,7 +1714,7 @@
       "discount_percent": -3.3,
       "is_matured": true,
       "maturity_date": "2025-03-02",
-      "fund_manager": null,
+      "fund_manager": "CBIL Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -1737,7 +1737,7 @@
       "discount_percent": -5.13,
       "is_matured": true,
       "maturity_date": "2025-03-12",
-      "fund_manager": null,
+      "fund_manager": "NIC Asia Capital Limited",
       "fund_sponsor": null
     },
     {
@@ -1760,7 +1760,7 @@
       "discount_percent": -1.69,
       "is_matured": true,
       "maturity_date": "2026-07-05",
-      "fund_manager": null,
+      "fund_manager": "CBIL Capital Ltd.",
       "fund_sponsor": null
     },
     {
@@ -1783,7 +1783,7 @@
       "discount_percent": -2.91,
       "is_matured": true,
       "maturity_date": "2026-08-28",
-      "fund_manager": null,
+      "fund_manager": "NMB Capital Limited",
       "fund_sponsor": null
     }
   ]

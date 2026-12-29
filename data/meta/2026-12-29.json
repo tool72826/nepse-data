@@ -1,11 +1,11 @@
 {
   "date": "2026-12-29",
   "status": "ok",
-  "fetched_at": "2026-12-29T08:00:59.416Z",
+  "fetched_at": "2026-12-29T17:57:23.460Z",
   "source_url": "https://sharehubnepal.com/live/api/v1/nepselive/live-nepse",
   "http_status": 200,
-  "row_count": 341,
-  "raw_sha256": "149259f7bb3c88c4187e98b053016f5200f748d9532674a50ce5878385c03a1a",
+  "row_count": 359,
+  "raw_sha256": "6b59c2a74d6dc27adfb49d1c81dbf29708537426adbc475ea731f494fbdc66d3",
   "schema_version": "sharehub-live-v1-unadjusted",
   "price_basis": "UNADJUSTED",
   "gaps": [],
@@ -20,8 +20,8 @@
       "source_url": "https://sharehubnepal.com/live/api/v1/nepselive/live-nepse",
       "http_status": 200,
       "error": null,
-      "row_count": 341,
-      "raw_sha256": "149259f7bb3c88c4187e98b053016f5200f748d9532674a50ce5878385c03a1a"
+      "row_count": 359,
+      "raw_sha256": "6b59c2a74d6dc27adfb49d1c81dbf29708537426adbc475ea731f494fbdc66d3"
     }
   ]
 }
