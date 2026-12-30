@@ -1,6 +1,31 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T18:59:18.837Z",
+  "generated_at": "2026-12-30T03:49:30.303Z",
+  "input_snapshot": {
+    "inputs": [
+      {
+        "path": "data/securities/master.json",
+        "exists": true,
+        "size_bytes": 743328
+      },
+      {
+        "path": "data/notices",
+        "exists": true,
+        "size_bytes": 602786,
+        "file_count": 3
+      },
+      {
+        "path": "data/calendar/corporate-actions.json",
+        "exists": true,
+        "size_bytes": 12551646
+      }
+    ],
+    "counts": {
+      "calendar_entry_count": 14624,
+      "price_file_count": 144,
+      "matched_notice_count": 515
+    }
+  },
   "description_only": true,
   "registered_in_trials_jsonl": false,
   "note": "Descriptive lookup only (not a hypothesis test). Do NOT infer a cause when no matching notice or corporate-action entry is found.",

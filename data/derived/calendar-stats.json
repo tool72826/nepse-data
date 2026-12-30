@@ -1,5 +1,24 @@
 {
-  "generated_at": "2026-12-29T18:59:20.805Z",
+  "generated_at": "2026-12-30T03:49:35.155Z",
+  "input_snapshot": {
+    "inputs": [
+      {
+        "path": "data/calendar/corporate-actions.json",
+        "exists": true,
+        "size_bytes": 12551646
+      },
+      {
+        "path": "data/derived/equity-panel-stats.json",
+        "exists": true,
+        "size_bytes": 169171
+      }
+    ],
+    "counts": {
+      "calendar_entry_count": 14624,
+      "price_file_count": 144,
+      "matched_notice_count": 515
+    }
+  },
   "read_only_sources": {
     "calendar_file": "data/calendar/corporate-actions.json",
     "calendar_updated_at": "2026-12-29T17:57:25.136Z",

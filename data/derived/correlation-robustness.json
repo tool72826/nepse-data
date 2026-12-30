@@ -1,6 +1,26 @@
 {
-  "generated_at": "2026-12-29T18:59:16.993Z",
+  "generated_at": "2026-12-30T03:49:26.617Z",
   "price_basis": "UNADJUSTED",
+  "input_snapshot": {
+    "inputs": [
+      {
+        "path": "data/derived/equity-panel-stats.json",
+        "exists": true,
+        "size_bytes": 169171
+      },
+      {
+        "path": "data/history/daily",
+        "exists": true,
+        "size_bytes": 48879348,
+        "file_count": 981
+      }
+    ],
+    "counts": {
+      "calendar_entry_count": 14624,
+      "price_file_count": 144,
+      "matched_notice_count": 515
+    }
+  },
   "universe_symbol_count": 219,
   "warning_corporate_actions": "Prices are UNADJUSTED (ShareHub isAdjust is non-functional). Corporate actions will distort close-to-close log returns.",
   "side_by_side": [

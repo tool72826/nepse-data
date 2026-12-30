@@ -1,7 +1,38 @@
 {
   "schema_version": "1.6",
-  "generated_at": "2026-12-29T18:59:19.744Z",
+  "generated_at": "2026-12-30T03:49:31.970Z",
   "trial_id": "TRIAL-0007",
+  "input_snapshot": {
+    "inputs": [
+      {
+        "path": "data/history/daily",
+        "exists": true,
+        "size_bytes": 48879348,
+        "file_count": 981
+      },
+      {
+        "path": "data/prices",
+        "exists": true,
+        "size_bytes": 25151837,
+        "file_count": 144
+      },
+      {
+        "path": "data/calendar/corporate-actions.json",
+        "exists": true,
+        "size_bytes": 12551646
+      },
+      {
+        "path": "data/securities/master.json",
+        "exists": true,
+        "size_bytes": 743328
+      }
+    ],
+    "counts": {
+      "calendar_entry_count": 14624,
+      "price_file_count": 144,
+      "matched_notice_count": 515
+    }
+  },
   "evidence_only": true,
   "config_modified": false,
   "confounding_notice": "The earlier Class 4 Form A fit was confounded by tax-cover cash and is NOT evidence about cash adjustment.",

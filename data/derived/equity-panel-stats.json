@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-29T18:59:15.657Z",
+  "generated_at": "2026-12-30T03:49:23.857Z",
   "price_basis": "UNADJUSTED",
+  "input_snapshot": {
+    "inputs": [
+      {
+        "path": "data/history/daily",
+        "exists": true,
+        "size_bytes": 48879348,
+        "file_count": 981
+      },
+      {
+        "path": "data/securities/master.json",
+        "exists": true,
+        "size_bytes": 743328
+      },
+      {
+        "path": "data/prices",
+        "exists": true,
+        "size_bytes": 25151837,
+        "file_count": 144
+      }
+    ],
+    "counts": {
+      "calendar_entry_count": 14624,
+      "price_file_count": 144,
+      "matched_notice_count": 515
+    }
+  },
   "read_only_sources": {
     "daily_history_dir": "data/history/daily/",
     "daily_history_files": 981,

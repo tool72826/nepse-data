@@ -1,7 +1,26 @@
 {
   "schema_version": "1.2",
-  "generated_at": "2026-12-29T18:59:20.357Z",
+  "generated_at": "2026-12-30T03:49:33.154Z",
   "trial_id": "TRIAL-0010",
+  "input_snapshot": {
+    "inputs": [
+      {
+        "path": "data/calendar/corporate-actions.json",
+        "exists": true,
+        "size_bytes": 12551646
+      },
+      {
+        "path": "data/derived/adjustment-determination.json",
+        "exists": true,
+        "size_bytes": 8067658
+      }
+    ],
+    "counts": {
+      "calendar_entry_count": 14624,
+      "price_file_count": 144,
+      "matched_notice_count": 515
+    }
+  },
   "prior_trial_id": "TRIAL-0009",
   "evidence_tier": "SOURCE_CONFIRMED",
   "evidence_tier_note": "NEPSE notice text accessed via ShareHub API (not official nepalstock.com host).",

@@ -1,6 +1,31 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T18:59:18.344Z",
+  "generated_at": "2026-12-30T03:49:29.338Z",
+  "input_snapshot": {
+    "inputs": [
+      {
+        "path": "data/derived/equity-panel-stats.json",
+        "exists": true,
+        "size_bytes": 169171
+      },
+      {
+        "path": "data/securities/master.json",
+        "exists": true,
+        "size_bytes": 743328
+      },
+      {
+        "path": "data/prices",
+        "exists": true,
+        "size_bytes": 25151837,
+        "file_count": 144
+      }
+    ],
+    "counts": {
+      "calendar_entry_count": 14624,
+      "price_file_count": 144,
+      "matched_notice_count": 515
+    }
+  },
   "read_only_sources": {
     "universe_source": "data/derived/equity-panel-stats.json",
     "prices_dir": "data/prices",
