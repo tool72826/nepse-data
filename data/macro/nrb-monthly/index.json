@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "dataset": "nrb_monthly_statistics_index",
-  "updated_at": "2026-12-30T16:25:52.436Z",
+  "updated_at": "2026-12-30T17:41:41.682Z",
   "source_url": "https://www.nrb.org.np/category/monthly-statistics/",
   "pages_crawled": 19,
   "max_page_discovered": 19,
@@ -18,7 +18,7 @@
       "page": 1,
       "source_url": "https://www.nrb.org.np/category/monthly-statistics/",
       "http_status": 200,
-      "raw_sha256": "60a373d3b7fa8beb0bc1d7f7dfbc3121463f2605edc9a54e1e2c39e62b5e39c9",
+      "raw_sha256": "0cacd298e5923b540218b590d5b48f0008bef43bddb7957ba8ebc865218194f7",
       "items_found": 10,
       "xlsx_found": 10,
       "error": null

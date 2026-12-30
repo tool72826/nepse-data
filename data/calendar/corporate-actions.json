@@ -1,6 +1,6 @@
 {
   "schema_version": "sharehub-corporate-actions-v1",
-  "updated_at": "2026-12-30T16:23:50.178Z",
+  "updated_at": "2026-12-30T17:40:03.027Z",
   "source_url": "https://sharehubnepal.com/data/api/v1/dividend?Page=1&Size=100",
   "source_urls": [
     "https://sharehubnepal.com/data/api/v1/dividend?Page=1&Size=100",
@@ -124,8 +124,8 @@
     "https://sharehubnepal.com/data/api/v1/announcement?Page=105&Size=100",
     "https://sharehubnepal.com/data/api/v1/announcement?Page=106&Size=100"
   ],
-  "raw_sha256": "edfdba0eb2943d667c31e68c206e9f9127d30c956b741d0f54a0890d8bfd4bcc",
-  "entry_count": 14624,
+  "raw_sha256": "b0a9ab091be31404aecfebba297e50f2879d2f300130c0519c30f9fcf39e3157",
+  "entry_count": 14626,
   "warnings": [
     "Append-only ledger: existing entries are never overwritten or removed.",
     "date_basis is assigned per event_type (dividend_announcement -> \"published_date\"; book_closure, rights windows, lock_in_expiry -> \"event_date\"), except announcement rows falling back to announcementDate when eventDate is null use date_basis=\"announcement_date\".",
@@ -223,8 +223,8 @@
     ]
   },
   "last_run": {
-    "fetched_at": "2026-12-30T16:23:50.178Z",
-    "appended_total": 0,
+    "fetched_at": "2026-12-30T17:40:03.027Z",
+    "appended_total": 2,
     "date_basis_migrated": 0,
     "dividend_pages_fetched": 1,
     "dividend_total_pages_reported_by_api": 18,
@@ -232,7 +232,7 @@
     "public_offering_total_pages_reported_by_api": 11,
     "announcement_pages_fetched": 106,
     "announcement_total_pages_reported_by_api": 105,
-    "announcement_date_fallback_count": 0,
+    "announcement_date_fallback_count": 2,
     "sources": [
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/dividend?Page=1&Size=100",
@@ -245,7 +245,7 @@
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/public-offering?Page=1&Size=100",
         "http_status": 200,
-        "raw_sha256": "ece973a97d394d59e711985801dc1b4b373d286e1da3ab3b7b871ed6b1f8ce08",
+        "raw_sha256": "6406060c7e2d6f5a52567ee47c9546fb2ab0afb8e28fb481b6a326f0d7cb4a37",
         "extracted": 11,
         "appended": 0,
         "error": null
@@ -253,9 +253,9 @@
       {
         "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100",
         "http_status": 200,
-        "raw_sha256": "c3c384fa939d0a30085607658a79f47ee7c4f6bb372c65afbf67f2cd069f88f0",
+        "raw_sha256": "248f3488415d1f04174fdb3f32971069c01dc871e5c5052aabb639c117c9e6be",
         "extracted": 100,
-        "appended": 0,
+        "appended": 2,
         "error": null
       },
       {
@@ -234201,6 +234201,40 @@
       "details": "<p> Annual General Meeting of CGH\nFiscal Year: 2082-2083\nAGM Type: AGM\nAGM Date: 1/14/2027\nAGM No: 17\nBook Close Date: 12/28/2026 </p>",
       "title": "AGM Notice [CGH]",
       "attachment_url": "https://www.nepalstock.com/api/nots/security/fetchFiles?fileLocation=Chandragiri_Hills_Limited/Company News/2026-12-22/Chandragirihills 17 AGM Notice_1797952807655.pdf"
+    },
+    {
+      "symbol": "NIL",
+      "event_type": "other_announcement",
+      "date": "2026-12-28",
+      "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100",
+      "raw_sha256": "248f3488415d1f04174fdb3f32971069c01dc871e5c5052aabb639c117c9e6be",
+      "fetched_at": "2026-12-30T17:40:03.027Z",
+      "date_basis": "announcement_date",
+      "announced_at": "2026-12-28",
+      "source_status": null,
+      "source_category": "Nepse Circular",
+      "source_type": "Announcement",
+      "security_name": "Neco Insurance Limited",
+      "details": "<p>Information letter regarding book close.</p>",
+      "title": "information letter [NIL]",
+      "attachment_url": "https://www.nepalstock.com/api/nots/security/fetchFiles?fileLocation=nil_user/2026-12-28/letter to nepse_1798464371771.pdf"
+    },
+    {
+      "symbol": "ULHC",
+      "event_type": "other_announcement",
+      "date": "2026-12-23",
+      "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100",
+      "raw_sha256": "248f3488415d1f04174fdb3f32971069c01dc871e5c5052aabb639c117c9e6be",
+      "fetched_at": "2026-12-30T17:40:03.027Z",
+      "date_basis": "announcement_date",
+      "announced_at": "2026-12-23",
+      "source_status": null,
+      "source_category": "Nepse Circular",
+      "source_type": "Announcement",
+      "security_name": "Upper Lohore Khola Hydropower Company Limited",
+      "details": "<p> Annual General Meeting of ULHC\nFiscal Year: 2082-2083\nAGM Type: AGM\nAGM Date: 1/14/2027\nAGM No: 6\nBook Close Date: 1/1/2027 </p>",
+      "title": "AGM [ULHC]",
+      "attachment_url": "https://www.nepalstock.com/api/nots/security/fetchFiles?fileLocation=Upper_Lohore_Khola_Hydropower_Company_Limited/Company News/2026-12-23/3x25_Notice AGM Upper Lohori Khola_1798000709415.pdf"
     }
   ]
 }

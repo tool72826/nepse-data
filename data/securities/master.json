@@ -1,6 +1,6 @@
 {
   "schema_version": "sharehub-security-v1-append-only",
-  "updated_at": "2026-12-30T16:25:48.382Z",
+  "updated_at": "2026-12-30T17:41:37.374Z",
   "total_securities": 981,
   "counts_by_status": {
     "active": 663,

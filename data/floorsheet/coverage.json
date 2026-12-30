@@ -12,7 +12,7 @@
     "tier1": "data/floorsheet/YYYY-MM-DD.json (broker_totals[], symbol_totals[] w/ distinct_buyers/distinct_sellers)",
     "tier2": "data/floorsheet/pairs/YYYY-MM-DD.json (symbols[] + tuple [broker,symbol_idx,buy_amt,sell_amt,buy_qty,sell_qty,trades])"
   },
-  "fetched_at": "2026-12-30T16:27:40.604Z",
+  "fetched_at": "2026-12-30T17:43:51.178Z",
   "date_range": {
     "min_present_date": "2026-07-20",
     "max_present_date": "2026-12-29"
