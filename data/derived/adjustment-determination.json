@@ -1,7 +1,23 @@
 {
-  "schema_version": "1.6",
-  "generated_at": "2026-12-30T03:49:31.970Z",
-  "trial_id": "TRIAL-0007",
+  "schema_version": "1.7",
+  "generated_at": "2026-12-30T18:38:17.440Z",
+  "trial_id": "TRIAL-0015",
+  "session_distance_regime_audit": {
+    "trial_id": "TRIAL-0015",
+    "regime_change_date": "2026-04-06",
+    "regime_before": "Sun-Thu (UTC dow 0..4)",
+    "regime_on_or_after": "Mon-Fri (UTC dow 1..5)",
+    "n_included_events_total": 520,
+    "n_pre_cutoff_events": 447,
+    "n_post_cutoff_events": 71,
+    "n_spanning_cutoff_events": 0,
+    "n_events_changed_distance_value": 2,
+    "n_events_changed_stale_anchor_status": 0,
+    "stale_to_non_stale_count": 0,
+    "non_stale_to_stale_count": 0,
+    "post_2026_07_23_changed_stale_count": 0,
+    "changed_stale_anchor_events": []
+  },
   "input_snapshot": {
     "inputs": [
       {
@@ -13,13 +29,13 @@
       {
         "path": "data/prices",
         "exists": true,
-        "size_bytes": 25151837,
-        "file_count": 144
+        "size_bytes": 25395201,
+        "file_count": 145
       },
       {
         "path": "data/calendar/corporate-actions.json",
         "exists": true,
-        "size_bytes": 12551646
+        "size_bytes": 12553174
       },
       {
         "path": "data/securities/master.json",
@@ -28,8 +44,8 @@
       }
     ],
     "counts": {
-      "calendar_entry_count": 14624,
-      "price_file_count": 144,
+      "calendar_entry_count": 14626,
+      "price_file_count": 145,
       "matched_notice_count": 515
     }
   },
@@ -41,24 +57,24 @@
   "note": "The earlier Class 4 Form A fit was confounded by tax-cover cash and is NOT evidence about cash adjustment. max_drop alone cannot distinguish adjustment from volatility, and k=0 is the primary statistic. 19 is prime, k/19 terminates only at multiples of 19, so tax-cover cash always has 3-4 decimals. Integer cash is NOT evidence of a hidden bonus. Evidence for the Architect only. NO formula written into any config. close stays NULL when source lacks Close (never aliased to LTP). face_value is never assumed to be Rs 100.",
   "min_sample_size_threshold": 10,
   "read_only_sources": {
-    "daily_history_dir": "data/history/daily",
+    "daily_history_dir": "/home/runner/work/moat/moat/data/history/daily",
     "daily_history_available": true,
     "daily_history_file_count": 981,
-    "prices_dir": "data/prices",
+    "prices_dir": "/home/runner/work/moat/moat/data/prices",
     "prices_dir_available": true,
-    "prices_file_count": 144,
+    "prices_file_count": 145,
     "prices_viking_pre_schema_files": 39,
     "source_non_null_close_rows": 371522,
-    "source_null_close_rows": 20623,
+    "source_null_close_rows": 20982,
     "session_calendar_count": 1174,
     "session_calendar_range": {
       "first_date": "2021-12-27",
       "last_date": "2026-12-29"
     },
-    "calendar_path": "data/calendar/corporate-actions.json",
-    "calendar_entry_count": 14624,
+    "calendar_path": "/home/runner/work/moat/moat/data/calendar/corporate-actions.json",
+    "calendar_entry_count": 14626,
     "trading_halt_entries_loaded": 81,
-    "master_path": "data/securities/master.json",
+    "master_path": "/home/runner/work/moat/moat/data/securities/master.json",
     "master_securities_count": 981,
     "master_with_face_value_count": 0,
     "dividend_book_closures_matched_by_symbol_fy": 1489,
@@ -2131,7 +2147,7 @@
         }
       },
       "non_exact_session_distance_split": {
-        "note": "calendar_index_distance is 1 by construction (prev_date = calendar[anchorIdx-1]); estimated_trading_session_distance counts Mon-Fri UTC dates in (prev_date, k0_date] matching data/prices/ file-date convention. Also flags duplicate_snapshot_row.",
+        "note": "calendar_index_distance is 1 by construction (prev_date = calendar[anchorIdx-1]); estimated_trading_session_distance is regime-aware (Sun-Thu before 2026-04-06, Mon-Fri on/after 2026-04-06) over (prev_date, k0_date]. Also flags duplicate_snapshot_row.",
         "distance_gt_1_stale_anchor_confirmed_count": 0,
         "distance_eq_1_total_count": 4,
         "distance_eq_1_duplicate_snapshot_count": 2,

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T03:49:30.303Z",
+  "generated_at": "2026-12-30T18:38:15.703Z",
   "input_snapshot": {
     "inputs": [
       {
@@ -11,18 +11,18 @@
       {
         "path": "data/notices",
         "exists": true,
-        "size_bytes": 602786,
-        "file_count": 3
+        "size_bytes": 950503,
+        "file_count": 4
       },
       {
         "path": "data/calendar/corporate-actions.json",
         "exists": true,
-        "size_bytes": 12551646
+        "size_bytes": 12553174
       }
     ],
     "counts": {
-      "calendar_entry_count": 14624,
-      "price_file_count": 144,
+      "calendar_entry_count": 14626,
+      "price_file_count": 145,
       "matched_notice_count": 515
     }
   },
@@ -36,16 +36,17 @@
     "notices_files": [
       "2026-12-24.json",
       "2026-12-25.json",
-      "2026-12-29.json"
+      "2026-12-29.json",
+      "2026-12-30.json"
     ],
-    "notices_total_raw_rows": 884,
-    "notices_unique_count": 438,
+    "notices_total_raw_rows": 1324,
+    "notices_unique_count": 440,
     "notices_counts_by_source": {
       "sebon": 234,
-      "cdsc": 204
+      "cdsc": 206
     },
     "notices_counts_by_category": {
-      "other": 339,
+      "other": 341,
       "directive": 21,
       "circular": 55,
       "kyc": 22,
@@ -53,15 +54,15 @@
     },
     "notices_ad_date_range": {
       "min": "2015-01-04",
-      "max": "2026-12-29"
+      "max": "2026-12-30"
     },
     "notices_bs_or_non_ad_date_count": 0,
     "notices_null_date_count": 0,
     "corporate_actions_path": "data/calendar/corporate-actions.json",
     "corporate_actions_available": true,
     "corporate_actions_status": "AVAILABLE",
-    "corporate_actions_entry_count": 14624,
-    "corporate_actions_updated_at": "2026-12-29T17:57:25.136Z"
+    "corporate_actions_entry_count": 14626,
+    "corporate_actions_updated_at": "2026-12-30T17:40:03.027Z"
   },
   "symbols": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T03:49:29.338Z",
+  "generated_at": "2026-12-30T18:38:15.078Z",
   "input_snapshot": {
     "inputs": [
       {
@@ -16,13 +16,13 @@
       {
         "path": "data/prices",
         "exists": true,
-        "size_bytes": 25151837,
-        "file_count": 144
+        "size_bytes": 25395201,
+        "file_count": 145
       }
     ],
     "counts": {
-      "calendar_entry_count": 14624,
-      "price_file_count": 144,
+      "calendar_entry_count": 14626,
+      "price_file_count": 145,
       "matched_notice_count": 515
     }
   },
@@ -39,14 +39,14 @@
   },
   "ambiguity_statement": "A missing bar in data/prices/*.json could mean either \"did not trade\" or \"source omitted it\". This report does not resolve that ambiguity; it quantifies how much of observed non-trading comes from missing bars versus explicit zero-volume bars, and separates leading, trailing, and interior missing sessions.",
   "exchange_calendar": {
-    "price_files_count": 144,
-    "unique_file_dates_count": 144,
+    "price_files_count": 145,
+    "unique_file_dates_count": 145,
     "trading_sessions_count": 142,
     "first_session": "2026-05-27",
     "last_session": "2026-12-29",
     "date_basis": "row trading date (row.date ?? row.Date), fallback to file date only if row date is absent",
-    "total_rows_scanned": 50526,
-    "duplicate_symbol_date_rows_skipped": 716,
+    "total_rows_scanned": 50885,
+    "duplicate_symbol_date_rows_skipped": 1075,
     "stale_snapshot_files": [
       {
         "file": "2026-12-24.json",
@@ -63,6 +63,14 @@
           "2026-12-23"
         ],
         "row_count": 358
+      },
+      {
+        "file": "2026-12-30.json",
+        "file_date": "2026-12-30",
+        "row_dates": [
+          "2026-12-29"
+        ],
+        "row_count": 359
       }
     ],
     "archive_wide_zero_volume_rows": 0,
