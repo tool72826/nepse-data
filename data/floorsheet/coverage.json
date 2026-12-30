@@ -1,0 +1,751 @@
+{
+  "schema_version": "2.0",
+  "dataset": "floorsheet_daily_aggregates_coverage",
+  "source_repo": "viking303/nepse-data",
+  "source_branch": "main",
+  "source_dir": "nepse_daily_floorsheet",
+  "upstream_commit_sha": "2394b7182ad14a2c68bd2003e835d5fc3a5f0d70",
+  "licence": "UNKNOWN",
+  "has_time_column": false,
+  "aggregation": "trade-level, NOT order-level",
+  "tiers": {
+    "tier1": "data/floorsheet/YYYY-MM-DD.json (broker_totals[], symbol_totals[] w/ distinct_buyers/distinct_sellers)",
+    "tier2": "data/floorsheet/pairs/YYYY-MM-DD.json (symbols[] + tuple [broker,symbol_idx,buy_amt,sell_amt,buy_qty,sell_qty,trades])"
+  },
+  "fetched_at": "2026-12-30T16:27:40.604Z",
+  "date_range": {
+    "min_present_date": "2026-07-20",
+    "max_present_date": "2026-12-29"
+  },
+  "counts": {
+    "present_files": 99,
+    "expected_mon_fri_dates": 117,
+    "gap_count": 18,
+    "weekend_files_present": 0,
+    "raw_csv_total_bytes": 317900078
+  },
+  "inter_source_hole": {
+    "start": "2026-04-22",
+    "end": "2026-07-19",
+    "status": "UNKNOWN",
+    "note": "Inter-source hole between prior archive end and viking303 floorsheet start (2026-07-20)."
+  },
+  "weekend_files": [],
+  "gaps_verbatim": [
+    "2026-08-28",
+    "2026-09-04",
+    "2026-09-08",
+    "2026-09-21",
+    "2026-09-25",
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-16",
+    "2026-12-02",
+    "2026-12-24",
+    "2026-12-25"
+  ],
+  "gaps": [
+    {
+      "date": "2026-08-28",
+      "day_of_week": "Fri",
+      "status": "UNKNOWN"
+    },
+    {
+      "date": "2026-09-04",
+      "day_of_week": "Fri",
+      "status": "UNKNOWN"
+    },
+    {
+      "date": "2026-09-08",
+      "day_of_week": "Tue",
+      "status": "UNKNOWN"
+    },
+    {
+      "date": "2026-09-21",
+      "day_of_week": "Mon",
+      "status": "UNKNOWN"
+    },
+    {
+      "date": "2026-09-25",
+      "day_of_week": "Fri",
+      "status": "UNKNOWN"
+    },
+    {
+      "date": "2026-10-19",
+      "day_of_week": "Mon",
+      "status": "UNKNOWN"
+    },
+    {
+      "date": "2026-10-20",
+      "day_of_week": "Tue",
+      "status": "UNKNOWN"
+    },
+    {
+      "date": "2026-10-21",
+      "day_of_week": "Wed",
+      "status": "UNKNOWN"
+    },
+    {
+      "date": "2026-10-22",
+      "day_of_week": "Thu",
+      "status": "UNKNOWN"
+    },
+    {
+      "date": "2026-10-23",
+      "day_of_week": "Fri",
+      "status": "UNKNOWN"
+    },
+    {
+      "date": "2026-11-09",
+      "day_of_week": "Mon",
+      "status": "UNKNOWN"
+    },
+    {
+      "date": "2026-11-10",
+      "day_of_week": "Tue",
+      "status": "UNKNOWN"
+    },
+    {
+      "date": "2026-11-11",
+      "day_of_week": "Wed",
+      "status": "UNKNOWN"
+    },
+    {
+      "date": "2026-11-12",
+      "day_of_week": "Thu",
+      "status": "UNKNOWN"
+    },
+    {
+      "date": "2026-11-16",
+      "day_of_week": "Mon",
+      "status": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "day_of_week": "Wed",
+      "status": "UNEXPLAINED"
+    },
+    {
+      "date": "2026-12-24",
+      "day_of_week": "Thu",
+      "status": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-25",
+      "day_of_week": "Fri",
+      "status": "UNKNOWN"
+    }
+  ],
+  "expected_mon_fri": [
+    {
+      "date": "2026-07-20",
+      "day_of_week": "Mon",
+      "status": "present"
+    },
+    {
+      "date": "2026-07-21",
+      "day_of_week": "Tue",
+      "status": "present"
+    },
+    {
+      "date": "2026-07-22",
+      "day_of_week": "Wed",
+      "status": "present"
+    },
+    {
+      "date": "2026-07-23",
+      "day_of_week": "Thu",
+      "status": "present"
+    },
+    {
+      "date": "2026-07-24",
+      "day_of_week": "Fri",
+      "status": "present"
+    },
+    {
+      "date": "2026-07-27",
+      "day_of_week": "Mon",
+      "status": "present"
+    },
+    {
+      "date": "2026-07-28",
+      "day_of_week": "Tue",
+      "status": "present"
+    },
+    {
+      "date": "2026-07-29",
+      "day_of_week": "Wed",
+      "status": "present"
+    },
+    {
+      "date": "2026-07-30",
+      "day_of_week": "Thu",
+      "status": "present"
+    },
+    {
+      "date": "2026-07-31",
+      "day_of_week": "Fri",
+      "status": "present"
+    },
+    {
+      "date": "2026-08-03",
+      "day_of_week": "Mon",
+      "status": "present"
+    },
+    {
+      "date": "2026-08-04",
+      "day_of_week": "Tue",
+      "status": "present"
+    },
+    {
+      "date": "2026-08-05",
+      "day_of_week": "Wed",
+      "status": "present"
+    },
+    {
+      "date": "2026-08-06",
+      "day_of_week": "Thu",
+      "status": "present"
+    },
+    {
+      "date": "2026-08-07",
+      "day_of_week": "Fri",
+      "status": "present"
+    },
+    {
+      "date": "2026-08-10",
+      "day_of_week": "Mon",
+      "status": "present"
+    },
+    {
+      "date": "2026-08-11",
+      "day_of_week": "Tue",
+      "status": "present"
+    },
+    {
+      "date": "2026-08-12",
+      "day_of_week": "Wed",
+      "status": "present"
+    },
+    {
+      "date": "2026-08-13",
+      "day_of_week": "Thu",
+      "status": "present"
+    },
+    {
+      "date": "2026-08-14",
+      "day_of_week": "Fri",
+      "status": "present"
+    },
+    {
+      "date": "2026-08-17",
+      "day_of_week": "Mon",
+      "status": "present"
+    },
+    {
+      "date": "2026-08-18",
+      "day_of_week": "Tue",
+      "status": "present"
+    },
+    {
+      "date": "2026-08-19",
+      "day_of_week": "Wed",
+      "status": "present"
+    },
+    {
+      "date": "2026-08-20",
+      "day_of_week": "Thu",
+      "status": "present"
+    },
+    {
+      "date": "2026-08-21",
+      "day_of_week": "Fri",
+      "status": "present"
+    },
+    {
+      "date": "2026-08-24",
+      "day_of_week": "Mon",
+      "status": "present"
+    },
+    {
+      "date": "2026-08-25",
+      "day_of_week": "Tue",
+      "status": "present"
+    },
+    {
+      "date": "2026-08-26",
+      "day_of_week": "Wed",
+      "status": "present"
+    },
+    {
+      "date": "2026-08-27",
+      "day_of_week": "Thu",
+      "status": "present"
+    },
+    {
+      "date": "2026-08-28",
+      "day_of_week": "Fri",
+      "status": "absent",
+      "gap_reason": "UNKNOWN"
+    },
+    {
+      "date": "2026-08-31",
+      "day_of_week": "Mon",
+      "status": "present"
+    },
+    {
+      "date": "2026-09-01",
+      "day_of_week": "Tue",
+      "status": "present"
+    },
+    {
+      "date": "2026-09-02",
+      "day_of_week": "Wed",
+      "status": "present"
+    },
+    {
+      "date": "2026-09-03",
+      "day_of_week": "Thu",
+      "status": "present"
+    },
+    {
+      "date": "2026-09-04",
+      "day_of_week": "Fri",
+      "status": "absent",
+      "gap_reason": "UNKNOWN"
+    },
+    {
+      "date": "2026-09-07",
+      "day_of_week": "Mon",
+      "status": "present"
+    },
+    {
+      "date": "2026-09-08",
+      "day_of_week": "Tue",
+      "status": "absent",
+      "gap_reason": "UNKNOWN"
+    },
+    {
+      "date": "2026-09-09",
+      "day_of_week": "Wed",
+      "status": "present"
+    },
+    {
+      "date": "2026-09-10",
+      "day_of_week": "Thu",
+      "status": "present"
+    },
+    {
+      "date": "2026-09-11",
+      "day_of_week": "Fri",
+      "status": "present"
+    },
+    {
+      "date": "2026-09-14",
+      "day_of_week": "Mon",
+      "status": "present"
+    },
+    {
+      "date": "2026-09-15",
+      "day_of_week": "Tue",
+      "status": "present"
+    },
+    {
+      "date": "2026-09-16",
+      "day_of_week": "Wed",
+      "status": "present"
+    },
+    {
+      "date": "2026-09-17",
+      "day_of_week": "Thu",
+      "status": "present"
+    },
+    {
+      "date": "2026-09-18",
+      "day_of_week": "Fri",
+      "status": "present"
+    },
+    {
+      "date": "2026-09-21",
+      "day_of_week": "Mon",
+      "status": "absent",
+      "gap_reason": "UNKNOWN"
+    },
+    {
+      "date": "2026-09-22",
+      "day_of_week": "Tue",
+      "status": "present"
+    },
+    {
+      "date": "2026-09-23",
+      "day_of_week": "Wed",
+      "status": "present"
+    },
+    {
+      "date": "2026-09-24",
+      "day_of_week": "Thu",
+      "status": "present"
+    },
+    {
+      "date": "2026-09-25",
+      "day_of_week": "Fri",
+      "status": "absent",
+      "gap_reason": "UNKNOWN"
+    },
+    {
+      "date": "2026-09-28",
+      "day_of_week": "Mon",
+      "status": "present"
+    },
+    {
+      "date": "2026-09-29",
+      "day_of_week": "Tue",
+      "status": "present"
+    },
+    {
+      "date": "2026-09-30",
+      "day_of_week": "Wed",
+      "status": "present"
+    },
+    {
+      "date": "2026-10-01",
+      "day_of_week": "Thu",
+      "status": "present"
+    },
+    {
+      "date": "2026-10-02",
+      "day_of_week": "Fri",
+      "status": "present"
+    },
+    {
+      "date": "2026-10-05",
+      "day_of_week": "Mon",
+      "status": "present"
+    },
+    {
+      "date": "2026-10-06",
+      "day_of_week": "Tue",
+      "status": "present"
+    },
+    {
+      "date": "2026-10-07",
+      "day_of_week": "Wed",
+      "status": "present"
+    },
+    {
+      "date": "2026-10-08",
+      "day_of_week": "Thu",
+      "status": "present"
+    },
+    {
+      "date": "2026-10-09",
+      "day_of_week": "Fri",
+      "status": "present"
+    },
+    {
+      "date": "2026-10-12",
+      "day_of_week": "Mon",
+      "status": "present"
+    },
+    {
+      "date": "2026-10-13",
+      "day_of_week": "Tue",
+      "status": "present"
+    },
+    {
+      "date": "2026-10-14",
+      "day_of_week": "Wed",
+      "status": "present"
+    },
+    {
+      "date": "2026-10-15",
+      "day_of_week": "Thu",
+      "status": "present"
+    },
+    {
+      "date": "2026-10-16",
+      "day_of_week": "Fri",
+      "status": "present"
+    },
+    {
+      "date": "2026-10-19",
+      "day_of_week": "Mon",
+      "status": "absent",
+      "gap_reason": "UNKNOWN"
+    },
+    {
+      "date": "2026-10-20",
+      "day_of_week": "Tue",
+      "status": "absent",
+      "gap_reason": "UNKNOWN"
+    },
+    {
+      "date": "2026-10-21",
+      "day_of_week": "Wed",
+      "status": "absent",
+      "gap_reason": "UNKNOWN"
+    },
+    {
+      "date": "2026-10-22",
+      "day_of_week": "Thu",
+      "status": "absent",
+      "gap_reason": "UNKNOWN"
+    },
+    {
+      "date": "2026-10-23",
+      "day_of_week": "Fri",
+      "status": "absent",
+      "gap_reason": "UNKNOWN"
+    },
+    {
+      "date": "2026-10-26",
+      "day_of_week": "Mon",
+      "status": "present"
+    },
+    {
+      "date": "2026-10-27",
+      "day_of_week": "Tue",
+      "status": "present"
+    },
+    {
+      "date": "2026-10-28",
+      "day_of_week": "Wed",
+      "status": "present"
+    },
+    {
+      "date": "2026-10-29",
+      "day_of_week": "Thu",
+      "status": "present"
+    },
+    {
+      "date": "2026-10-30",
+      "day_of_week": "Fri",
+      "status": "present"
+    },
+    {
+      "date": "2026-11-02",
+      "day_of_week": "Mon",
+      "status": "present"
+    },
+    {
+      "date": "2026-11-03",
+      "day_of_week": "Tue",
+      "status": "present"
+    },
+    {
+      "date": "2026-11-04",
+      "day_of_week": "Wed",
+      "status": "present"
+    },
+    {
+      "date": "2026-11-05",
+      "day_of_week": "Thu",
+      "status": "present"
+    },
+    {
+      "date": "2026-11-06",
+      "day_of_week": "Fri",
+      "status": "present"
+    },
+    {
+      "date": "2026-11-09",
+      "day_of_week": "Mon",
+      "status": "absent",
+      "gap_reason": "UNKNOWN"
+    },
+    {
+      "date": "2026-11-10",
+      "day_of_week": "Tue",
+      "status": "absent",
+      "gap_reason": "UNKNOWN"
+    },
+    {
+      "date": "2026-11-11",
+      "day_of_week": "Wed",
+      "status": "absent",
+      "gap_reason": "UNKNOWN"
+    },
+    {
+      "date": "2026-11-12",
+      "day_of_week": "Thu",
+      "status": "absent",
+      "gap_reason": "UNKNOWN"
+    },
+    {
+      "date": "2026-11-13",
+      "day_of_week": "Fri",
+      "status": "present"
+    },
+    {
+      "date": "2026-11-16",
+      "day_of_week": "Mon",
+      "status": "absent",
+      "gap_reason": "UNKNOWN"
+    },
+    {
+      "date": "2026-11-17",
+      "day_of_week": "Tue",
+      "status": "present"
+    },
+    {
+      "date": "2026-11-18",
+      "day_of_week": "Wed",
+      "status": "present"
+    },
+    {
+      "date": "2026-11-19",
+      "day_of_week": "Thu",
+      "status": "present"
+    },
+    {
+      "date": "2026-11-20",
+      "day_of_week": "Fri",
+      "status": "present"
+    },
+    {
+      "date": "2026-11-23",
+      "day_of_week": "Mon",
+      "status": "present"
+    },
+    {
+      "date": "2026-11-24",
+      "day_of_week": "Tue",
+      "status": "present"
+    },
+    {
+      "date": "2026-11-25",
+      "day_of_week": "Wed",
+      "status": "present"
+    },
+    {
+      "date": "2026-11-26",
+      "day_of_week": "Thu",
+      "status": "present"
+    },
+    {
+      "date": "2026-11-27",
+      "day_of_week": "Fri",
+      "status": "present"
+    },
+    {
+      "date": "2026-11-30",
+      "day_of_week": "Mon",
+      "status": "present"
+    },
+    {
+      "date": "2026-12-01",
+      "day_of_week": "Tue",
+      "status": "present"
+    },
+    {
+      "date": "2026-12-02",
+      "day_of_week": "Wed",
+      "status": "absent",
+      "gap_reason": "UNEXPLAINED"
+    },
+    {
+      "date": "2026-12-03",
+      "day_of_week": "Thu",
+      "status": "present"
+    },
+    {
+      "date": "2026-12-04",
+      "day_of_week": "Fri",
+      "status": "present"
+    },
+    {
+      "date": "2026-12-07",
+      "day_of_week": "Mon",
+      "status": "present"
+    },
+    {
+      "date": "2026-12-08",
+      "day_of_week": "Tue",
+      "status": "present"
+    },
+    {
+      "date": "2026-12-09",
+      "day_of_week": "Wed",
+      "status": "present"
+    },
+    {
+      "date": "2026-12-10",
+      "day_of_week": "Thu",
+      "status": "present"
+    },
+    {
+      "date": "2026-12-11",
+      "day_of_week": "Fri",
+      "status": "present"
+    },
+    {
+      "date": "2026-12-14",
+      "day_of_week": "Mon",
+      "status": "present"
+    },
+    {
+      "date": "2026-12-15",
+      "day_of_week": "Tue",
+      "status": "present"
+    },
+    {
+      "date": "2026-12-16",
+      "day_of_week": "Wed",
+      "status": "present"
+    },
+    {
+      "date": "2026-12-17",
+      "day_of_week": "Thu",
+      "status": "present"
+    },
+    {
+      "date": "2026-12-18",
+      "day_of_week": "Fri",
+      "status": "present"
+    },
+    {
+      "date": "2026-12-21",
+      "day_of_week": "Mon",
+      "status": "present"
+    },
+    {
+      "date": "2026-12-22",
+      "day_of_week": "Tue",
+      "status": "present"
+    },
+    {
+      "date": "2026-12-23",
+      "day_of_week": "Wed",
+      "status": "present"
+    },
+    {
+      "date": "2026-12-24",
+      "day_of_week": "Thu",
+      "status": "absent",
+      "gap_reason": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-25",
+      "day_of_week": "Fri",
+      "status": "absent",
+      "gap_reason": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-28",
+      "day_of_week": "Mon",
+      "status": "present"
+    },
+    {
+      "date": "2026-12-29",
+      "day_of_week": "Tue",
+      "status": "present"
+    }
+  ]
+}

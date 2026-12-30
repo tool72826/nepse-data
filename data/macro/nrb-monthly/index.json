@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "dataset": "nrb_monthly_statistics_index",
-  "updated_at": "2026-12-29T17:59:05.188Z",
+  "updated_at": "2026-12-30T16:25:52.436Z",
   "source_url": "https://www.nrb.org.np/category/monthly-statistics/",
   "pages_crawled": 19,
   "max_page_discovered": 19,
@@ -18,7 +18,7 @@
       "page": 1,
       "source_url": "https://www.nrb.org.np/category/monthly-statistics/",
       "http_status": 200,
-      "raw_sha256": "1ee852f806ce835cae1fc0bb721e11654e60afc8964a2e8a24bcaeb970dd0006",
+      "raw_sha256": "60a373d3b7fa8beb0bc1d7f7dfbc3121463f2605edc9a54e1e2c39e62b5e39c9",
       "items_found": 10,
       "xlsx_found": 10,
       "error": null
@@ -45,7 +45,7 @@
       "page": 4,
       "source_url": "https://www.nrb.org.np/category/monthly-statistics/page/4/",
       "http_status": 200,
-      "raw_sha256": "e826757603554fad08b507d44d41f5fd6b0d1483a2876fe25cee736936e93dd3",
+      "raw_sha256": "f6f56eed7b600d40a13d86b5888979b4d1403927d7a7d729015f53ccec8ae38a",
       "items_found": 10,
       "xlsx_found": 10,
       "error": null
@@ -54,7 +54,7 @@
       "page": 5,
       "source_url": "https://www.nrb.org.np/category/monthly-statistics/page/5/",
       "http_status": 200,
-      "raw_sha256": "ac41f0544459ee03a44b921c0bf90b1c3d49caecad1ae6da26d82abd61ba58de",
+      "raw_sha256": "68eb371de043c1b50451f305876f1249d65327de30b73b6290fbff80bcb474af",
       "items_found": 10,
       "xlsx_found": 10,
       "error": null
@@ -63,7 +63,7 @@
       "page": 6,
       "source_url": "https://www.nrb.org.np/category/monthly-statistics/page/6/",
       "http_status": 200,
-      "raw_sha256": "97e39d942d933b07cb09a912fed4d6c8fcb2003a74c65b3db3364cd7651bf3b6",
+      "raw_sha256": "07406c0e02afbae95df0d778815a20894b8d6312af46035e247ec71b4397510d",
       "items_found": 10,
       "xlsx_found": 10,
       "error": null
@@ -72,7 +72,7 @@
       "page": 7,
       "source_url": "https://www.nrb.org.np/category/monthly-statistics/page/7/",
       "http_status": 200,
-      "raw_sha256": "1401c29feb53370d06eadc2ce1646720fefad76efeb9e4d54e8e840da7823e73",
+      "raw_sha256": "0c08c077cc6558a8afb9a67236cf998307c242adc3f544318d64865590e61528",
       "items_found": 10,
       "xlsx_found": 5,
       "error": null
@@ -81,7 +81,7 @@
       "page": 8,
       "source_url": "https://www.nrb.org.np/category/monthly-statistics/page/8/",
       "http_status": 200,
-      "raw_sha256": "febe3b71291be39dcabede945a3059c6a759669e91825206698e4d762ba9a370",
+      "raw_sha256": "fe5a32ed9a5971dee6a4337bef7231c9b4569830d27a6a6257ddb3627132eff5",
       "items_found": 10,
       "xlsx_found": 0,
       "error": null
@@ -90,7 +90,7 @@
       "page": 9,
       "source_url": "https://www.nrb.org.np/category/monthly-statistics/page/9/",
       "http_status": 200,
-      "raw_sha256": "b274ad2ee03c31c4caea5d56f173233af949ea70c76295255403930110b2b8de",
+      "raw_sha256": "9be596de4db9c26903888077b9f9c52441ef17256e3b4e1442a53ec5ac21ad22",
       "items_found": 10,
       "xlsx_found": 0,
       "error": null
@@ -99,7 +99,7 @@
       "page": 10,
       "source_url": "https://www.nrb.org.np/category/monthly-statistics/page/10/",
       "http_status": 200,
-      "raw_sha256": "d55f05ee82b61c99f5bba586c6c3de227db617a5a6aa1d32abacc5570568b6f3",
+      "raw_sha256": "7f7cd44ef92fd3ef57e1b20a290b1a10ef8b66173e2dc36d0ebff4b2134f740d",
       "items_found": 10,
       "xlsx_found": 0,
       "error": null
@@ -108,7 +108,7 @@
       "page": 11,
       "source_url": "https://www.nrb.org.np/category/monthly-statistics/page/11/",
       "http_status": 200,
-      "raw_sha256": "1b5efee69eba1a16214a60213bc9ea3335d80241998946370d82f54e766ea870",
+      "raw_sha256": "58f9b91de21d7af6381f2412398811d6e5d5162f609964896d250b38a79dfea5",
       "items_found": 10,
       "xlsx_found": 0,
       "error": null
@@ -117,7 +117,7 @@
       "page": 12,
       "source_url": "https://www.nrb.org.np/category/monthly-statistics/page/12/",
       "http_status": 200,
-      "raw_sha256": "36fa62be976f68794a33ca633b970669b4436509135afa2820e640db88bcfe3e",
+      "raw_sha256": "03d2158231af7e8ad8c8297dcfda6d6575b9fad32d2143f8a4838f8f780762c5",
       "items_found": 10,
       "xlsx_found": 0,
       "error": null
@@ -126,7 +126,7 @@
       "page": 13,
       "source_url": "https://www.nrb.org.np/category/monthly-statistics/page/13/",
       "http_status": 200,
-      "raw_sha256": "d9270e22fddd93ea5e87db0563663b9cd33607709d4a72a52f2a9502a3bb5060",
+      "raw_sha256": "a6a03eafe39698cef85c5e2c3987e0523e1d7f50b8b8162affcc9f619c6512b8",
       "items_found": 10,
       "xlsx_found": 0,
       "error": null
@@ -135,7 +135,7 @@
       "page": 14,
       "source_url": "https://www.nrb.org.np/category/monthly-statistics/page/14/",
       "http_status": 200,
-      "raw_sha256": "aae4ad385b610d879ff0baca00ef93170fa304945120385cefa484fc8a037013",
+      "raw_sha256": "ddd48acd3aba811b73db3ae8994814925d29133de65250194f571990206cb667",
       "items_found": 10,
       "xlsx_found": 0,
       "error": null
@@ -144,7 +144,7 @@
       "page": 15,
       "source_url": "https://www.nrb.org.np/category/monthly-statistics/page/15/",
       "http_status": 200,
-      "raw_sha256": "a6b116244705b38bcb10184b352cb1a8f591ddf3cfc5ec843dfe1f82cd5e546e",
+      "raw_sha256": "7fa7c8dfde6b24acb7cd5850d46faeeb8bc5a31a74d7fd49e80937f28bfb62de",
       "items_found": 10,
       "xlsx_found": 0,
       "error": null
@@ -153,7 +153,7 @@
       "page": 16,
       "source_url": "https://www.nrb.org.np/category/monthly-statistics/page/16/",
       "http_status": 200,
-      "raw_sha256": "3fd8ff4ec1351eaa22e91351166f195793be967d85757f63d6b1f037ac46aa93",
+      "raw_sha256": "8b03baf613ef8ef6082a69987691351c3de13b05a79347968c4d936cdb12a5a9",
       "items_found": 10,
       "xlsx_found": 0,
       "error": null
@@ -162,7 +162,7 @@
       "page": 17,
       "source_url": "https://www.nrb.org.np/category/monthly-statistics/page/17/",
       "http_status": 200,
-      "raw_sha256": "eb83dbfdb9eb153336947f8fc82670b6031878917b050fb0f705808ee1a08f65",
+      "raw_sha256": "42c57a5d35c9010d84379685e396011fd295db498e9facb559d41a737273b05a",
       "items_found": 10,
       "xlsx_found": 0,
       "error": null
@@ -171,7 +171,7 @@
       "page": 18,
       "source_url": "https://www.nrb.org.np/category/monthly-statistics/page/18/",
       "http_status": 200,
-      "raw_sha256": "81c4b9b0468930da59159268c22da571048bb99dd324fdac30facebf2b1f6eb9",
+      "raw_sha256": "860aa186f63d18e1a13138feae0fd2d5627533bfa30c2f6764e93a0993419fd0",
       "items_found": 10,
       "xlsx_found": 0,
       "error": null
@@ -180,7 +180,7 @@
       "page": 19,
       "source_url": "https://www.nrb.org.np/category/monthly-statistics/page/19/",
       "http_status": 200,
-      "raw_sha256": "a99440ea30ac700c2b8307b6ec98f5d4b4d1d4f54b3df585f12f668e79962db4",
+      "raw_sha256": "355b92de5c849b3c8e0f2253826b12fd9cdc41696480e4661926b37b205051a4",
       "items_found": 6,
       "xlsx_found": 0,
       "error": null
