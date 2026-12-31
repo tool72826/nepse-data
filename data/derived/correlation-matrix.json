@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T18:38:12.307Z",
+  "generated_at": "2026-12-31T18:55:46.211Z",
   "price_basis": "UNADJUSTED",
   "input_snapshot": {
     "inputs": [
       {
         "path": "data/derived/equity-panel-stats.json",
         "exists": true,
-        "size_bytes": 169171
+        "size_bytes": 168995
       },
       {
         "path": "data/history/daily",
@@ -16,8 +16,8 @@
       }
     ],
     "counts": {
-      "calendar_entry_count": 14626,
-      "price_file_count": 145,
+      "calendar_entry_count": 14648,
+      "price_file_count": 146,
       "matched_notice_count": 515
     }
   },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:38:11.393Z",
+  "generated_at": "2026-12-31T18:55:45.214Z",
   "price_basis": "UNADJUSTED",
   "input_snapshot": {
     "inputs": [
@@ -17,13 +17,13 @@
       {
         "path": "data/prices",
         "exists": true,
-        "size_bytes": 25395201,
-        "file_count": 145
+        "size_bytes": 25631797,
+        "file_count": 146
       }
     ],
     "counts": {
-      "calendar_entry_count": 14626,
-      "price_file_count": 145,
+      "calendar_entry_count": 14648,
+      "price_file_count": 146,
       "matched_notice_count": 515
     }
   },
@@ -33,10 +33,10 @@
     "securities_master": "data/securities/master.json",
     "master_total_securities": 981,
     "prices_dir": "data/prices/",
-    "price_files_scanned": 145,
+    "price_files_scanned": 146,
     "price_date_range": {
       "first_date": "2026-05-27",
-      "last_date": "2026-12-29"
+      "last_date": "2026-12-31"
     }
   },
   "archive_overview": {
@@ -1801,7 +1801,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 721567.9,
+      "median_daily_turnover": 725099.6,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -1815,7 +1815,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 13317727.3,
+      "median_daily_turnover": 13588037.6,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -1843,7 +1843,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1079603.9,
+      "median_daily_turnover": 1074709,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -1857,7 +1857,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 15291636.75,
+      "median_daily_turnover": 15281748.6,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -1899,7 +1899,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 83855978.1,
+      "median_daily_turnover": 83855223.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -1913,7 +1913,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 13305695.8,
+      "median_daily_turnover": 13427554,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -1941,7 +1941,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 6091686.2,
+      "median_daily_turnover": 6089400.8,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -1955,7 +1955,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2904272.35,
+      "median_daily_turnover": 2915403.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -1969,7 +1969,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 4526707.75,
+      "median_daily_turnover": 4525827.2,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -1983,7 +1983,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 57424900.35,
+      "median_daily_turnover": 57331338.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -1997,7 +1997,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1715790,
+      "median_daily_turnover": 1711470,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2025,7 +2025,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 8126633.15,
+      "median_daily_turnover": 8118214.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2039,7 +2039,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 956685.5,
+      "median_daily_turnover": 957791,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2053,7 +2053,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 4173735.2,
+      "median_daily_turnover": 4130918.2,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2067,7 +2067,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 20876585.5,
+      "median_daily_turnover": 21718911.8,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2081,7 +2081,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 12336636.65,
+      "median_daily_turnover": 12475597.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2095,7 +2095,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2278539.55,
+      "median_daily_turnover": 2325593.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2109,7 +2109,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 20391454.35,
+      "median_daily_turnover": 20773709.9,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2123,7 +2123,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3615072.7,
+      "median_daily_turnover": 3606666.65,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2137,7 +2137,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 19506710.85,
+      "median_daily_turnover": 19246929.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2151,7 +2151,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2186334.1,
+      "median_daily_turnover": 2180352.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2165,7 +2165,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 4420968.15,
+      "median_daily_turnover": 4306771.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2193,7 +2193,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 147440,
+      "median_daily_turnover": 147220,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2207,7 +2207,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 596674.5,
+      "median_daily_turnover": 595930,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2235,7 +2235,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 15770814.05,
+      "median_daily_turnover": 15745580.8,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2263,7 +2263,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 8874963.85,
+      "median_daily_turnover": 8849507.4,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2277,7 +2277,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 13442888.25,
+      "median_daily_turnover": 13526070.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2319,7 +2319,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 55219764.8,
+      "median_daily_turnover": 54067493,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2333,7 +2333,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 7062990.9,
+      "median_daily_turnover": 7061887,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2361,7 +2361,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 24984189.2,
+      "median_daily_turnover": 25014523.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2389,7 +2389,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 7441538,
+      "median_daily_turnover": 7442512.1,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2403,7 +2403,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 26267983,
+      "median_daily_turnover": 26186400.2,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2417,7 +2417,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1159164.85,
+      "median_daily_turnover": 1160196.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2445,7 +2445,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 13104083.75,
+      "median_daily_turnover": 12975466.6,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2459,7 +2459,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 7083479.8,
+      "median_daily_turnover": 7011229.8,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2473,7 +2473,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 4560594.75,
+      "median_daily_turnover": 4309808,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2487,7 +2487,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 12121540.95,
+      "median_daily_turnover": 12348624.4,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2501,7 +2501,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 5520591.7,
+      "median_daily_turnover": 5509996,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2515,7 +2515,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 6266853.45,
+      "median_daily_turnover": 6264869.4,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2529,7 +2529,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 902406.5,
+      "median_daily_turnover": 896755,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2543,7 +2543,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 469164,
+      "median_daily_turnover": 464759,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2557,7 +2557,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 7023766.65,
+      "median_daily_turnover": 6989890.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2571,7 +2571,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 7579372.6,
+      "median_daily_turnover": 7599340.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2585,7 +2585,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 17983073.05,
+      "median_daily_turnover": 18080645.6,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2599,7 +2599,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 17348805.7,
+      "median_daily_turnover": 17263450.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2613,7 +2613,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2372813.05,
+      "median_daily_turnover": 2362865.1,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2627,7 +2627,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2633928,
+      "median_daily_turnover": 2665114.8,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2655,7 +2655,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2000727.8,
+      "median_daily_turnover": 2053862.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2669,7 +2669,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 5497699.2,
+      "median_daily_turnover": 5479347.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2683,7 +2683,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2185328.3,
+      "median_daily_turnover": 2196653.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2697,7 +2697,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 13574782.25,
+      "median_daily_turnover": 13488667.1,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2711,7 +2711,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 52515193.2,
+      "median_daily_turnover": 52961233.9,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2725,7 +2725,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1641443.6,
+      "median_daily_turnover": 1633964.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2739,7 +2739,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 9606577.95,
+      "median_daily_turnover": 9686499.2,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2753,7 +2753,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3498788,
+      "median_daily_turnover": 3513573.4,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2767,7 +2767,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 30038569.9,
+      "median_daily_turnover": 31149790.9,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2795,7 +2795,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1162446.85,
+      "median_daily_turnover": 1164588.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2809,7 +2809,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 522862.2,
+      "median_daily_turnover": 521800,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2823,7 +2823,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 8150151.45,
+      "median_daily_turnover": 8152355.1,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2851,7 +2851,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 376451,
+      "median_daily_turnover": 379194,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2865,7 +2865,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3371219.95,
+      "median_daily_turnover": 3454194,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2879,7 +2879,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1079127,
+      "median_daily_turnover": 1082547,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2893,7 +2893,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 6622323.4,
+      "median_daily_turnover": 6652515.8,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2907,7 +2907,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 4257808.4,
+      "median_daily_turnover": 4244606.8,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2921,7 +2921,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 7792104.05,
+      "median_daily_turnover": 7807956.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2935,7 +2935,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 10991789.35,
+      "median_daily_turnover": 11130857.4,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2949,7 +2949,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 10527711,
+      "median_daily_turnover": 10615039.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2963,7 +2963,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 25068951.8,
+      "median_daily_turnover": 24207929.9,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -2991,7 +2991,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 4501906.4,
+      "median_daily_turnover": 4463929.4,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3005,7 +3005,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 12769924.3,
+      "median_daily_turnover": 12759049,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3033,7 +3033,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 11107006.4,
+      "median_daily_turnover": 10928725.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3047,7 +3047,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2324057.9,
+      "median_daily_turnover": 2324219.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3061,7 +3061,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 665231.1,
+      "median_daily_turnover": 666656.1,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3075,7 +3075,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 8198350.85,
+      "median_daily_turnover": 8196438.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3089,7 +3089,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 32969593.5,
+      "median_daily_turnover": 32370486.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3103,7 +3103,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 30308646.75,
+      "median_daily_turnover": 30251905.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3117,7 +3117,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 14388360.7,
+      "median_daily_turnover": 14909517.6,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3131,7 +3131,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3967507.55,
+      "median_daily_turnover": 4016253.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3159,7 +3159,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2094557.7,
+      "median_daily_turnover": 2051512.4,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3173,7 +3173,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1223331.75,
+      "median_daily_turnover": 1225650.2,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3187,7 +3187,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3800347.05,
+      "median_daily_turnover": 3830028.4,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3229,7 +3229,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3847338.65,
+      "median_daily_turnover": 3886753,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3243,7 +3243,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1950765.4,
+      "median_daily_turnover": 1957828,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3257,7 +3257,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3588122.9,
+      "median_daily_turnover": 3580643,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3299,7 +3299,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 269281.55,
+      "median_daily_turnover": 265404.1,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3313,7 +3313,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 10897215.2,
+      "median_daily_turnover": 10884461.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3341,7 +3341,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3490371,
+      "median_daily_turnover": 3370656.9,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3355,7 +3355,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2219406.3,
+      "median_daily_turnover": 2241094.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3369,7 +3369,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3887305.15,
+      "median_daily_turnover": 3883055.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3383,7 +3383,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 18554930.25,
+      "median_daily_turnover": 18371126.2,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3411,7 +3411,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1466901.7,
+      "median_daily_turnover": 1460667.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3425,7 +3425,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2597893.4,
+      "median_daily_turnover": 2599418.9,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3453,7 +3453,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 8885340.85,
+      "median_daily_turnover": 8812359.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3467,7 +3467,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 17190293.45,
+      "median_daily_turnover": 17325488.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3481,7 +3481,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 24044161.05,
+      "median_daily_turnover": 23535162.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3509,7 +3509,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 5797721,
+      "median_daily_turnover": 5822787.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3523,7 +3523,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 380807.9,
+      "median_daily_turnover": 374154.8,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3537,7 +3537,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 39771619.5,
+      "median_daily_turnover": 40923314.4,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3565,7 +3565,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 15004209.35,
+      "median_daily_turnover": 14750317.9,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3579,7 +3579,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2972933.35,
+      "median_daily_turnover": 2971331.9,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3593,7 +3593,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 350567.75,
+      "median_daily_turnover": 357182.6,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3607,7 +3607,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 10284708.8,
+      "median_daily_turnover": 10250912.9,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3621,7 +3621,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 22043535.95,
+      "median_daily_turnover": 21969563.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3635,7 +3635,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1093505.7,
+      "median_daily_turnover": 1093681.4,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3649,7 +3649,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3366789.1,
+      "median_daily_turnover": 3339717.9,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3677,7 +3677,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 4424199,
+      "median_daily_turnover": 4379321.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3691,7 +3691,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2390416.25,
+      "median_daily_turnover": 2399044.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3705,7 +3705,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 36471373.8,
+      "median_daily_turnover": 36321921.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3733,7 +3733,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2344904.2,
+      "median_daily_turnover": 2359766.9,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3761,7 +3761,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1240240.55,
+      "median_daily_turnover": 1241335.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3775,7 +3775,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3145577.85,
+      "median_daily_turnover": 3145402,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3789,7 +3789,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3119274.1,
+      "median_daily_turnover": 3150026.1,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3803,7 +3803,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1998991.25,
+      "median_daily_turnover": 2011058,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3817,7 +3817,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3241727.05,
+      "median_daily_turnover": 3227867.2,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3831,7 +3831,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1585900.65,
+      "median_daily_turnover": 1617178,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3845,7 +3845,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3339468.1,
+      "median_daily_turnover": 3322364,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3873,7 +3873,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1193441,
+      "median_daily_turnover": 1174959,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3887,7 +3887,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 6906489.8,
+      "median_daily_turnover": 6758136.9,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3901,7 +3901,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 322388,
+      "median_daily_turnover": 322396.2,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3915,7 +3915,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 742968.75,
+      "median_daily_turnover": 723908.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3943,7 +3943,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1793760.35,
+      "median_daily_turnover": 1771380,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3957,7 +3957,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 9303278.65,
+      "median_daily_turnover": 9356192.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3971,7 +3971,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 5009899.45,
+      "median_daily_turnover": 4873439.9,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -3999,7 +3999,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 900082,
+      "median_daily_turnover": 905418,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4013,7 +4013,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 6298301.4,
+      "median_daily_turnover": 6165693.4,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4027,7 +4027,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 23491541.28,
+      "median_daily_turnover": 23570212.85,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4041,7 +4041,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 539972.5,
+      "median_daily_turnover": 541160,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4069,7 +4069,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 26184768.4,
+      "median_daily_turnover": 26285396.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4097,7 +4097,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 712670.8,
+      "median_daily_turnover": 708757.1,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4111,7 +4111,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3130611.9,
+      "median_daily_turnover": 3155340,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4125,7 +4125,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 38935762.35,
+      "median_daily_turnover": 39059077.6,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4139,7 +4139,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1279829,
+      "median_daily_turnover": 1285407,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4153,7 +4153,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 42044127.85,
+      "median_daily_turnover": 41844347.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4167,7 +4167,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 16806874.65,
+      "median_daily_turnover": 16776771,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4181,7 +4181,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 4568102.9,
+      "median_daily_turnover": 4584970,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4195,7 +4195,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2227451.2,
+      "median_daily_turnover": 2215709.4,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4209,7 +4209,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 12956935.75,
+      "median_daily_turnover": 12971672.1,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4223,7 +4223,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3395367.4,
+      "median_daily_turnover": 3400948.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4237,7 +4237,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 22386121.8,
+      "median_daily_turnover": 22391103.1,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4251,7 +4251,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3767565.7,
+      "median_daily_turnover": 3742350.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4265,7 +4265,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 12492146.1,
+      "median_daily_turnover": 12504273.6,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4279,7 +4279,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 5403777.8,
+      "median_daily_turnover": 5432008.4,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4307,7 +4307,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 13384893.15,
+      "median_daily_turnover": 13407027.8,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4321,7 +4321,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 675463.3,
+      "median_daily_turnover": 681843.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4335,7 +4335,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3152066.25,
+      "median_daily_turnover": 3167269.8,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4349,7 +4349,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2039896.3,
+      "median_daily_turnover": 2022493.8,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4363,7 +4363,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2430572.85,
+      "median_daily_turnover": 2421973.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4391,7 +4391,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1843180.4,
+      "median_daily_turnover": 1836629.1,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4433,7 +4433,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 8997110.05,
+      "median_daily_turnover": 9075439.6,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4447,7 +4447,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1871526.8,
+      "median_daily_turnover": 1902547.1,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4461,7 +4461,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1163528.3,
+      "median_daily_turnover": 1140279,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4475,7 +4475,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1415037.95,
+      "median_daily_turnover": 1423892.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4489,7 +4489,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 775531.45,
+      "median_daily_turnover": 809261.2,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4503,7 +4503,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2363819.35,
+      "median_daily_turnover": 2361221.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4517,7 +4517,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 16871257,
+      "median_daily_turnover": 17623542.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4531,7 +4531,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 17734201.8,
+      "median_daily_turnover": 17279906.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4545,7 +4545,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2546970.3,
+      "median_daily_turnover": 2546790.55,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4559,7 +4559,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 29014322.5,
+      "median_daily_turnover": 29404013,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4587,7 +4587,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1814204.4,
+      "median_daily_turnover": 1816403.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4601,7 +4601,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2562316.8,
+      "median_daily_turnover": 2572105.4,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4615,7 +4615,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3974782.15,
+      "median_daily_turnover": 3968912.2,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4629,7 +4629,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 5208788.65,
+      "median_daily_turnover": 5206642.6,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4643,7 +4643,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 4363309.6,
+      "median_daily_turnover": 4359215.1,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4657,7 +4657,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1893798.65,
+      "median_daily_turnover": 1943221.1,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4671,7 +4671,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 19037539.2,
+      "median_daily_turnover": 19095163,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4685,7 +4685,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 4386091.15,
+      "median_daily_turnover": 4395840,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4699,7 +4699,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 28137134.9,
+      "median_daily_turnover": 27768988.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4713,7 +4713,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 5587780.65,
+      "median_daily_turnover": 5492322.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4727,7 +4727,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1391220.5,
+      "median_daily_turnover": 1392790,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4741,7 +4741,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 7084988.2,
+      "median_daily_turnover": 7101011.2,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4755,7 +4755,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3799715.7,
+      "median_daily_turnover": 3797450.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4769,7 +4769,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 5243839.2,
+      "median_daily_turnover": 5169286.9,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4783,7 +4783,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 76857911.9,
+      "median_daily_turnover": 76837573,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4797,7 +4797,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 5903014.3,
+      "median_daily_turnover": 5890463.4,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4811,7 +4811,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 6383399.15,
+      "median_daily_turnover": 6380592.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4853,7 +4853,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 5538194,
+      "median_daily_turnover": 5504685.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4867,7 +4867,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1788154.2,
+      "median_daily_turnover": 1781960.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4881,7 +4881,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 111491535.05,
+      "median_daily_turnover": 111306539.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4909,7 +4909,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2749728.95,
+      "median_daily_turnover": 2816255.8,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4923,7 +4923,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 6595911.7,
+      "median_daily_turnover": 6469052,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4951,7 +4951,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 8351478.55,
+      "median_daily_turnover": 8336128.6,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4965,7 +4965,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 6299679.6,
+      "median_daily_turnover": 6264845.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -4979,7 +4979,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 53300725.7,
+      "median_daily_turnover": 53800172.4,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5007,7 +5007,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2551337.75,
+      "median_daily_turnover": 2537929,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5035,7 +5035,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 34902829.65,
+      "median_daily_turnover": 35158333,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5049,7 +5049,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 5138412.55,
+      "median_daily_turnover": 5037202.8,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5063,7 +5063,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 11946356.65,
+      "median_daily_turnover": 11808944.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5077,7 +5077,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 12930954.75,
+      "median_daily_turnover": 12745043.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5091,7 +5091,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 8231016.85,
+      "median_daily_turnover": 8141429.2,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5105,7 +5105,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 10338302.45,
+      "median_daily_turnover": 10385298.6,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5119,7 +5119,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 40095612.2,
+      "median_daily_turnover": 39890577.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5133,7 +5133,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 6709959.7,
+      "median_daily_turnover": 6627600.9,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5161,7 +5161,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 9204853.1,
+      "median_daily_turnover": 9360158.9,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5175,7 +5175,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 21037771.85,
+      "median_daily_turnover": 20997110.9,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5203,7 +5203,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 17475235.05,
+      "median_daily_turnover": 17501048.4,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5217,7 +5217,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 7818758.75,
+      "median_daily_turnover": 7801805.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5245,7 +5245,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 13922894.05,
+      "median_daily_turnover": 13946313.4,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5259,7 +5259,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 188464,
+      "median_daily_turnover": 189888.45,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5273,7 +5273,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 23972525.4,
+      "median_daily_turnover": 24070187,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5287,7 +5287,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3666391.15,
+      "median_daily_turnover": 3670728.6,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5315,7 +5315,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 4073793.05,
+      "median_daily_turnover": 4004953.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5357,7 +5357,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 8584669,
+      "median_daily_turnover": 8857037.9,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5371,7 +5371,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2306182.5,
+      "median_daily_turnover": 2298900,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5385,7 +5385,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 4684554.7,
+      "median_daily_turnover": 4660994.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5399,7 +5399,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 6711284.8,
+      "median_daily_turnover": 6718852,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5413,7 +5413,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2476760.4,
+      "median_daily_turnover": 2476552.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5427,7 +5427,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 7158340.7,
+      "median_daily_turnover": 7121931.4,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5441,7 +5441,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2618237.25,
+      "median_daily_turnover": 2668920.4,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5455,7 +5455,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 897153.9,
+      "median_daily_turnover": 906202,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5469,7 +5469,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1251931.35,
+      "median_daily_turnover": 1256460.8,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5483,7 +5483,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1264367.8,
+      "median_daily_turnover": 1282490.6,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5497,7 +5497,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 697188.8,
+      "median_daily_turnover": 693425,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5525,7 +5525,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 3,
       "zero_volume_pct": 0.35,
-      "median_daily_turnover": 4867103.8,
+      "median_daily_turnover": 4934124.4,
       "longest_zero_volume_run": 3,
       "instrument_class": "equity",
       "status": "active"
@@ -5553,7 +5553,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 5579463.85,
+      "median_daily_turnover": 5562773.9,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5567,7 +5567,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 800253.05,
+      "median_daily_turnover": 802219.1,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5581,7 +5581,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 4983696.1,
+      "median_daily_turnover": 4989480.9,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5595,7 +5595,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 13729156.1,
+      "median_daily_turnover": 13310852.8,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5609,7 +5609,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 55559740.95,
+      "median_daily_turnover": 55322071.3,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5623,7 +5623,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 16201965.25,
+      "median_daily_turnover": 16171505,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5637,7 +5637,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 16657062.35,
+      "median_daily_turnover": 16491272.1,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5651,7 +5651,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2076431.7,
+      "median_daily_turnover": 2014249.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5665,7 +5665,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 11012489.25,
+      "median_daily_turnover": 10899062.6,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5679,7 +5679,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3322599.6,
+      "median_daily_turnover": 3214158,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5693,7 +5693,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2375749.25,
+      "median_daily_turnover": 2373941,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5707,7 +5707,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1120719.65,
+      "median_daily_turnover": 1125043,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5735,7 +5735,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 5573360,
+      "median_daily_turnover": 5646400.2,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5749,7 +5749,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 17759406.85,
+      "median_daily_turnover": 18150584,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5763,7 +5763,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 4722653.05,
+      "median_daily_turnover": 4741238,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5777,7 +5777,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 879019.25,
+      "median_daily_turnover": 875422.5,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5791,7 +5791,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 4037382.55,
+      "median_daily_turnover": 4040590.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5805,7 +5805,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1509828.9,
+      "median_daily_turnover": 1499553.9,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5847,7 +5847,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 5664236.85,
+      "median_daily_turnover": 5688646.1,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5861,7 +5861,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 9432316.65,
+      "median_daily_turnover": 9306847.2,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5875,7 +5875,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1694793.8,
+      "median_daily_turnover": 1702299.6,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5889,7 +5889,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1180021.75,
+      "median_daily_turnover": 1196827.8,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5903,7 +5903,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 4867034.45,
+      "median_daily_turnover": 4866449,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5917,7 +5917,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 6,
       "zero_volume_pct": 0.86,
-      "median_daily_turnover": 1936816.3,
+      "median_daily_turnover": 1926199.8,
       "longest_zero_volume_run": 6,
       "instrument_class": "equity",
       "status": "active"
@@ -5931,7 +5931,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 4173827.8,
+      "median_daily_turnover": 4163721.6,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5959,7 +5959,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1662307.5,
+      "median_daily_turnover": 1664716,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -5973,7 +5973,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 3228735.75,
+      "median_daily_turnover": 3205653,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -6001,7 +6001,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 19693925.75,
+      "median_daily_turnover": 19570902.8,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -6015,7 +6015,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 2237747.45,
+      "median_daily_turnover": 2306202.2,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -6029,7 +6029,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 6732902.6,
+      "median_daily_turnover": 6784158.6,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -6043,7 +6043,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 972010,
+      "median_daily_turnover": 968755,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -6057,7 +6057,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 5,
       "zero_volume_pct": 0.57,
-      "median_daily_turnover": 470339.2,
+      "median_daily_turnover": 468290,
       "longest_zero_volume_run": 5,
       "instrument_class": "equity",
       "status": "active"
@@ -6085,7 +6085,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 12606817.4,
+      "median_daily_turnover": 12665545.8,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -6113,7 +6113,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 791182.65,
+      "median_daily_turnover": 789663.7,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -6127,7 +6127,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1274944.2,
+      "median_daily_turnover": 1286940.4,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -6141,7 +6141,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1293681.6,
+      "median_daily_turnover": 1304987,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -6155,7 +6155,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 1762332.8,
+      "median_daily_turnover": 1765429.6,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"
@@ -6183,7 +6183,7 @@
       "null_volume_count": 0,
       "zero_volume_days": 0,
       "zero_volume_pct": 0,
-      "median_daily_turnover": 8336728.1,
+      "median_daily_turnover": 8302798.8,
       "longest_zero_volume_run": 0,
       "instrument_class": "equity",
       "status": "active"

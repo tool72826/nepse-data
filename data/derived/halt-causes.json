@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T18:38:15.703Z",
+  "generated_at": "2026-12-31T18:55:49.893Z",
   "input_snapshot": {
     "inputs": [
       {
@@ -11,18 +11,18 @@
       {
         "path": "data/notices",
         "exists": true,
-        "size_bytes": 950503,
-        "file_count": 4
+        "size_bytes": 1303844,
+        "file_count": 5
       },
       {
         "path": "data/calendar/corporate-actions.json",
         "exists": true,
-        "size_bytes": 12553174
+        "size_bytes": 12583645
       }
     ],
     "counts": {
-      "calendar_entry_count": 14626,
-      "price_file_count": 145,
+      "calendar_entry_count": 14648,
+      "price_file_count": 146,
       "matched_notice_count": 515
     }
   },
@@ -37,9 +37,10 @@
       "2026-12-24.json",
       "2026-12-25.json",
       "2026-12-29.json",
-      "2026-12-30.json"
+      "2026-12-30.json",
+      "2026-12-31.json"
     ],
-    "notices_total_raw_rows": 1324,
+    "notices_total_raw_rows": 1764,
     "notices_unique_count": 440,
     "notices_counts_by_source": {
       "sebon": 234,
@@ -61,8 +62,8 @@
     "corporate_actions_path": "data/calendar/corporate-actions.json",
     "corporate_actions_available": true,
     "corporate_actions_status": "AVAILABLE",
-    "corporate_actions_entry_count": 14626,
-    "corporate_actions_updated_at": "2026-12-30T17:40:03.027Z"
+    "corporate_actions_entry_count": 14648,
+    "corporate_actions_updated_at": "2026-12-31T17:52:46.449Z"
   },
   "symbols": [
     {
