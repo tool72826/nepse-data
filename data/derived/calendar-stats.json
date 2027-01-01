@@ -1,42 +1,42 @@
 {
-  "generated_at": "2027-01-01T11:16:57.910Z",
+  "generated_at": "2027-01-01T18:57:50.311Z",
   "input_snapshot": {
     "inputs": [
       {
         "path": "data/calendar/corporate-actions.json",
         "exists": true,
-        "size_bytes": 12583645
+        "size_bytes": 12612934
       },
       {
         "path": "data/derived/equity-panel-stats.json",
         "exists": true,
-        "size_bytes": 168995
+        "size_bytes": 169317
       }
     ],
     "counts": {
-      "calendar_entry_count": 14648,
-      "price_file_count": 143,
-      "matched_notice_count": 521
+      "calendar_entry_count": 14671,
+      "price_file_count": 144,
+      "matched_notice_count": 526
     }
   },
   "read_only_sources": {
     "calendar_file": "data/calendar/corporate-actions.json",
-    "calendar_updated_at": "2026-12-31T17:52:46.449Z",
+    "calendar_updated_at": "2027-01-01T18:11:23.506Z",
     "panel_stats_file": "data/derived/equity-panel-stats.json",
     "universe_min_bar_count": 750,
     "universe_219_count": 219,
     "price_panel_window_start": "2021-12-26"
   },
-  "total_entries": 14648,
+  "total_entries": 14671,
   "entries_by_event_type_x_date_basis": {
     "dividend_announcement": {
-      "_total": 2723,
-      "published_date": 1680,
-      "announcement_date": 1043
+      "_total": 2730,
+      "published_date": 1683,
+      "announcement_date": 1047
     },
     "book_closure": {
-      "_total": 2729,
-      "event_date": 1799,
+      "_total": 2732,
+      "event_date": 1802,
       "announcement_date": 930
     },
     "rights_opening": {
@@ -52,16 +52,16 @@
       "announcement_date": 128
     },
     "other_announcement": {
-      "_total": 6735,
-      "announcement_date": 6735
+      "_total": 6743,
+      "announcement_date": 6743
     },
     "trading_resumption": {
       "_total": 15,
       "announcement_date": 15
     },
     "exchange_alert": {
-      "_total": 1609,
-      "announcement_date": 1609
+      "_total": 1614,
+      "announcement_date": 1614
     },
     "trading_halt": {
       "_total": 81,
@@ -71,14 +71,14 @@
   "date_range_per_event_type": {
     "dividend_announcement": {
       "min_date": "2011-09-06",
-      "max_date": "2026-12-31",
-      "count": 2723,
+      "max_date": "2027-01-01",
+      "count": 2730,
       "null_date_count": 0
     },
     "book_closure": {
       "min_date": "2011-06-03",
-      "max_date": "2027-01-07",
-      "count": 2729,
+      "max_date": "2027-01-13",
+      "count": 2732,
       "null_date_count": 0
     },
     "rights_opening": {
@@ -101,8 +101,8 @@
     },
     "other_announcement": {
       "min_date": "2021-06-13",
-      "max_date": "2026-12-31",
-      "count": 6735,
+      "max_date": "2027-01-01",
+      "count": 6743,
       "null_date_count": 0
     },
     "trading_resumption": {
@@ -113,8 +113,8 @@
     },
     "exchange_alert": {
       "min_date": "2021-08-01",
-      "max_date": "2026-12-31",
-      "count": 1609,
+      "max_date": "2027-01-01",
+      "count": 1614,
       "null_date_count": 0
     },
     "trading_halt": {
@@ -253,22 +253,25 @@
       "trading_halt": 3
     },
     "2026": {
-      "_total": 2688,
-      "dividend_announcement": 386,
+      "_total": 2692,
+      "dividend_announcement": 388,
       "book_closure": 339,
       "rights_opening": 3,
       "rights_closing": 3,
       "lock_in_expiry": 67,
-      "other_announcement": 1618,
+      "other_announcement": 1620,
       "trading_resumption": 7,
       "exchange_alert": 259,
       "trading_halt": 6
     },
     "2027": {
-      "_total": 24,
-      "book_closure": 22,
+      "_total": 43,
+      "book_closure": 25,
       "rights_opening": 1,
-      "rights_closing": 1
+      "rights_closing": 1,
+      "dividend_announcement": 5,
+      "other_announcement": 6,
+      "exchange_alert": 5
     }
   },
   "null_date_entries_by_event_type": {},
@@ -289,15 +292,15 @@
   },
   "event_study_sample_size": {
     "definition": "book_closure rows with date_basis === \"event_date\", date >= \"2021-12-26\", and symbol in the 219-equity universe (bar_count >= 750).",
-    "book_closure_total": 2729,
-    "book_closure_date_basis_event_date": 1799,
+    "book_closure_total": 2732,
+    "book_closure_date_basis_event_date": 1802,
     "book_closure_event_date_null_date": 0,
-    "book_closure_event_date_in_panel_window": 764,
-    "book_closure_event_date_in_panel_window_and_219_universe": 559,
+    "book_closure_event_date_in_panel_window": 767,
+    "book_closure_event_date_in_panel_window_and_219_universe": 561,
     "distinct_symbols_in_sample": 178,
     "suspect_same_day_announced_in_sample": 0,
     "by_source": {
-      "dividend": 509,
+      "dividend": 511,
       "public-offering": 45,
       "announcement": 5
     },
@@ -308,7 +311,7 @@
       "2024": 106,
       "2025": 120,
       "2026": 105,
-      "2027": 18
+      "2027": 20
     }
   },
   "legacy_87_announcement_rows": {
@@ -463,21 +466,21 @@
     "date_basis": 0,
     "announced_at_null": 917,
     "announced_at_absent": 189,
-    "status_null_or_absent": 10554,
-    "source_status_null_or_absent": 10730,
-    "bonus_pct_null_or_absent": 11482,
-    "cash_pct_null_or_absent": 11482,
-    "total_pct_null_or_absent": 11482,
-    "right_share_ratio_null_or_absent": 13720
+    "status_null_or_absent": 10571,
+    "source_status_null_or_absent": 10747,
+    "bonus_pct_null_or_absent": 11499,
+    "cash_pct_null_or_absent": 11499,
+    "total_pct_null_or_absent": 11499,
+    "right_share_ratio_null_or_absent": 13743
   },
   "pagination_coverage": {
     "dividend_pages_fetched": 2,
     "dividend_total_pages_reported_by_api": 18,
     "public_offering_pages_fetched": 1,
-    "public_offering_total_pages_reported_by_api": 11,
+    "public_offering_total_pages_reported_by_api": 10,
     "announcement_pages_fetched": 106,
     "announcement_total_pages_reported_by_api": 105,
-    "announcement_date_fallback_count_last_run": 20
+    "announcement_date_fallback_count_last_run": 17
   },
   "notes": [
     "Read-only analysis on data/; no network requests and no modification of source files.",

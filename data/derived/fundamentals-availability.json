@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2027-01-01T11:16:57.229Z",
+  "generated_at": "2027-01-01T18:57:49.742Z",
   "availability_tag": "DERIVED_BOUND",
   "availability_note": "DERIVED_BOUND — NOT observed filing date for rows with blank published_date. Uses per-sector observed MAX (or global observed MAX when sector n < 50, flagged LOW_CONFIDENCE). Plain statement: MAX bounds ONLY the observed sample; unobserved/pre-079/080 rows may exceed it.",
   "method": {
@@ -19,7 +19,7 @@
   },
   "measured_bounds": {
     "all_rows_with_published_date": {
-      "n": 2291,
+      "n": 4432,
       "min": 2,
       "p50": 26,
       "p90": 31,
@@ -27,7 +27,7 @@
       "max": 169
     },
     "all_rows_excluding_negative": {
-      "n": 2291,
+      "n": 4432,
       "min": 2,
       "p50": 26,
       "p90": 31,
@@ -35,7 +35,7 @@
       "max": 169
     },
     "bfi": {
-      "n": 1211,
+      "n": 2307,
       "min": 2,
       "p50": 20,
       "p90": 30,
@@ -43,103 +43,103 @@
       "max": 56
     },
     "non_bfi": {
-      "n": 1080,
+      "n": 2125,
       "min": 6,
       "p50": 28,
       "p90": 32,
-      "p99": 70.99,
+      "p99": 81.44,
       "max": 169
     },
     "global_max_days": 169,
     "per_sector_derived_bound": {
       "BANKING": {
-        "n": 259,
+        "n": 514,
         "observed_max_days": 31,
         "derived_bound_days": 31,
         "confidence": "OBSERVED_SECTOR_MAX",
-        "rule_applied": "n=259 >= 50; sector observed max (31d)"
+        "rule_applied": "n=514 >= 50; sector observed max (31d)"
       },
       "DEVBANK": {
-        "n": 169,
+        "n": 318,
         "observed_max_days": 31,
         "derived_bound_days": 31,
         "confidence": "OBSERVED_SECTOR_MAX",
-        "rule_applied": "n=169 >= 50; sector observed max (31d)"
+        "rule_applied": "n=318 >= 50; sector observed max (31d)"
       },
       "FINANCE": {
-        "n": 158,
+        "n": 307,
         "observed_max_days": 31,
         "derived_bound_days": 31,
         "confidence": "OBSERVED_SECTOR_MAX",
-        "rule_applied": "n=158 >= 50; sector observed max (31d)"
+        "rule_applied": "n=307 >= 50; sector observed max (31d)"
       },
       "HOTELS": {
-        "n": 62,
+        "n": 124,
         "observed_max_days": 118,
         "derived_bound_days": 118,
         "confidence": "OBSERVED_SECTOR_MAX",
-        "rule_applied": "n=62 >= 50; sector observed max (118d)"
+        "rule_applied": "n=124 >= 50; sector observed max (118d)"
       },
       "HYDRO": {
-        "n": 683,
+        "n": 1350,
         "observed_max_days": 169,
         "derived_bound_days": 169,
         "confidence": "OBSERVED_SECTOR_MAX",
-        "rule_applied": "n=683 >= 50; sector observed max (169d)"
+        "rule_applied": "n=1350 >= 50; sector observed max (169d)"
       },
       "INVESTMENT": {
-        "n": 72,
+        "n": 144,
         "observed_max_days": 35,
         "derived_bound_days": 35,
         "confidence": "OBSERVED_SECTOR_MAX",
-        "rule_applied": "n=72 >= 50; sector observed max (35d)"
+        "rule_applied": "n=144 >= 50; sector observed max (35d)"
       },
       "LIFEINSU": {
-        "n": 54,
+        "n": 104,
         "observed_max_days": 36,
         "derived_bound_days": 36,
         "confidence": "OBSERVED_SECTOR_MAX",
-        "rule_applied": "n=54 >= 50; sector observed max (36d)"
+        "rule_applied": "n=104 >= 50; sector observed max (36d)"
       },
       "MANUFACTURE": {
-        "n": 111,
+        "n": 207,
         "observed_max_days": 120,
         "derived_bound_days": 120,
         "confidence": "OBSERVED_SECTOR_MAX",
-        "rule_applied": "n=111 >= 50; sector observed max (120d)"
+        "rule_applied": "n=207 >= 50; sector observed max (120d)"
       },
       "MICROFINANCE": {
-        "n": 625,
+        "n": 1168,
         "observed_max_days": 56,
         "derived_bound_days": 56,
         "confidence": "OBSERVED_SECTOR_MAX",
-        "rule_applied": "n=625 >= 50; sector observed max (56d)"
+        "rule_applied": "n=1168 >= 50; sector observed max (56d)"
       },
       "NONLIFEINSU": {
-        "n": 44,
+        "n": 88,
         "observed_max_days": 34,
-        "derived_bound_days": 169,
-        "confidence": "LOW_CONFIDENCE",
-        "rule_applied": "n=44 < 50; fallback to global observed max (169d)"
+        "derived_bound_days": 34,
+        "confidence": "OBSERVED_SECTOR_MAX",
+        "rule_applied": "n=88 >= 50; sector observed max (34d)"
       },
       "OTHERS": {
-        "n": 48,
+        "n": 96,
         "observed_max_days": 56,
-        "derived_bound_days": 169,
-        "confidence": "LOW_CONFIDENCE",
-        "rule_applied": "n=48 < 50; fallback to global observed max (169d)"
+        "derived_bound_days": 56,
+        "confidence": "OBSERVED_SECTOR_MAX",
+        "rule_applied": "n=96 >= 50; sector observed max (56d)"
       },
       "TRDIND": {
-        "n": 6,
+        "n": 12,
         "observed_max_days": 47,
         "derived_bound_days": 169,
         "confidence": "LOW_CONFIDENCE",
-        "rule_applied": "n=6 < 50; fallback to global observed max (169d)"
+        "rule_applied": "n=12 < 50; fallback to global observed max (169d)"
       }
     },
     "by_sector": {
       "BANKING": {
-        "n": 259,
+        "n": 514,
         "min": 5,
         "p50": 14,
         "p90": 21,
@@ -147,47 +147,47 @@
         "max": 31
       },
       "DEVBANK": {
-        "n": 169,
+        "n": 318,
         "min": 2,
-        "p50": 10,
+        "p50": 10.5,
         "p90": 21,
-        "p99": 29.32,
+        "p99": 29.83,
         "max": 31
       },
       "FINANCE": {
-        "n": 158,
+        "n": 307,
         "min": 5,
         "p50": 15,
-        "p90": 22.6,
+        "p90": 22.8,
         "p99": 31,
         "max": 31
       },
       "HOTELS": {
-        "n": 62,
+        "n": 124,
         "min": 18,
         "p50": 30,
-        "p90": 31.9,
-        "p99": 101.53,
+        "p90": 32,
+        "p99": 111.79,
         "max": 118
       },
       "HYDRO": {
-        "n": 683,
+        "n": 1350,
         "min": 8,
         "p50": 28,
         "p90": 32,
-        "p99": 62.08,
+        "p99": 64.06,
         "max": 169
       },
       "INVESTMENT": {
-        "n": 72,
+        "n": 144,
         "min": 6,
         "p50": 28,
         "p90": 31,
-        "p99": 33.58,
+        "p99": 34.14,
         "max": 35
       },
       "LIFEINSU": {
-        "n": 54,
+        "n": 104,
         "min": 13,
         "p50": 28,
         "p90": 35,
@@ -195,15 +195,15 @@
         "max": 36
       },
       "MANUFACTURE": {
-        "n": 111,
+        "n": 207,
         "min": 8,
         "p50": 29,
         "p90": 33,
-        "p99": 95.9,
+        "p99": 97,
         "max": 120
       },
       "MICROFINANCE": {
-        "n": 625,
+        "n": 1168,
         "min": 3,
         "p50": 27,
         "p90": 30,
@@ -211,7 +211,7 @@
         "max": 56
       },
       "NONLIFEINSU": {
-        "n": 44,
+        "n": 88,
         "min": 25,
         "p50": 30,
         "p90": 34,
@@ -219,19 +219,19 @@
         "max": 34
       },
       "OTHERS": {
-        "n": 48,
+        "n": 96,
         "min": 17,
         "p50": 30,
         "p90": 31,
-        "p99": 46.6,
+        "p99": 56,
         "max": 56
       },
       "TRDIND": {
-        "n": 6,
+        "n": 12,
         "min": 21,
         "p50": 31,
-        "p90": 40.5,
-        "p99": 46.35,
+        "p90": 45.7,
+        "p99": 47,
         "max": 47
       }
     },
@@ -258,6 +258,16 @@
         "is_revision": false
       },
       {
+        "symbol": "RSDC",
+        "sector": "MICROFINANCE",
+        "fiscal_year": "079/080",
+        "quarter": "q4",
+        "quarter_end_ad": "2023-07-16",
+        "published_date": "2023-07-19",
+        "lag_days": 3,
+        "is_revision": true
+      },
+      {
         "symbol": "MMFDB",
         "sector": "MICROFINANCE",
         "fiscal_year": "080/081",
@@ -281,11 +291,31 @@
         "symbol": "RSDC",
         "sector": "MICROFINANCE",
         "fiscal_year": "080/081",
+        "quarter": "q3",
+        "quarter_end_ad": "2024-04-12",
+        "published_date": "2024-04-15",
+        "lag_days": 3,
+        "is_revision": true
+      },
+      {
+        "symbol": "RSDC",
+        "sector": "MICROFINANCE",
+        "fiscal_year": "080/081",
         "quarter": "q4",
         "quarter_end_ad": "2024-07-15",
         "published_date": "2024-07-18",
         "lag_days": 3,
         "is_revision": false
+      },
+      {
+        "symbol": "RSDC",
+        "sector": "MICROFINANCE",
+        "fiscal_year": "080/081",
+        "quarter": "q4",
+        "quarter_end_ad": "2024-07-15",
+        "published_date": "2024-07-18",
+        "lag_days": 3,
+        "is_revision": true
       },
       {
         "symbol": "NICLBSL",
@@ -298,44 +328,14 @@
         "is_revision": false
       },
       {
-        "symbol": "KSBBL",
-        "sector": "DEVBANK",
-        "fiscal_year": "080/081",
-        "quarter": "q1",
-        "quarter_end_ad": "2023-10-17",
-        "published_date": "2023-10-21",
-        "lag_days": 4,
-        "is_revision": false
-      },
-      {
-        "symbol": "RSDC",
+        "symbol": "NICLBSL",
         "sector": "MICROFINANCE",
-        "fiscal_year": "080/081",
-        "quarter": "q1",
-        "quarter_end_ad": "2023-10-17",
-        "published_date": "2023-10-21",
-        "lag_days": 4,
-        "is_revision": false
-      },
-      {
-        "symbol": "KSBBL",
-        "sector": "DEVBANK",
-        "fiscal_year": "080/081",
-        "quarter": "q2",
-        "quarter_end_ad": "2024-01-14",
-        "published_date": "2024-01-18",
-        "lag_days": 4,
-        "is_revision": false
-      },
-      {
-        "symbol": "RSDC",
-        "sector": "MICROFINANCE",
-        "fiscal_year": "080/081",
-        "quarter": "q2",
-        "quarter_end_ad": "2024-01-14",
-        "published_date": "2024-01-18",
-        "lag_days": 4,
-        "is_revision": false
+        "fiscal_year": "082/083",
+        "quarter": "q3",
+        "quarter_end_ad": "2026-04-13",
+        "published_date": "2026-04-16",
+        "lag_days": 3,
+        "is_revision": true
       }
     ],
     "suspect_min_lag_flags": [
@@ -358,9 +358,9 @@
   },
   "announcement_join_test": {
     "keyword_regex": "financial|quarterly|results|वित्तीय|विवरण|प्रतिवेदन",
-    "other_announcement_total": 6735,
-    "title_match_count": 56,
-    "with_symbol_count": 56,
+    "other_announcement_total": 6743,
+    "title_match_count": 57,
+    "with_symbol_count": 57,
     "with_explicit_fy_count": 20,
     "with_explicit_quarter_count": 6,
     "with_all_3_keys_count": 2,
@@ -382,248 +382,152 @@
   },
   "fy_081_082_hole": {
     "fy_080_081_overall": {
-      "total": 913,
-      "blank": 328,
-      "non_blank": 585,
-      "blank_pct": 35.93
+      "total": 1767,
+      "blank": 641,
+      "non_blank": 1126,
+      "blank_pct": 36.28
     },
     "fy_081_082_overall": {
-      "total": 979,
-      "blank": 632,
-      "non_blank": 347,
-      "blank_pct": 64.56
+      "total": 1917,
+      "blank": 1239,
+      "non_blank": 678,
+      "blank_pct": 64.63
     },
     "fy_081_082_by_quarter": {
       "q1": {
-        "total": 244,
-        "blank": 168,
-        "non_blank": 76,
-        "blank_pct": 68.85
+        "total": 477,
+        "blank": 329,
+        "non_blank": 148,
+        "blank_pct": 68.97
       },
       "q2": {
-        "total": 241,
-        "blank": 100,
-        "non_blank": 141,
-        "blank_pct": 41.49
+        "total": 472,
+        "blank": 196,
+        "non_blank": 276,
+        "blank_pct": 41.53
       },
       "q3": {
-        "total": 243,
-        "blank": 185,
-        "non_blank": 58,
-        "blank_pct": 76.13
+        "total": 476,
+        "blank": 364,
+        "non_blank": 112,
+        "blank_pct": 76.47
       },
       "q4": {
-        "total": 251,
-        "blank": 179,
-        "non_blank": 72,
-        "blank_pct": 71.31
+        "total": 492,
+        "blank": 350,
+        "non_blank": 142,
+        "blank_pct": 71.14
       }
     },
     "fy_081_082_by_sector": {
       "BANKING": {
         "overall": {
-          "total": 76,
-          "blank": 13,
-          "non_blank": 63,
+          "total": 152,
+          "blank": 26,
+          "non_blank": 126,
           "blank_pct": 17.11
         },
         "q1": {
-          "total": 19,
-          "blank": 4,
-          "non_blank": 15,
+          "total": 38,
+          "blank": 8,
+          "non_blank": 30,
           "blank_pct": 21.05
         },
         "q2": {
-          "total": 19,
-          "blank": 1,
-          "non_blank": 18,
+          "total": 38,
+          "blank": 2,
+          "non_blank": 36,
           "blank_pct": 5.26
         },
         "q3": {
-          "total": 19,
-          "blank": 1,
-          "non_blank": 18,
+          "total": 38,
+          "blank": 2,
+          "non_blank": 36,
           "blank_pct": 5.26
         },
         "q4": {
-          "total": 19,
-          "blank": 7,
-          "non_blank": 12,
+          "total": 38,
+          "blank": 14,
+          "non_blank": 24,
           "blank_pct": 36.84
         }
       },
       "DEVBANK": {
         "overall": {
-          "total": 61,
-          "blank": 35,
-          "non_blank": 26,
-          "blank_pct": 57.38
+          "total": 117,
+          "blank": 68,
+          "non_blank": 49,
+          "blank_pct": 58.12
         },
         "q1": {
-          "total": 16,
-          "blank": 9,
-          "non_blank": 7,
-          "blank_pct": 56.25
+          "total": 30,
+          "blank": 17,
+          "non_blank": 13,
+          "blank_pct": 56.67
         },
         "q2": {
-          "total": 15,
-          "blank": 1,
-          "non_blank": 14,
-          "blank_pct": 6.67
+          "total": 29,
+          "blank": 2,
+          "non_blank": 27,
+          "blank_pct": 6.9
         },
         "q3": {
-          "total": 15,
-          "blank": 14,
-          "non_blank": 1,
-          "blank_pct": 93.33
+          "total": 29,
+          "blank": 27,
+          "non_blank": 2,
+          "blank_pct": 93.1
         },
         "q4": {
-          "total": 15,
-          "blank": 11,
-          "non_blank": 4,
-          "blank_pct": 73.33
+          "total": 29,
+          "blank": 22,
+          "non_blank": 7,
+          "blank_pct": 75.86
         }
       },
       "FINANCE": {
         "overall": {
-          "total": 60,
-          "blank": 35,
-          "non_blank": 25,
-          "blank_pct": 58.33
+          "total": 116,
+          "blank": 67,
+          "non_blank": 49,
+          "blank_pct": 57.76
         },
         "q1": {
-          "total": 15,
-          "blank": 8,
-          "non_blank": 7,
-          "blank_pct": 53.33
+          "total": 29,
+          "blank": 15,
+          "non_blank": 14,
+          "blank_pct": 51.72
         },
         "q2": {
-          "total": 15,
-          "blank": 1,
-          "non_blank": 14,
-          "blank_pct": 6.67
+          "total": 29,
+          "blank": 2,
+          "non_blank": 27,
+          "blank_pct": 6.9
         },
         "q3": {
-          "total": 15,
-          "blank": 12,
-          "non_blank": 3,
-          "blank_pct": 80
+          "total": 29,
+          "blank": 23,
+          "non_blank": 6,
+          "blank_pct": 79.31
         },
         "q4": {
-          "total": 15,
-          "blank": 14,
-          "non_blank": 1,
-          "blank_pct": 93.33
+          "total": 29,
+          "blank": 27,
+          "non_blank": 2,
+          "blank_pct": 93.1
         }
       },
       "HOTELS": {
         "overall": {
-          "total": 24,
-          "blank": 20,
-          "non_blank": 4,
+          "total": 48,
+          "blank": 40,
+          "non_blank": 8,
           "blank_pct": 83.33
-        },
-        "q1": {
-          "total": 6,
-          "blank": 4,
-          "non_blank": 2,
-          "blank_pct": 66.67
-        },
-        "q2": {
-          "total": 6,
-          "blank": 5,
-          "non_blank": 1,
-          "blank_pct": 83.33
-        },
-        "q3": {
-          "total": 6,
-          "blank": 5,
-          "non_blank": 1,
-          "blank_pct": 83.33
-        },
-        "q4": {
-          "total": 6,
-          "blank": 6,
-          "non_blank": 0,
-          "blank_pct": 100
-        }
-      },
-      "HYDRO": {
-        "overall": {
-          "total": 362,
-          "blank": 299,
-          "non_blank": 63,
-          "blank_pct": 82.6
-        },
-        "q1": {
-          "total": 91,
-          "blank": 84,
-          "non_blank": 7,
-          "blank_pct": 92.31
-        },
-        "q2": {
-          "total": 88,
-          "blank": 59,
-          "non_blank": 29,
-          "blank_pct": 67.05
-        },
-        "q3": {
-          "total": 89,
-          "blank": 83,
-          "non_blank": 6,
-          "blank_pct": 93.26
-        },
-        "q4": {
-          "total": 94,
-          "blank": 73,
-          "non_blank": 21,
-          "blank_pct": 77.66
-        }
-      },
-      "INVESTMENT": {
-        "overall": {
-          "total": 28,
-          "blank": 17,
-          "non_blank": 11,
-          "blank_pct": 60.71
-        },
-        "q1": {
-          "total": 7,
-          "blank": 2,
-          "non_blank": 5,
-          "blank_pct": 28.57
-        },
-        "q2": {
-          "total": 7,
-          "blank": 3,
-          "non_blank": 4,
-          "blank_pct": 42.86
-        },
-        "q3": {
-          "total": 7,
-          "blank": 7,
-          "non_blank": 0,
-          "blank_pct": 100
-        },
-        "q4": {
-          "total": 7,
-          "blank": 5,
-          "non_blank": 2,
-          "blank_pct": 71.43
-        }
-      },
-      "LIFEINSU": {
-        "overall": {
-          "total": 51,
-          "blank": 45,
-          "non_blank": 6,
-          "blank_pct": 88.24
         },
         "q1": {
           "total": 12,
-          "blank": 11,
-          "non_blank": 1,
-          "blank_pct": 91.67
+          "blank": 8,
+          "non_blank": 4,
+          "blank_pct": 66.67
         },
         "q2": {
           "total": 12,
@@ -632,162 +536,258 @@
           "blank_pct": 83.33
         },
         "q3": {
-          "total": 14,
-          "blank": 12,
+          "total": 12,
+          "blank": 10,
           "non_blank": 2,
-          "blank_pct": 85.71
+          "blank_pct": 83.33
         },
         "q4": {
-          "total": 13,
+          "total": 12,
           "blank": 12,
-          "non_blank": 1,
-          "blank_pct": 92.31
+          "non_blank": 0,
+          "blank_pct": 100
+        }
+      },
+      "HYDRO": {
+        "overall": {
+          "total": 716,
+          "blank": 591,
+          "non_blank": 125,
+          "blank_pct": 82.54
+        },
+        "q1": {
+          "total": 180,
+          "blank": 166,
+          "non_blank": 14,
+          "blank_pct": 92.22
+        },
+        "q2": {
+          "total": 174,
+          "blank": 116,
+          "non_blank": 58,
+          "blank_pct": 66.67
+        },
+        "q3": {
+          "total": 176,
+          "blank": 165,
+          "non_blank": 11,
+          "blank_pct": 93.75
+        },
+        "q4": {
+          "total": 186,
+          "blank": 144,
+          "non_blank": 42,
+          "blank_pct": 77.42
+        }
+      },
+      "INVESTMENT": {
+        "overall": {
+          "total": 56,
+          "blank": 34,
+          "non_blank": 22,
+          "blank_pct": 60.71
+        },
+        "q1": {
+          "total": 14,
+          "blank": 4,
+          "non_blank": 10,
+          "blank_pct": 28.57
+        },
+        "q2": {
+          "total": 14,
+          "blank": 6,
+          "non_blank": 8,
+          "blank_pct": 42.86
+        },
+        "q3": {
+          "total": 14,
+          "blank": 14,
+          "non_blank": 0,
+          "blank_pct": 100
+        },
+        "q4": {
+          "total": 14,
+          "blank": 10,
+          "non_blank": 4,
+          "blank_pct": 71.43
+        }
+      },
+      "LIFEINSU": {
+        "overall": {
+          "total": 98,
+          "blank": 86,
+          "non_blank": 12,
+          "blank_pct": 87.76
+        },
+        "q1": {
+          "total": 23,
+          "blank": 21,
+          "non_blank": 2,
+          "blank_pct": 91.3
+        },
+        "q2": {
+          "total": 23,
+          "blank": 19,
+          "non_blank": 4,
+          "blank_pct": 82.61
+        },
+        "q3": {
+          "total": 27,
+          "blank": 23,
+          "non_blank": 4,
+          "blank_pct": 85.19
+        },
+        "q4": {
+          "total": 25,
+          "blank": 23,
+          "non_blank": 2,
+          "blank_pct": 92
         }
       },
       "MANUFACTURE": {
         "overall": {
-          "total": 35,
-          "blank": 16,
-          "non_blank": 19,
-          "blank_pct": 45.71
+          "total": 66,
+          "blank": 30,
+          "non_blank": 36,
+          "blank_pct": 45.45
         },
         "q1": {
-          "total": 8,
-          "blank": 2,
-          "non_blank": 6,
-          "blank_pct": 25
+          "total": 15,
+          "blank": 4,
+          "non_blank": 11,
+          "blank_pct": 26.67
         },
         "q2": {
-          "total": 9,
-          "blank": 1,
-          "non_blank": 8,
-          "blank_pct": 11.11
+          "total": 17,
+          "blank": 2,
+          "non_blank": 15,
+          "blank_pct": 11.76
         },
         "q3": {
-          "total": 9,
-          "blank": 7,
-          "non_blank": 2,
-          "blank_pct": 77.78
+          "total": 17,
+          "blank": 13,
+          "non_blank": 4,
+          "blank_pct": 76.47
         },
         "q4": {
-          "total": 9,
-          "blank": 6,
-          "non_blank": 3,
-          "blank_pct": 66.67
+          "total": 17,
+          "blank": 11,
+          "non_blank": 6,
+          "blank_pct": 64.71
         }
       },
       "MICROFINANCE": {
         "overall": {
-          "total": 208,
-          "blank": 87,
-          "non_blank": 121,
-          "blank_pct": 41.83
+          "total": 400,
+          "blank": 167,
+          "non_blank": 233,
+          "blank_pct": 41.75
         },
         "q1": {
-          "total": 52,
-          "blank": 26,
-          "non_blank": 26,
+          "total": 100,
+          "blank": 50,
+          "non_blank": 50,
           "blank_pct": 50
         },
         "q2": {
-          "total": 52,
-          "blank": 5,
-          "non_blank": 47,
-          "blank_pct": 9.62
+          "total": 100,
+          "blank": 9,
+          "non_blank": 91,
+          "blank_pct": 9
         },
         "q3": {
-          "total": 52,
-          "blank": 28,
-          "non_blank": 24,
-          "blank_pct": 53.85
+          "total": 100,
+          "blank": 55,
+          "non_blank": 45,
+          "blank_pct": 55
         },
         "q4": {
-          "total": 52,
-          "blank": 28,
-          "non_blank": 24,
-          "blank_pct": 53.85
+          "total": 100,
+          "blank": 53,
+          "non_blank": 47,
+          "blank_pct": 53
         }
       },
       "NONLIFEINSU": {
         "overall": {
-          "total": 49,
-          "blank": 47,
-          "non_blank": 2,
+          "total": 98,
+          "blank": 94,
+          "non_blank": 4,
           "blank_pct": 95.92
         },
         "q1": {
-          "total": 12,
-          "blank": 12,
+          "total": 24,
+          "blank": 24,
           "non_blank": 0,
           "blank_pct": 100
         },
         "q2": {
-          "total": 12,
-          "blank": 12,
+          "total": 24,
+          "blank": 24,
           "non_blank": 0,
           "blank_pct": 100
         },
         "q3": {
-          "total": 12,
-          "blank": 12,
+          "total": 24,
+          "blank": 24,
           "non_blank": 0,
           "blank_pct": 100
         },
         "q4": {
-          "total": 13,
-          "blank": 11,
-          "non_blank": 2,
+          "total": 26,
+          "blank": 22,
+          "non_blank": 4,
           "blank_pct": 84.62
         }
       },
       "OTHERS": {
         "overall": {
-          "total": 22,
-          "blank": 15,
-          "non_blank": 7,
+          "total": 44,
+          "blank": 30,
+          "non_blank": 14,
           "blank_pct": 68.18
         },
         "q1": {
-          "total": 5,
-          "blank": 5,
+          "total": 10,
+          "blank": 10,
           "non_blank": 0,
           "blank_pct": 100
         },
         "q2": {
-          "total": 5,
-          "blank": 1,
-          "non_blank": 4,
+          "total": 10,
+          "blank": 2,
+          "non_blank": 8,
           "blank_pct": 20
         },
         "q3": {
-          "total": 5,
-          "blank": 4,
-          "non_blank": 1,
+          "total": 10,
+          "blank": 8,
+          "non_blank": 2,
           "blank_pct": 80
         },
         "q4": {
-          "total": 7,
-          "blank": 5,
-          "non_blank": 2,
+          "total": 14,
+          "blank": 10,
+          "non_blank": 4,
           "blank_pct": 71.43
         }
       },
       "TRDIND": {
         "overall": {
-          "total": 3,
-          "blank": 3,
+          "total": 6,
+          "blank": 6,
           "non_blank": 0,
           "blank_pct": 100
         },
         "q1": {
-          "total": 1,
-          "blank": 1,
+          "total": 2,
+          "blank": 2,
           "non_blank": 0,
           "blank_pct": 100
         },
         "q2": {
-          "total": 1,
-          "blank": 1,
+          "total": 2,
+          "blank": 2,
           "non_blank": 0,
           "blank_pct": 100
         },
@@ -798,8 +798,8 @@
           "blank_pct": null
         },
         "q4": {
-          "total": 1,
-          "blank": 1,
+          "total": 2,
+          "blank": 2,
           "non_blank": 0,
           "blank_pct": 100
         }

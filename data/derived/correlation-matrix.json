@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T11:16:46.755Z",
+  "generated_at": "2027-01-01T18:57:42.640Z",
   "price_basis": "UNADJUSTED",
   "input_snapshot": {
     "inputs": [
       {
         "path": "data/derived/equity-panel-stats.json",
         "exists": true,
-        "size_bytes": 168995
+        "size_bytes": 169317
       },
       {
         "path": "data/history/daily",
@@ -16,8 +16,8 @@
       }
     ],
     "counts": {
-      "calendar_entry_count": 14648,
-      "price_file_count": 143,
+      "calendar_entry_count": 14671,
+      "price_file_count": 144,
       "matched_notice_count": 521
     }
   },
@@ -2447,7 +2447,7 @@
   "regime_flags_summary": {
     "vwap_close_window": {
       "start": "2025-03-20",
-      "end": "2025-09-23"
+      "end": "2025-09-22"
     },
     "pairs_spanning_vwap_close_window": 23871,
     "schema_break_date": "2026-07-23",
@@ -3385,7 +3385,7 @@
       "first_common_date": "2022-06-13",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 118,
+      "vwap_window_obs": 117,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3400,7 +3400,7 @@
       "first_common_date": "2022-06-13",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 109,
+      "vwap_window_obs": 108,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3415,7 +3415,7 @@
       "first_common_date": "2022-06-13",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 118,
+      "vwap_window_obs": 117,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3430,7 +3430,7 @@
       "first_common_date": "2023-06-12",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 109,
+      "vwap_window_obs": 108,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3445,7 +3445,7 @@
       "first_common_date": "2023-05-03",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 117,
+      "vwap_window_obs": 116,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3460,7 +3460,7 @@
       "first_common_date": "2023-06-11",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 109,
+      "vwap_window_obs": 108,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3475,7 +3475,7 @@
       "first_common_date": "2023-08-22",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 117,
+      "vwap_window_obs": 116,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3490,7 +3490,7 @@
       "first_common_date": "2023-08-22",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 117,
+      "vwap_window_obs": 116,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3505,7 +3505,7 @@
       "first_common_date": "2022-01-23",
       "last_common_date": "2026-09-03",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 109,
+      "vwap_window_obs": 108,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3520,7 +3520,7 @@
       "first_common_date": "2023-07-06",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 109,
+      "vwap_window_obs": 108,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3535,7 +3535,7 @@
       "first_common_date": "2022-06-13",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 118,
+      "vwap_window_obs": 117,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3550,7 +3550,7 @@
       "first_common_date": "2023-05-03",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 108,
+      "vwap_window_obs": 107,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3565,7 +3565,7 @@
       "first_common_date": "2022-06-13",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 118,
+      "vwap_window_obs": 117,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3580,7 +3580,7 @@
       "first_common_date": "2023-08-14",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 108,
+      "vwap_window_obs": 107,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3595,7 +3595,7 @@
       "first_common_date": "2021-12-28",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 109,
+      "vwap_window_obs": 108,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3610,7 +3610,7 @@
       "first_common_date": "2022-06-13",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 118,
+      "vwap_window_obs": 117,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3625,7 +3625,7 @@
       "first_common_date": "2023-04-11",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 109,
+      "vwap_window_obs": 108,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3640,7 +3640,7 @@
       "first_common_date": "2023-05-03",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 117,
+      "vwap_window_obs": 116,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3655,7 +3655,7 @@
       "first_common_date": "2022-06-13",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 118,
+      "vwap_window_obs": 117,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3670,7 +3670,7 @@
       "first_common_date": "2022-06-13",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 118,
+      "vwap_window_obs": 117,
       "spans_schema_break_2026_07_23": true
     }
   ],
@@ -3687,7 +3687,7 @@
       "first_common_date": "2023-05-03",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 117,
+      "vwap_window_obs": 116,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3702,7 +3702,7 @@
       "first_common_date": "2023-06-11",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 109,
+      "vwap_window_obs": 108,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3717,7 +3717,7 @@
       "first_common_date": "2023-06-12",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 109,
+      "vwap_window_obs": 108,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3732,7 +3732,7 @@
       "first_common_date": "2023-08-22",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 117,
+      "vwap_window_obs": 116,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3747,7 +3747,7 @@
       "first_common_date": "2023-08-22",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 117,
+      "vwap_window_obs": 116,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3762,7 +3762,7 @@
       "first_common_date": "2022-01-23",
       "last_common_date": "2026-09-03",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 109,
+      "vwap_window_obs": 108,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3777,7 +3777,7 @@
       "first_common_date": "2023-07-06",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 109,
+      "vwap_window_obs": 108,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3792,7 +3792,7 @@
       "first_common_date": "2022-06-13",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 118,
+      "vwap_window_obs": 117,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3807,7 +3807,7 @@
       "first_common_date": "2023-05-03",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 108,
+      "vwap_window_obs": 107,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3822,7 +3822,7 @@
       "first_common_date": "2022-06-13",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 118,
+      "vwap_window_obs": 117,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3837,7 +3837,7 @@
       "first_common_date": "2023-08-14",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 108,
+      "vwap_window_obs": 107,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3852,7 +3852,7 @@
       "first_common_date": "2021-12-28",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 109,
+      "vwap_window_obs": 108,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3867,7 +3867,7 @@
       "first_common_date": "2022-06-13",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 118,
+      "vwap_window_obs": 117,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3882,7 +3882,7 @@
       "first_common_date": "2023-04-11",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 109,
+      "vwap_window_obs": 108,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3897,7 +3897,7 @@
       "first_common_date": "2023-05-03",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 117,
+      "vwap_window_obs": 116,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3912,7 +3912,7 @@
       "first_common_date": "2022-06-13",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 118,
+      "vwap_window_obs": 117,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3927,7 +3927,7 @@
       "first_common_date": "2022-06-13",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 118,
+      "vwap_window_obs": 117,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3942,7 +3942,7 @@
       "first_common_date": "2023-08-22",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 109,
+      "vwap_window_obs": 108,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3957,7 +3957,7 @@
       "first_common_date": "2022-06-13",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 118,
+      "vwap_window_obs": 117,
       "spans_schema_break_2026_07_23": true
     },
     {
@@ -3972,7 +3972,7 @@
       "first_common_date": "2022-06-13",
       "last_common_date": "2026-12-23",
       "spans_vwap_close_window": true,
-      "vwap_window_obs": 118,
+      "vwap_window_obs": 117,
       "spans_schema_break_2026_07_23": true
     }
   ],
@@ -3981,7 +3981,7 @@
     "Prices are UNADJUSTED; corporate actions will distort close-to-close log returns.",
     "No forward-filling is performed: pairwise correlations use only the exact intersection of recorded return dates for each pair.",
     "Pairs with n_obs < 250 are skipped; least-correlated rankings require n_obs >= 500.",
-    "Every pair overlapping 2025-03-20..2025-09-23 (VWAP-close window) or spanning 2026-07-23 (price schema break) is flagged.",
+    "Every pair overlapping 2025-03-20..2025-09-22 (VWAP-close window; LTP reverted 2025-09-23 per A86) or spanning 2026-07-23 (price schema break) is flagged.",
     "NRB claim test reports measured numbers only, without asserting confirmation or refutation."
   ],
   "matrix": {

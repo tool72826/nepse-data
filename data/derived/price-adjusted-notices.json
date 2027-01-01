@@ -1,24 +1,24 @@
 {
   "schema_version": "1.2",
-  "generated_at": "2027-01-01T11:16:52.215Z",
+  "generated_at": "2027-01-01T18:57:46.421Z",
   "trial_id": "TRIAL-0010",
   "input_snapshot": {
     "inputs": [
       {
         "path": "data/calendar/corporate-actions.json",
         "exists": true,
-        "size_bytes": 12583645
+        "size_bytes": 12612934
       },
       {
         "path": "data/derived/adjustment-determination.json",
         "exists": true,
-        "size_bytes": 8103382
+        "size_bytes": 8109969
       }
     ],
     "counts": {
-      "calendar_entry_count": 14648,
-      "price_file_count": 143,
-      "matched_notice_count": 521
+      "calendar_entry_count": 14671,
+      "price_file_count": 144,
+      "matched_notice_count": 526
     }
   },
   "prior_trial_id": "TRIAL-0009",
@@ -26,46 +26,48 @@
   "evidence_tier_note": "NEPSE notice text accessed via ShareHub API (not official nepalstock.com host).",
   "config_modified": false,
   "read_only_source": "data/calendar/corporate-actions.json",
-  "source_calendar_entry_count": 14648,
+  "source_calendar_entry_count": 14671,
   "title_regex": "/price\\s*adjusted|adjusted\\s*price/i",
-  "matched_notice_count": 521,
+  "matched_notice_count": 526,
   "counts_by_kind": {
     "RIGHTS": 16,
-    "BONUS": 181,
+    "BONUS": 186,
     "CASH_ONLY": 17,
     "UNPARSED_NO_RS": 306,
     "UNSPECIFIED_PCT": 1
   },
   "date_span_all_matched": {
     "first_date": "2022-01-18",
-    "last_date": "2026-12-31",
+    "last_date": "2027-01-01",
     "counts_by_year": {
       "2022": 80,
       "2023": 127,
       "2024": 102,
       "2025": 120,
-      "2026": 92
+      "2026": 92,
+      "2027": 5
     }
   },
   "date_span_parsed_with_rs": {
-    "count": 215,
+    "count": 220,
     "first_date": "2022-02-24",
-    "last_date": "2026-12-31",
+    "last_date": "2027-01-01",
     "counts_by_year": {
       "2022": 31,
       "2023": 77,
       "2024": 35,
       "2025": 2,
-      "2026": 70
+      "2026": 70,
+      "2027": 5
     }
   },
   "bonus_formula_test": {
     "formula": "predicted = previous_close_rs / (1 + bonus_pct / 100); exact = |round(predicted, 2) - adjusted_price_rs| <= 0.01",
     "tolerance_rs": 0.01,
-    "n_parsed": 181,
-    "n_exact": 180,
+    "n_parsed": 186,
+    "n_exact": 185,
     "n_non_exact": 1,
-    "exact_rate": 0.994475,
+    "exact_rate": 0.994624,
     "non_exact_rows": [
       {
         "date": "2026-12-31",
@@ -579,9 +581,9 @@
       "tolerance_rs": 0.01,
       "note": "ledger_cash_pct directly equals Rs per share only under Rs 100 face value (used strictly as the requested hypothesis formula)."
     },
-    "n_bonus_notices_total": 181,
+    "n_bonus_notices_total": 186,
     "match_method_counts": {
-      "nearest_120d_prior": 174,
+      "nearest_120d_prior": 179,
       "unmatched": 7
     },
     "n_unmatched": 7,
@@ -596,25 +598,25 @@
         "fits_neither": 0
       },
       "B_tax_cover_uninformative": {
-        "n": 89,
-        "fits_bonus_only": 88,
+        "n": 93,
+        "fits_bonus_only": 92,
         "fits_bonus_cash": 0,
         "fits_both": 0,
         "fits_neither": 1
       },
       "C_genuine_cash_decisive": {
-        "n": 48,
-        "fits_bonus_only": 48,
+        "n": 49,
+        "fits_bonus_only": 49,
         "fits_bonus_cash": 0,
         "fits_both": 0,
         "fits_neither": 0,
-        "n_with_cash_gt_1_pct": 44
+        "n_with_cash_gt_1_pct": 45
       }
     },
     "group_C_discrimination_margin": {
       "tolerance_rs": 0.01,
       "bonus_only_abs_diff_rs": {
-        "n": 48,
+        "n": 49,
         "min": 0,
         "p25": 0,
         "median": 0,
@@ -622,26 +624,26 @@
         "max": 0
       },
       "bonus_cash_abs_diff_rs": {
-        "n": 48,
+        "n": 49,
         "min": 0.03,
-        "p25": 4.2475,
-        "median": 5.82,
-        "p75": 9.5225,
+        "p25": 4.33,
+        "median": 5.87,
+        "p75": 9.52,
         "max": 25.32
       },
       "min_margin_vs_tolerance": 3,
-      "p25_margin_vs_tolerance": 424.75,
-      "median_margin_vs_tolerance": 582
+      "p25_margin_vs_tolerance": 433,
+      "median_margin_vs_tolerance": 587
     },
     "match_ambiguity": {
       "window_days": 120,
       "all_nearest_120d_prior": {
-        "n_total": 174,
+        "n_total": 179,
         "n_unambiguous": 78,
-        "n_ambiguous": 96,
+        "n_ambiguous": 101,
         "candidate_count_histogram": {
           "1": 78,
-          "2": 69,
+          "2": 74,
           "3": 9,
           "5": 17,
           "9": 1
@@ -3937,13 +3939,153 @@
                 "status": null
               }
             ]
+          },
+          {
+            "notice_date": "2027-01-01",
+            "symbol": "CLI",
+            "group": "C_genuine_cash_decisive",
+            "window_candidate_count": 2,
+            "chosen_announcement_date": "2026-12-23",
+            "chosen_fiscal_year": "2082/2083",
+            "window_candidates": [
+              {
+                "date": "2026-12-23",
+                "days_before_notice": 9,
+                "fiscal_year": "2082/2083",
+                "bonus_pct": 3,
+                "cash_pct": 8.5789,
+                "total_pct": 11.5789,
+                "status": "NotAnnounced"
+              },
+              {
+                "date": "2026-12-22",
+                "days_before_notice": 10,
+                "fiscal_year": null,
+                "bonus_pct": null,
+                "cash_pct": null,
+                "total_pct": null,
+                "status": null
+              }
+            ]
+          },
+          {
+            "notice_date": "2027-01-01",
+            "symbol": "ALBSL",
+            "group": "B_tax_cover_uninformative",
+            "window_candidate_count": 2,
+            "chosen_announcement_date": "2026-12-16",
+            "chosen_fiscal_year": "2082/2083",
+            "window_candidates": [
+              {
+                "date": "2026-12-16",
+                "days_before_notice": 16,
+                "fiscal_year": "2082/2083",
+                "bonus_pct": 4.75,
+                "cash_pct": 0.25,
+                "total_pct": 5,
+                "status": "Open"
+              },
+              {
+                "date": "2026-12-15",
+                "days_before_notice": 17,
+                "fiscal_year": null,
+                "bonus_pct": null,
+                "cash_pct": null,
+                "total_pct": null,
+                "status": null
+              }
+            ]
+          },
+          {
+            "notice_date": "2027-01-01",
+            "symbol": "PCBL",
+            "group": "B_tax_cover_uninformative",
+            "window_candidate_count": 2,
+            "chosen_announcement_date": "2026-12-14",
+            "chosen_fiscal_year": "2082/2083",
+            "window_candidates": [
+              {
+                "date": "2026-12-14",
+                "days_before_notice": 18,
+                "fiscal_year": "2082/2083",
+                "bonus_pct": 4,
+                "cash_pct": 0.2105,
+                "total_pct": 4.2105,
+                "status": "NotAnnounced"
+              },
+              {
+                "date": "2026-12-14",
+                "days_before_notice": 18,
+                "fiscal_year": null,
+                "bonus_pct": null,
+                "cash_pct": null,
+                "total_pct": null,
+                "status": null
+              }
+            ]
+          },
+          {
+            "notice_date": "2027-01-01",
+            "symbol": "SYPNL",
+            "group": "B_tax_cover_uninformative",
+            "window_candidate_count": 2,
+            "chosen_announcement_date": "2026-12-20",
+            "chosen_fiscal_year": "2082/2083",
+            "window_candidates": [
+              {
+                "date": "2026-12-20",
+                "days_before_notice": 12,
+                "fiscal_year": "2082/2083",
+                "bonus_pct": 8,
+                "cash_pct": 0.422,
+                "total_pct": 8.422,
+                "status": "Open"
+              },
+              {
+                "date": "2026-12-20",
+                "days_before_notice": 12,
+                "fiscal_year": null,
+                "bonus_pct": null,
+                "cash_pct": null,
+                "total_pct": null,
+                "status": null
+              }
+            ]
+          },
+          {
+            "notice_date": "2027-01-01",
+            "symbol": "NLICL",
+            "group": "B_tax_cover_uninformative",
+            "window_candidate_count": 2,
+            "chosen_announcement_date": "2026-12-28",
+            "chosen_fiscal_year": "2082/2083",
+            "window_candidates": [
+              {
+                "date": "2026-12-28",
+                "days_before_notice": 4,
+                "fiscal_year": "2082/2083",
+                "bonus_pct": 14,
+                "cash_pct": 0.7368,
+                "total_pct": 14.7368,
+                "status": "NotAnnounced"
+              },
+              {
+                "date": "2026-12-24",
+                "days_before_notice": 8,
+                "fiscal_year": null,
+                "bonus_pct": null,
+                "cash_pct": null,
+                "total_pct": null,
+                "status": null
+              }
+            ]
           }
         ]
       },
       "group_C_genuine_cash_decisive": {
-        "total_n": 48,
+        "total_n": 49,
         "n_unambiguous": 22,
-        "n_ambiguous": 26,
+        "n_ambiguous": 27,
         "unambiguous_subset_fit": {
           "n": 22,
           "fits_bonus_only": 22,
@@ -3952,8 +4094,8 @@
           "fits_neither": 0
         },
         "ambiguous_subset_fit": {
-          "n": 26,
-          "fits_bonus_only": 26,
+          "n": 27,
+          "fits_bonus_only": 27,
           "fits_bonus_cash": 0,
           "fits_both": 0,
           "fits_neither": 0
@@ -4809,6 +4951,38 @@
                 "status": null
               }
             ]
+          },
+          {
+            "notice_date": "2027-01-01",
+            "symbol": "CLI",
+            "window_candidate_count": 2,
+            "chosen_announcement_date": "2026-12-23",
+            "chosen_fiscal_year": "2082/2083",
+            "chosen_bonus_pct": 3,
+            "chosen_cash_pct": 8.5789,
+            "notice_bonus_pct": 3,
+            "fits_bonus_only": true,
+            "fits_bonus_cash": false,
+            "window_candidates": [
+              {
+                "date": "2026-12-23",
+                "days_before_notice": 9,
+                "fiscal_year": "2082/2083",
+                "bonus_pct": 3,
+                "cash_pct": 8.5789,
+                "total_pct": 11.5789,
+                "status": "NotAnnounced"
+              },
+              {
+                "date": "2026-12-22",
+                "days_before_notice": 10,
+                "fiscal_year": null,
+                "bonus_pct": null,
+                "cash_pct": null,
+                "total_pct": null,
+                "status": null
+              }
+            ]
           }
         ]
       }
@@ -4817,7 +4991,7 @@
       "ledger_rewritten": false,
       "swapped_fields_detection": {
         "rule": "ledger_bonus_pct != null && ledger_cash_pct != null && ledger_total_pct != null && notice_bonus_pct != null && |ledger_bonus_pct + ledger_cash_pct - ledger_total_pct| <= 1e-4 && |notice_bonus_pct - ledger_cash_pct| <= 1e-6 && |ledger_bonus_pct - ledger_cash_pct| > 1e-6",
-        "checked_matched_rows": 174,
+        "checked_matched_rows": 179,
         "detected_count": 1,
         "rows": [
           {
@@ -9525,6 +9699,57 @@
         "bonus_cash_pred": 492.6,
         "bonus_only_abs_diff_rs": 0,
         "bonus_cash_abs_diff_rs": 5.77,
+        "fits_bonus_only": true,
+        "fits_bonus_cash": false
+      },
+      {
+        "notice_date": "2027-01-01",
+        "symbol": "CLI",
+        "title_raw": "Price Adjusted - Citizen Life Insurance Company Limited (CLI)",
+        "text_plain": "Adjusted price of Citizen Life Insurance Company Limited (CLI) is Rs.418.45 for 3% Bonus shares on previous closing price of Rs.431",
+        "match_method": "nearest_120d_prior",
+        "window_candidate_count": 2,
+        "is_unambiguous_match": false,
+        "window_candidates": [
+          {
+            "date": "2026-12-23",
+            "days_before_notice": 9,
+            "fiscal_year": "2082/2083",
+            "bonus_pct": 3,
+            "cash_pct": 8.5789,
+            "total_pct": 11.5789,
+            "status": "NotAnnounced"
+          },
+          {
+            "date": "2026-12-22",
+            "days_before_notice": 10,
+            "fiscal_year": null,
+            "bonus_pct": null,
+            "cash_pct": null,
+            "total_pct": null,
+            "status": null
+          }
+        ],
+        "notice_fiscal_year": null,
+        "ledger_fiscal_year": "2082/2083",
+        "ledger_announcement_date": "2026-12-23",
+        "days_before_notice": 9,
+        "ledger_status": "NotAnnounced",
+        "ledger_bonus_pct": 3,
+        "ledger_cash_pct": 8.5789,
+        "ledger_total_pct": 11.5789,
+        "notice_bonus_pct": 3,
+        "previous_close_rs": 431,
+        "adjusted_price_rs": 418.45,
+        "bonus_pct_mismatch": false,
+        "swapped_fields_detected": false,
+        "tax_cover_ratio": 54.333033,
+        "is_tax_cover": false,
+        "group": "C_genuine_cash_decisive",
+        "bonus_only_pred": 418.45,
+        "bonus_cash_pred": 410.12,
+        "bonus_only_abs_diff_rs": 0,
+        "bonus_cash_abs_diff_rs": 8.33,
         "fits_bonus_only": true,
         "fits_bonus_cash": false
       }
@@ -18526,6 +18751,261 @@
         "bonus_cash_pred": 314.51,
         "bonus_only_abs_diff_rs": 0,
         "bonus_cash_abs_diff_rs": 0.25,
+        "fits_bonus_only": true,
+        "fits_bonus_cash": false
+      },
+      {
+        "notice_date": "2027-01-01",
+        "symbol": "CLI",
+        "title_raw": "Price Adjusted - Citizen Life Insurance Company Limited (CLI)",
+        "text_plain": "Adjusted price of Citizen Life Insurance Company Limited (CLI) is Rs.418.45 for 3% Bonus shares on previous closing price of Rs.431",
+        "match_method": "nearest_120d_prior",
+        "window_candidate_count": 2,
+        "is_unambiguous_match": false,
+        "window_candidates": [
+          {
+            "date": "2026-12-23",
+            "days_before_notice": 9,
+            "fiscal_year": "2082/2083",
+            "bonus_pct": 3,
+            "cash_pct": 8.5789,
+            "total_pct": 11.5789,
+            "status": "NotAnnounced"
+          },
+          {
+            "date": "2026-12-22",
+            "days_before_notice": 10,
+            "fiscal_year": null,
+            "bonus_pct": null,
+            "cash_pct": null,
+            "total_pct": null,
+            "status": null
+          }
+        ],
+        "notice_fiscal_year": null,
+        "ledger_fiscal_year": "2082/2083",
+        "ledger_announcement_date": "2026-12-23",
+        "days_before_notice": 9,
+        "ledger_status": "NotAnnounced",
+        "ledger_bonus_pct": 3,
+        "ledger_cash_pct": 8.5789,
+        "ledger_total_pct": 11.5789,
+        "notice_bonus_pct": 3,
+        "previous_close_rs": 431,
+        "adjusted_price_rs": 418.45,
+        "bonus_pct_mismatch": false,
+        "swapped_fields_detected": false,
+        "tax_cover_ratio": 54.333033,
+        "is_tax_cover": false,
+        "group": "C_genuine_cash_decisive",
+        "bonus_only_pred": 418.45,
+        "bonus_cash_pred": 410.12,
+        "bonus_only_abs_diff_rs": 0,
+        "bonus_cash_abs_diff_rs": 8.33,
+        "fits_bonus_only": true,
+        "fits_bonus_cash": false
+      },
+      {
+        "notice_date": "2027-01-01",
+        "symbol": "ALBSL",
+        "title_raw": "Price Adjusted - Asha Laghubitta Bittiya Sanstha Ltd (ALBSL)",
+        "text_plain": "Adjusted price of Asha Laghubitta Bittiya Sanstha Ltd (ALBSL) is Rs.931.74 for 4.75% Bonus shares on previous closing price of Rs.976",
+        "match_method": "nearest_120d_prior",
+        "window_candidate_count": 2,
+        "is_unambiguous_match": false,
+        "window_candidates": [
+          {
+            "date": "2026-12-16",
+            "days_before_notice": 16,
+            "fiscal_year": "2082/2083",
+            "bonus_pct": 4.75,
+            "cash_pct": 0.25,
+            "total_pct": 5,
+            "status": "Open"
+          },
+          {
+            "date": "2026-12-15",
+            "days_before_notice": 17,
+            "fiscal_year": null,
+            "bonus_pct": null,
+            "cash_pct": null,
+            "total_pct": null,
+            "status": null
+          }
+        ],
+        "notice_fiscal_year": null,
+        "ledger_fiscal_year": "2082/2083",
+        "ledger_announcement_date": "2026-12-16",
+        "days_before_notice": 16,
+        "ledger_status": "Open",
+        "ledger_bonus_pct": 4.75,
+        "ledger_cash_pct": 0.25,
+        "ledger_total_pct": 5,
+        "notice_bonus_pct": 4.75,
+        "previous_close_rs": 976,
+        "adjusted_price_rs": 931.74,
+        "bonus_pct_mismatch": false,
+        "swapped_fields_detected": false,
+        "tax_cover_ratio": 1,
+        "is_tax_cover": true,
+        "group": "B_tax_cover_uninformative",
+        "bonus_only_pred": 931.74,
+        "bonus_cash_pred": 931.5,
+        "bonus_only_abs_diff_rs": 0,
+        "bonus_cash_abs_diff_rs": 0.24,
+        "fits_bonus_only": true,
+        "fits_bonus_cash": false
+      },
+      {
+        "notice_date": "2027-01-01",
+        "symbol": "PCBL",
+        "title_raw": "Price Adjusted - Prime Commercial Bank Ltd. (PCBL)",
+        "text_plain": "Adjusted price of Prime Commercial Bank Ltd. (PCBL) is Rs.269.23 for 4% Bonus shares on previous closing price of Rs.280",
+        "match_method": "nearest_120d_prior",
+        "window_candidate_count": 2,
+        "is_unambiguous_match": false,
+        "window_candidates": [
+          {
+            "date": "2026-12-14",
+            "days_before_notice": 18,
+            "fiscal_year": "2082/2083",
+            "bonus_pct": 4,
+            "cash_pct": 0.2105,
+            "total_pct": 4.2105,
+            "status": "NotAnnounced"
+          },
+          {
+            "date": "2026-12-14",
+            "days_before_notice": 18,
+            "fiscal_year": null,
+            "bonus_pct": null,
+            "cash_pct": null,
+            "total_pct": null,
+            "status": null
+          }
+        ],
+        "notice_fiscal_year": null,
+        "ledger_fiscal_year": "2082/2083",
+        "ledger_announcement_date": "2026-12-14",
+        "days_before_notice": 18,
+        "ledger_status": "NotAnnounced",
+        "ledger_bonus_pct": 4,
+        "ledger_cash_pct": 0.2105,
+        "ledger_total_pct": 4.2105,
+        "notice_bonus_pct": 4,
+        "previous_close_rs": 280,
+        "adjusted_price_rs": 269.23,
+        "bonus_pct_mismatch": false,
+        "swapped_fields_detected": false,
+        "tax_cover_ratio": 0.999875,
+        "is_tax_cover": true,
+        "group": "B_tax_cover_uninformative",
+        "bonus_only_pred": 269.23,
+        "bonus_cash_pred": 269.03,
+        "bonus_only_abs_diff_rs": 0,
+        "bonus_cash_abs_diff_rs": 0.2,
+        "fits_bonus_only": true,
+        "fits_bonus_cash": false
+      },
+      {
+        "notice_date": "2027-01-01",
+        "symbol": "SYPNL",
+        "title_raw": "Price Adjusted - SY Panel Nepal Limited (SYPNL)",
+        "text_plain": "Adjusted price of SY Panel Nepal Limited (SYPNL) is Rs.902.69 for 8% Bonus shares on previous closing price of Rs.974.90",
+        "match_method": "nearest_120d_prior",
+        "window_candidate_count": 2,
+        "is_unambiguous_match": false,
+        "window_candidates": [
+          {
+            "date": "2026-12-20",
+            "days_before_notice": 12,
+            "fiscal_year": "2082/2083",
+            "bonus_pct": 8,
+            "cash_pct": 0.422,
+            "total_pct": 8.422,
+            "status": "Open"
+          },
+          {
+            "date": "2026-12-20",
+            "days_before_notice": 12,
+            "fiscal_year": null,
+            "bonus_pct": null,
+            "cash_pct": null,
+            "total_pct": null,
+            "status": null
+          }
+        ],
+        "notice_fiscal_year": null,
+        "ledger_fiscal_year": "2082/2083",
+        "ledger_announcement_date": "2026-12-20",
+        "days_before_notice": 12,
+        "ledger_status": "Open",
+        "ledger_bonus_pct": 8,
+        "ledger_cash_pct": 0.422,
+        "ledger_total_pct": 8.422,
+        "notice_bonus_pct": 8,
+        "previous_close_rs": 974.9,
+        "adjusted_price_rs": 902.69,
+        "bonus_pct_mismatch": false,
+        "swapped_fields_detected": false,
+        "tax_cover_ratio": 1.00225,
+        "is_tax_cover": true,
+        "group": "B_tax_cover_uninformative",
+        "bonus_only_pred": 902.69,
+        "bonus_cash_pred": 902.29,
+        "bonus_only_abs_diff_rs": 0,
+        "bonus_cash_abs_diff_rs": 0.4,
+        "fits_bonus_only": true,
+        "fits_bonus_cash": false
+      },
+      {
+        "notice_date": "2027-01-01",
+        "symbol": "NLICL",
+        "title_raw": "Price Adjusted - National Life Insurance Co. Ltd. (NLICL)",
+        "text_plain": "Adjusted price of National Life Insurance Co. Ltd. (NLICL) is Rs.506.14 for 14% Bonus shares on previous closing price of Rs.577",
+        "match_method": "nearest_120d_prior",
+        "window_candidate_count": 2,
+        "is_unambiguous_match": false,
+        "window_candidates": [
+          {
+            "date": "2026-12-28",
+            "days_before_notice": 4,
+            "fiscal_year": "2082/2083",
+            "bonus_pct": 14,
+            "cash_pct": 0.7368,
+            "total_pct": 14.7368,
+            "status": "NotAnnounced"
+          },
+          {
+            "date": "2026-12-24",
+            "days_before_notice": 8,
+            "fiscal_year": null,
+            "bonus_pct": null,
+            "cash_pct": null,
+            "total_pct": null,
+            "status": null
+          }
+        ],
+        "notice_fiscal_year": null,
+        "ledger_fiscal_year": "2082/2083",
+        "ledger_announcement_date": "2026-12-28",
+        "days_before_notice": 4,
+        "ledger_status": "NotAnnounced",
+        "ledger_bonus_pct": 14,
+        "ledger_cash_pct": 0.7368,
+        "ledger_total_pct": 14.7368,
+        "notice_bonus_pct": 14,
+        "previous_close_rs": 577,
+        "adjusted_price_rs": 506.14,
+        "bonus_pct_mismatch": false,
+        "swapped_fields_detected": false,
+        "tax_cover_ratio": 0.999943,
+        "is_tax_cover": true,
+        "group": "B_tax_cover_uninformative",
+        "bonus_only_pred": 506.14,
+        "bonus_cash_pred": 505.49,
+        "bonus_only_abs_diff_rs": 0,
+        "bonus_cash_abs_diff_rs": 0.65,
         "fits_bonus_only": true,
         "fits_bonus_cash": false
       }
@@ -33631,6 +34111,151 @@
       "notice_kind": "BONUS",
       "bonus_predicted_rs": 314.761905,
       "bonus_predicted_rounded_2": 314.76,
+      "bonus_abs_diff_rs": 0,
+      "bonus_exact_within_0_01": true,
+      "rights_R_forward": null,
+      "rights_R_reverse": null,
+      "rights_sub_forward": null,
+      "rights_sub_reverse": null,
+      "cash_adjusted_equals_prev": null,
+      "cash_prev_minus_adjusted_rs": null,
+      "cash_implied_face_value": null
+    },
+    {
+      "date": "2027-01-01",
+      "year": "2027",
+      "symbol": "CLI",
+      "event_type": "exchange_alert",
+      "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100",
+      "raw_sha256": "36414ba24cc5ddde71a0927b49b01de541503d1f065e83ef4180516bcd0db18c",
+      "title_raw": "Price Adjusted - Citizen Life Insurance Company Limited (CLI)",
+      "details_raw": "<p><span style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">Adjusted price of&nbsp;</span>Citizen Life Insurance Company Limited (CLI)<span style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">&nbsp;is Rs.418.45 for 3% Bonus shares on previous closing price of Rs.431</span><br style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\" class=\"Apple-interchange-newline\"></p>",
+      "text_plain": "Adjusted price of Citizen Life Insurance Company Limited (CLI) is Rs.418.45 for 3% Bonus shares on previous closing price of Rs.431",
+      "adjusted_price_rs": 418.45,
+      "previous_close_rs": 431,
+      "bonus_pct": 3,
+      "rights_pct": null,
+      "right_share_ratio": null,
+      "cash_pct": null,
+      "notice_kind": "BONUS",
+      "bonus_predicted_rs": 418.446602,
+      "bonus_predicted_rounded_2": 418.45,
+      "bonus_abs_diff_rs": 0,
+      "bonus_exact_within_0_01": true,
+      "rights_R_forward": null,
+      "rights_R_reverse": null,
+      "rights_sub_forward": null,
+      "rights_sub_reverse": null,
+      "cash_adjusted_equals_prev": null,
+      "cash_prev_minus_adjusted_rs": null,
+      "cash_implied_face_value": null
+    },
+    {
+      "date": "2027-01-01",
+      "year": "2027",
+      "symbol": "ALBSL",
+      "event_type": "exchange_alert",
+      "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100",
+      "raw_sha256": "36414ba24cc5ddde71a0927b49b01de541503d1f065e83ef4180516bcd0db18c",
+      "title_raw": "Price Adjusted - Asha Laghubitta Bittiya Sanstha Ltd (ALBSL)",
+      "details_raw": "<p><span style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">Adjusted price of&nbsp;</span>Asha Laghubitta Bittiya Sanstha Ltd (ALBSL)<span style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">&nbsp;is Rs.931.74 for 4.75% Bonus shares on previous closing price of Rs.976</span><br style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\" class=\"Apple-interchange-newline\"></p>",
+      "text_plain": "Adjusted price of Asha Laghubitta Bittiya Sanstha Ltd (ALBSL) is Rs.931.74 for 4.75% Bonus shares on previous closing price of Rs.976",
+      "adjusted_price_rs": 931.74,
+      "previous_close_rs": 976,
+      "bonus_pct": 4.75,
+      "rights_pct": null,
+      "right_share_ratio": null,
+      "cash_pct": null,
+      "notice_kind": "BONUS",
+      "bonus_predicted_rs": 931.742243,
+      "bonus_predicted_rounded_2": 931.74,
+      "bonus_abs_diff_rs": 0,
+      "bonus_exact_within_0_01": true,
+      "rights_R_forward": null,
+      "rights_R_reverse": null,
+      "rights_sub_forward": null,
+      "rights_sub_reverse": null,
+      "cash_adjusted_equals_prev": null,
+      "cash_prev_minus_adjusted_rs": null,
+      "cash_implied_face_value": null
+    },
+    {
+      "date": "2027-01-01",
+      "year": "2027",
+      "symbol": "PCBL",
+      "event_type": "exchange_alert",
+      "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100",
+      "raw_sha256": "36414ba24cc5ddde71a0927b49b01de541503d1f065e83ef4180516bcd0db18c",
+      "title_raw": "Price Adjusted - Prime Commercial Bank Ltd. (PCBL)",
+      "details_raw": "<p><span style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">Adjusted price of&nbsp;</span>Prime Commercial Bank Ltd. (PCBL)<span style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">&nbsp;is Rs.269.23 for 4% Bonus shares on previous closing price of Rs.280</span><br style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\" class=\"Apple-interchange-newline\"></p>",
+      "text_plain": "Adjusted price of Prime Commercial Bank Ltd. (PCBL) is Rs.269.23 for 4% Bonus shares on previous closing price of Rs.280",
+      "adjusted_price_rs": 269.23,
+      "previous_close_rs": 280,
+      "bonus_pct": 4,
+      "rights_pct": null,
+      "right_share_ratio": null,
+      "cash_pct": null,
+      "notice_kind": "BONUS",
+      "bonus_predicted_rs": 269.230769,
+      "bonus_predicted_rounded_2": 269.23,
+      "bonus_abs_diff_rs": 0,
+      "bonus_exact_within_0_01": true,
+      "rights_R_forward": null,
+      "rights_R_reverse": null,
+      "rights_sub_forward": null,
+      "rights_sub_reverse": null,
+      "cash_adjusted_equals_prev": null,
+      "cash_prev_minus_adjusted_rs": null,
+      "cash_implied_face_value": null
+    },
+    {
+      "date": "2027-01-01",
+      "year": "2027",
+      "symbol": "SYPNL",
+      "event_type": "exchange_alert",
+      "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100",
+      "raw_sha256": "36414ba24cc5ddde71a0927b49b01de541503d1f065e83ef4180516bcd0db18c",
+      "title_raw": "Price Adjusted - SY Panel Nepal Limited (SYPNL)",
+      "details_raw": "<p><span style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">Adjusted price of&nbsp;</span>SY Panel Nepal Limited (SYPNL)<span style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">&nbsp;is Rs.902.69 for 8% Bonus shares on previous closing price of Rs.974.90</span><br style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\" class=\"Apple-interchange-newline\"></p>",
+      "text_plain": "Adjusted price of SY Panel Nepal Limited (SYPNL) is Rs.902.69 for 8% Bonus shares on previous closing price of Rs.974.90",
+      "adjusted_price_rs": 902.69,
+      "previous_close_rs": 974.9,
+      "bonus_pct": 8,
+      "rights_pct": null,
+      "right_share_ratio": null,
+      "cash_pct": null,
+      "notice_kind": "BONUS",
+      "bonus_predicted_rs": 902.685185,
+      "bonus_predicted_rounded_2": 902.69,
+      "bonus_abs_diff_rs": 0,
+      "bonus_exact_within_0_01": true,
+      "rights_R_forward": null,
+      "rights_R_reverse": null,
+      "rights_sub_forward": null,
+      "rights_sub_reverse": null,
+      "cash_adjusted_equals_prev": null,
+      "cash_prev_minus_adjusted_rs": null,
+      "cash_implied_face_value": null
+    },
+    {
+      "date": "2027-01-01",
+      "year": "2027",
+      "symbol": "NLICL",
+      "event_type": "exchange_alert",
+      "source_url": "https://sharehubnepal.com/data/api/v1/announcement?Page=1&Size=100",
+      "raw_sha256": "36414ba24cc5ddde71a0927b49b01de541503d1f065e83ef4180516bcd0db18c",
+      "title_raw": "Price Adjusted - National Life Insurance Co. Ltd. (NLICL)",
+      "details_raw": "<p><span style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">Adjusted price of&nbsp;</span>National Life Insurance Co. Ltd. (NLICL)<span style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\">&nbsp;is Rs.506.14 for 14% Bonus shares on previous closing price of Rs.577</span><br style=\"box-sizing: border-box; color: rgb(47, 47, 47); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\" class=\"Apple-interchange-newline\"></p>",
+      "text_plain": "Adjusted price of National Life Insurance Co. Ltd. (NLICL) is Rs.506.14 for 14% Bonus shares on previous closing price of Rs.577",
+      "adjusted_price_rs": 506.14,
+      "previous_close_rs": 577,
+      "bonus_pct": 14,
+      "rights_pct": null,
+      "right_share_ratio": null,
+      "cash_pct": null,
+      "notice_kind": "BONUS",
+      "bonus_predicted_rs": 506.140351,
+      "bonus_predicted_rounded_2": 506.14,
       "bonus_abs_diff_rs": 0,
       "bonus_exact_within_0_01": true,
       "rights_R_forward": null,

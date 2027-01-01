@@ -1,28 +1,28 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-01T11:16:51.458Z",
+  "generated_at": "2027-01-01T18:57:45.917Z",
   "input_snapshot": {
     "inputs": [
       {
         "path": "data/securities/master.json",
         "exists": true,
-        "size_bytes": 743328
+        "size_bytes": 744095
       },
       {
         "path": "data/notices",
         "exists": true,
-        "size_bytes": 1303844,
-        "file_count": 5
+        "size_bytes": 1651561,
+        "file_count": 6
       },
       {
         "path": "data/calendar/corporate-actions.json",
         "exists": true,
-        "size_bytes": 12583645
+        "size_bytes": 12612934
       }
     ],
     "counts": {
-      "calendar_entry_count": 14648,
-      "price_file_count": 143,
+      "calendar_entry_count": 14671,
+      "price_file_count": 144,
       "matched_notice_count": 521
     }
   },
@@ -38,9 +38,10 @@
       "2026-12-25.json",
       "2026-12-29.json",
       "2026-12-30.json",
-      "2026-12-31.json"
+      "2026-12-31.json",
+      "2027-01-01.json"
     ],
-    "notices_total_raw_rows": 1764,
+    "notices_total_raw_rows": 2204,
     "notices_unique_count": 440,
     "notices_counts_by_source": {
       "sebon": 234,
@@ -62,8 +63,8 @@
     "corporate_actions_path": "data/calendar/corporate-actions.json",
     "corporate_actions_available": true,
     "corporate_actions_status": "AVAILABLE",
-    "corporate_actions_entry_count": 14648,
-    "corporate_actions_updated_at": "2026-12-31T17:52:46.449Z"
+    "corporate_actions_entry_count": 14671,
+    "corporate_actions_updated_at": "2027-01-01T18:11:23.506Z"
   },
   "symbols": [
     {
