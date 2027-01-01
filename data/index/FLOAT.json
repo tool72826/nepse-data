@@ -3,18 +3,18 @@
   "dataset": "mirror_index_unadjusted",
   "symbol": "FLOAT",
   "category": "index",
-  "fetched_at": "2026-12-31T17:57:26.328Z",
-  "mirror_commit_sha": "5bb708e3c66aaab7901fe6c09b572fd142d795b8",
-  "prior_commit_sha": "1e9bc50a5079c4cca5c327241ba5040fcd5c7228",
+  "fetched_at": "2027-01-01T18:14:31.349Z",
+  "mirror_commit_sha": "8823dea052a4c49ff5a98e500dc7f24e516fdf52",
+  "prior_commit_sha": "5bb708e3c66aaab7901fe6c09b572fd142d795b8",
   "source_url": "https://raw.githubusercontent.com/menaceXnadin/nepse-historical-market-data-csv/master/data/index/unadjusted/FLOAT_unadjusted.csv",
   "source_path": "data/index/unadjusted/FLOAT_unadjusted.csv",
-  "raw_sha256": "1799d2b1b2ff39555959caaf951fc09b1ee43b08500032b3f4e38cda95e89fbb",
+  "raw_sha256": "77e49b13e73a45a3b97e473313c36553c64767a3cbfb9d29a230afc523b9a0e6",
   "prior_raw_sha256": "1799d2b1b2ff39555959caaf951fc09b1ee43b08500032b3f4e38cda95e89fbb",
   "provenance": {
     "source_type": "unofficial_mirror",
     "mirror_repo": "menaceXnadin/nepse-historical-market-data-csv",
     "mirror_branch": "master",
-    "mirror_commit_sha": "5bb708e3c66aaab7901fe6c09b572fd142d795b8",
+    "mirror_commit_sha": "8823dea052a4c49ff5a98e500dc7f24e516fdf52",
     "prices_via": "ShareHub",
     "reports_via": "Chukul",
     "evidence_tier": "SOURCE_CONFIRMED",
@@ -24,17 +24,17 @@
   "column_flags": {
     "volume": "UNIT_DIFFERS_BY_CATEGORY: shares for stock, rupee turnover for index/subindex"
   },
-  "row_count": 3578,
-  "incoming_row_count": 3578,
+  "row_count": 3579,
+  "incoming_row_count": 3579,
   "prior_row_count": 3578,
-  "distinct_date_count": 3578,
-  "rows_added": 0,
+  "distinct_date_count": 3579,
+  "rows_added": 1,
   "revisions_appended": 0,
   "revisions_total": 0,
   "row_count_shrunk_warning": false,
   "warnings": [],
   "min_date": "2011-03-25",
-  "max_date": "2026-12-29",
+  "max_date": "2026-12-31",
   "columns": [
     "time",
     "symbol",
@@ -35826,6 +35826,16 @@
       "high": "181.5",
       "low": "179.4",
       "volume": "4603362845",
+      "category": "index"
+    },
+    {
+      "time": "2026-12-31",
+      "symbol": "FLOAT",
+      "open": "180.05",
+      "close": "178.72",
+      "high": "180.05",
+      "low": "178.34",
+      "volume": "4059857125",
       "category": "index"
     }
   ]

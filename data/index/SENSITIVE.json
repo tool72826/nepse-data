@@ -3,18 +3,18 @@
   "dataset": "mirror_index_unadjusted",
   "symbol": "SENSITIVE",
   "category": "index",
-  "fetched_at": "2026-12-31T17:57:26.328Z",
-  "mirror_commit_sha": "5bb708e3c66aaab7901fe6c09b572fd142d795b8",
-  "prior_commit_sha": "1e9bc50a5079c4cca5c327241ba5040fcd5c7228",
+  "fetched_at": "2027-01-01T18:14:31.349Z",
+  "mirror_commit_sha": "8823dea052a4c49ff5a98e500dc7f24e516fdf52",
+  "prior_commit_sha": "5bb708e3c66aaab7901fe6c09b572fd142d795b8",
   "source_url": "https://raw.githubusercontent.com/menaceXnadin/nepse-historical-market-data-csv/master/data/index/unadjusted/SENSITIVE_unadjusted.csv",
   "source_path": "data/index/unadjusted/SENSITIVE_unadjusted.csv",
-  "raw_sha256": "9e9b10f65a6d4136706c3864c25421a058ae1c2fd8399e2541849290f6bcb387",
+  "raw_sha256": "9822c79df4d55a7e3959de19579268206c340cf76341219ff644552bbaae63cb",
   "prior_raw_sha256": "9e9b10f65a6d4136706c3864c25421a058ae1c2fd8399e2541849290f6bcb387",
   "provenance": {
     "source_type": "unofficial_mirror",
     "mirror_repo": "menaceXnadin/nepse-historical-market-data-csv",
     "mirror_branch": "master",
-    "mirror_commit_sha": "5bb708e3c66aaab7901fe6c09b572fd142d795b8",
+    "mirror_commit_sha": "8823dea052a4c49ff5a98e500dc7f24e516fdf52",
     "prices_via": "ShareHub",
     "reports_via": "Chukul",
     "evidence_tier": "SOURCE_CONFIRMED",
@@ -24,17 +24,17 @@
   "column_flags": {
     "volume": "UNIT_DIFFERS_BY_CATEGORY: shares for stock, rupee turnover for index/subindex"
   },
-  "row_count": 3588,
-  "incoming_row_count": 3588,
+  "row_count": 3589,
+  "incoming_row_count": 3589,
   "prior_row_count": 3588,
-  "distinct_date_count": 3588,
-  "rows_added": 0,
+  "distinct_date_count": 3589,
+  "rows_added": 1,
   "revisions_appended": 0,
   "revisions_total": 0,
   "row_count_shrunk_warning": false,
   "warnings": [],
   "min_date": "2011-03-25",
-  "max_date": "2026-12-29",
+  "max_date": "2026-12-31",
   "columns": [
     "time",
     "symbol",
@@ -35926,6 +35926,16 @@
       "high": "481.12",
       "low": "475.4",
       "volume": "1699574693",
+      "category": "index"
+    },
+    {
+      "time": "2026-12-31",
+      "symbol": "SENSITIVE",
+      "open": "476.75",
+      "close": "473.95",
+      "high": "476.75",
+      "low": "473.19",
+      "volume": "1388582579",
       "category": "index"
     }
   ]

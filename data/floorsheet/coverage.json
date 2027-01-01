@@ -4,7 +4,7 @@
   "source_repo": "viking303/nepse-data",
   "source_branch": "main",
   "source_dir": "nepse_daily_floorsheet",
-  "upstream_commit_sha": "ff05299bd5a95ee4dd3fe59ddeae2e6925c061c1",
+  "upstream_commit_sha": "f76b404ef98b4c513d87649d5d6b5c9829d2de8e",
   "licence": "UNKNOWN",
   "has_time_column": false,
   "aggregation": "trade-level, NOT order-level",
@@ -12,17 +12,17 @@
     "tier1": "data/floorsheet/YYYY-MM-DD.json (broker_totals[], symbol_totals[] w/ distinct_buyers/distinct_sellers)",
     "tier2": "data/floorsheet/pairs/YYYY-MM-DD.json (symbols[] + tuple [broker,symbol_idx,buy_amt,sell_amt,buy_qty,sell_qty,trades])"
   },
-  "fetched_at": "2026-12-31T17:57:29.819Z",
+  "fetched_at": "2027-01-01T18:14:35.658Z",
   "date_range": {
     "min_present_date": "2026-07-20",
-    "max_present_date": "2026-12-31"
+    "max_present_date": "2027-01-01"
   },
   "counts": {
-    "present_files": 100,
-    "expected_mon_fri_dates": 119,
+    "present_files": 101,
+    "expected_mon_fri_dates": 120,
     "gap_count": 19,
     "weekend_files_present": 0,
-    "raw_csv_total_bytes": 320743758
+    "raw_csv_total_bytes": 323510898
   },
   "inter_source_hole": {
     "start": "2026-04-22",
@@ -762,6 +762,11 @@
     {
       "date": "2026-12-31",
       "day_of_week": "Thu",
+      "status": "present"
+    },
+    {
+      "date": "2027-01-01",
+      "day_of_week": "Fri",
       "status": "present"
     }
   ]

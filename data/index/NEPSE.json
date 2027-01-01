@@ -3,18 +3,18 @@
   "dataset": "mirror_index_unadjusted",
   "symbol": "NEPSE",
   "category": "index",
-  "fetched_at": "2026-12-31T17:57:26.328Z",
-  "mirror_commit_sha": "5bb708e3c66aaab7901fe6c09b572fd142d795b8",
-  "prior_commit_sha": "1e9bc50a5079c4cca5c327241ba5040fcd5c7228",
+  "fetched_at": "2027-01-01T18:14:31.349Z",
+  "mirror_commit_sha": "8823dea052a4c49ff5a98e500dc7f24e516fdf52",
+  "prior_commit_sha": "5bb708e3c66aaab7901fe6c09b572fd142d795b8",
   "source_url": "https://raw.githubusercontent.com/menaceXnadin/nepse-historical-market-data-csv/master/data/index/unadjusted/NEPSE_unadjusted.csv",
   "source_path": "data/index/unadjusted/NEPSE_unadjusted.csv",
-  "raw_sha256": "504684efe9c6c4bf3dc235cd794de19b6dac8775722ed0aec27efc030be45691",
+  "raw_sha256": "89b72fd4e9b3c7631ec5be3d248f3b9ac21a07a97050f8a7fada87f7d3ed8450",
   "prior_raw_sha256": "504684efe9c6c4bf3dc235cd794de19b6dac8775722ed0aec27efc030be45691",
   "provenance": {
     "source_type": "unofficial_mirror",
     "mirror_repo": "menaceXnadin/nepse-historical-market-data-csv",
     "mirror_branch": "master",
-    "mirror_commit_sha": "5bb708e3c66aaab7901fe6c09b572fd142d795b8",
+    "mirror_commit_sha": "8823dea052a4c49ff5a98e500dc7f24e516fdf52",
     "prices_via": "ShareHub",
     "reports_via": "Chukul",
     "evidence_tier": "SOURCE_CONFIRMED",
@@ -24,17 +24,17 @@
   "column_flags": {
     "volume": "UNIT_DIFFERS_BY_CATEGORY: shares for stock, rupee turnover for index/subindex"
   },
-  "row_count": 6653,
-  "incoming_row_count": 6653,
+  "row_count": 6655,
+  "incoming_row_count": 6654,
   "prior_row_count": 6653,
-  "distinct_date_count": 6653,
-  "rows_added": 0,
-  "revisions_appended": 0,
-  "revisions_total": 0,
+  "distinct_date_count": 6654,
+  "rows_added": 1,
+  "revisions_appended": 1,
+  "revisions_total": 1,
   "row_count_shrunk_warning": false,
   "warnings": [],
   "min_date": "1997-07-20",
-  "max_date": "2026-12-29",
+  "max_date": "2026-12-31",
   "columns": [
     "time",
     "symbol",
@@ -46,7 +46,17 @@
     "category"
   ],
   "value_encoding": "raw_csv_strings_verbatim",
-  "revisions": [],
+  "revisions": [
+    {
+      "key": "2026-12-29",
+      "revision_of": "2026-12-29",
+      "prior_sha256": "37ec97635901b9f9ffced75074f5c78bda73be2f8b8005cabf34c7293da5386e",
+      "new_sha256": "e74c8c24fac8cccf16fcadbf045f3a29a3e95444ab305aa8239af7bcf3ebd92c",
+      "recorded_at": "2027-01-01T18:14:31.349Z",
+      "prior_commit_sha": "5bb708e3c66aaab7901fe6c09b572fd142d795b8",
+      "incoming_commit_sha": "8823dea052a4c49ff5a98e500dc7f24e516fdf52"
+    }
+  ],
   "rows": [
     {
       "time": "1997-07-20",
@@ -66576,6 +66586,29 @@
       "high": "2579.28",
       "low": "2553.12",
       "volume": "4670657723",
+      "category": "index"
+    },
+    {
+      "time": "2026-12-29",
+      "symbol": "NEPSE",
+      "open": "2570.14",
+      "close": "2556.31",
+      "high": "2579.28",
+      "low": "2553.12",
+      "volume": "4603362845",
+      "category": "index",
+      "revision_of": "2026-12-29",
+      "prior_sha256": "37ec97635901b9f9ffced75074f5c78bda73be2f8b8005cabf34c7293da5386e",
+      "recorded_at": "2027-01-01T18:14:31.349Z"
+    },
+    {
+      "time": "2026-12-31",
+      "symbol": "NEPSE",
+      "open": "2559.11",
+      "close": "2538.55",
+      "high": "2559.11",
+      "low": "2535.26",
+      "volume": "4142329909",
       "category": "index"
     }
   ]
