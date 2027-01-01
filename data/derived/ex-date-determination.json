@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-12-31T18:55:52.935Z",
+  "generated_at": "2027-01-01T11:16:55.403Z",
   "trial_id": "TRIAL-0012",
   "prior_trial_id": "TRIAL-0011",
   "evidence_only": true,
@@ -10,33 +10,8 @@
   "ex_date_rule_written_to_config": false,
   "stale_snapshot_rule": {
     "description": "When a post-2026-07-23 data/prices/<file_date>.json row date (Date field) does not match its file date, advance once to the next prices file as the check anchor.",
-    "stale_snapshot_file_count": 3,
-    "stale_snapshot_files": [
-      {
-        "file_date": "2026-12-24",
-        "doc_date": "2026-12-24",
-        "schema_version": "sharehub-live-v1-unadjusted",
-        "row_date_counts": {
-          "2026-12-23": 358
-        }
-      },
-      {
-        "file_date": "2026-12-25",
-        "doc_date": "2026-12-25",
-        "schema_version": "sharehub-live-v1-unadjusted",
-        "row_date_counts": {
-          "2026-12-23": 358
-        }
-      },
-      {
-        "file_date": "2026-12-30",
-        "doc_date": "2026-12-30",
-        "schema_version": "sharehub-live-v1-unadjusted",
-        "row_date_counts": {
-          "2026-12-29": 359
-        }
-      }
-    ],
+    "stale_snapshot_file_count": 0,
+    "stale_snapshot_files": [],
     "rows_triggered_on_book_closure": 0,
     "rows_triggered_on_notice": 0
   },
@@ -66,13 +41,13 @@
       {
         "path": "data/prices",
         "exists": true,
-        "size_bytes": 25631797,
-        "file_count": 146
+        "size_bytes": 24903039,
+        "file_count": 143
       }
     ],
     "counts": {
       "calendar_entry_count": 14648,
-      "price_file_count": 146,
+      "price_file_count": 143,
       "matched_notice_count": 521
     }
   },
@@ -80,7 +55,7 @@
     "notices_path": "data/derived/price-adjusted-notices.json",
     "notices_schema_version": "1.2",
     "notices_trial_id": "TRIAL-0010",
-    "notices_generated_at": "2026-12-31T18:55:50.578Z",
+    "notices_generated_at": "2027-01-01T11:16:52.215Z",
     "matched_notice_count": 521,
     "bonus_notices_input_count": 181,
     "calendar_path": "data/calendar/corporate-actions.json",
@@ -88,8 +63,8 @@
     "calendar_entry_count": 14648,
     "trading_halt_entries_loaded": 81,
     "daily_history_file_count": 981,
-    "price_file_count": 146,
-    "price_files_post_2026_07_23": 106,
+    "price_file_count": 143,
+    "price_files_post_2026_07_23": 103,
     "observed_session_calendar_count": 1175,
     "observed_session_calendar_range": {
       "first_date": "2021-12-27",

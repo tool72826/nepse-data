@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:55:45.214Z",
+  "generated_at": "2027-01-01T11:16:45.462Z",
   "price_basis": "UNADJUSTED",
   "input_snapshot": {
     "inputs": [
@@ -17,14 +17,14 @@
       {
         "path": "data/prices",
         "exists": true,
-        "size_bytes": 25631797,
-        "file_count": 146
+        "size_bytes": 24903039,
+        "file_count": 143
       }
     ],
     "counts": {
       "calendar_entry_count": 14648,
-      "price_file_count": 146,
-      "matched_notice_count": 515
+      "price_file_count": 143,
+      "matched_notice_count": 521
     }
   },
   "read_only_sources": {
@@ -33,7 +33,7 @@
     "securities_master": "data/securities/master.json",
     "master_total_securities": 981,
     "prices_dir": "data/prices/",
-    "price_files_scanned": 146,
+    "price_files_scanned": 143,
     "price_date_range": {
       "first_date": "2026-05-27",
       "last_date": "2026-12-31"
