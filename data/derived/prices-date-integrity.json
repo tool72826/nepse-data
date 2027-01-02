@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2027-01-02T15:53:39.071Z",
+  "read_only": true,
+  "repairs_performed": false,
+  "files_deleted": 0,
+  "mode": "local",
+  "notes": [
+    "Classification only — NO files deleted or modified.",
+    "Pre-2026-07-23 viking303 CSV files lack Close and Prev. Close columns; price comparison explicitly uses LTP and prev_close_chain_vs_prior is null.",
+    "history_daily_consensus checks exact close+volume matches across NABIL, NICA, SCB, EBL, API in data/history/daily/ to identify the true underlying trading session date."
+  ],
+  "summary": {
+    "total_flagged": 20,
+    "class_A_holiday_copy": [],
+    "class_B_mislabeled_real_session": [],
+    "class_UNKNOWN": [
+      "2026-05-28",
+      "2026-05-29",
+      "2026-07-26",
+      "2026-08-28",
+      "2026-08-29",
+      "2026-09-04",
+      "2026-09-08",
+      "2026-09-21",
+      "2026-09-25",
+      "2026-10-19",
+      "2026-10-20",
+      "2026-10-21",
+      "2026-10-22",
+      "2026-10-23",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-28",
+      "2026-12-05",
+      "2026-12-12"
+    ]
+  },
+  "nica_rights_live_confirmation": {
+    "prior_file_date": "2026-11-27",
+    "prior_file_true_trading_date": "2026-11-26",
+    "prior_file_nica_close": 265.2,
+    "ex_file_date": "2026-11-28",
+    "ex_file_true_trading_date": "2026-11-27",
+    "ex_file_nica_prev_close": null,
+    "rights_ratio_forward": 0.5,
+    "face_value_rs": 100,
+    "formula": "(prev_close + R * 100) / (1 + R)",
+    "expected_adjusted_price_rs": 210.1333,
+    "exact_match": false,
+    "confirms_trial": "TRIAL-0008"
+  },
+  "prompt_claim_check_2026_11_28": {
+    "claimed": "2026-11-28 = class B, holds 2026-11-30 (404)",
+    "classification_confirmed": true,
+    "held_date_confirmed": false,
+    "verified_true_date_in_2026_11_28": "2026-11-27 (Fri, 5/5 ref symbols exact match on close+volume)",
+    "where_2026_11_30_actually_lives": "data/prices/2026-12-01.json (5/5 ref symbols exact match on close+volume; 2026-11-30.json is 404 as filename)"
+  },
+  "dates": [
+    {
+      "date": "2026-05-28",
+      "day_of_week": "Thu",
+      "status": "HTTP_404",
+      "classification": "UNKNOWN"
+    },
+    {
+      "date": "2026-05-29",
+      "day_of_week": "Fri",
+      "status": "HTTP_404",
+      "classification": "UNKNOWN"
+    },
+    {
+      "date": "2026-07-26",
+      "day_of_week": "Sun",
+      "status": "HTTP_404",
+      "classification": "UNKNOWN"
+    },
+    {
+      "date": "2026-08-28",
+      "day_of_week": "Fri",
+      "status": "HTTP_404",
+      "classification": "UNKNOWN"
+    },
+    {
+      "date": "2026-08-29",
+      "day_of_week": "Sat",
+      "status": "HTTP_404",
+      "classification": "UNKNOWN"
+    },
+    {
+      "date": "2026-09-04",
+      "day_of_week": "Fri",
+      "status": "HTTP_404",
+      "classification": "UNKNOWN"
+    },
+    {
+      "date": "2026-09-08",
+      "day_of_week": "Tue",
+      "status": "HTTP_404",
+      "classification": "UNKNOWN"
+    },
+    {
+      "date": "2026-09-21",
+      "day_of_week": "Mon",
+      "status": "HTTP_404",
+      "classification": "UNKNOWN"
+    },
+    {
+      "date": "2026-09-25",
+      "day_of_week": "Fri",
+      "status": "HTTP_404",
+      "classification": "UNKNOWN"
+    },
+    {
+      "date": "2026-10-19",
+      "day_of_week": "Mon",
+      "status": "HTTP_404",
+      "classification": "UNKNOWN"
+    },
+    {
+      "date": "2026-10-20",
+      "day_of_week": "Tue",
+      "status": "HTTP_404",
+      "classification": "UNKNOWN"
+    },
+    {
+      "date": "2026-10-21",
+      "day_of_week": "Wed",
+      "status": "HTTP_404",
+      "classification": "UNKNOWN"
+    },
+    {
+      "date": "2026-10-22",
+      "day_of_week": "Thu",
+      "status": "HTTP_404",
+      "classification": "UNKNOWN"
+    },
+    {
+      "date": "2026-10-23",
+      "day_of_week": "Fri",
+      "status": "HTTP_404",
+      "classification": "UNKNOWN"
+    },
+    {
+      "date": "2026-11-10",
+      "day_of_week": "Tue",
+      "status": "HTTP_404",
+      "classification": "UNKNOWN"
+    },
+    {
+      "date": "2026-11-11",
+      "day_of_week": "Wed",
+      "status": "HTTP_404",
+      "classification": "UNKNOWN"
+    },
+    {
+      "date": "2026-11-12",
+      "day_of_week": "Thu",
+      "status": "HTTP_404",
+      "classification": "UNKNOWN"
+    },
+    {
+      "date": "2026-11-28",
+      "day_of_week": "Sat",
+      "status": "HTTP_404",
+      "classification": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-05",
+      "day_of_week": "Sat",
+      "status": "HTTP_404",
+      "classification": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-12",
+      "day_of_week": "Sat",
+      "status": "HTTP_404",
+      "classification": "UNKNOWN"
+    }
+  ]
+}
