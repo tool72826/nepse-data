@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-01T18:57:45.917Z",
+  "generated_at": "2027-01-02T15:58:29.157Z",
   "input_snapshot": {
     "inputs": [
       {
@@ -22,8 +22,8 @@
     ],
     "counts": {
       "calendar_entry_count": 14671,
-      "price_file_count": 144,
-      "matched_notice_count": 521
+      "price_file_count": 152,
+      "matched_notice_count": 526
     }
   },
   "description_only": true,

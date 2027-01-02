@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "generated_at": "2027-01-01T18:57:46.421Z",
+  "generated_at": "2027-01-02T15:58:29.674Z",
   "trial_id": "TRIAL-0010",
   "input_snapshot": {
     "inputs": [
@@ -12,12 +12,12 @@
       {
         "path": "data/derived/adjustment-determination.json",
         "exists": true,
-        "size_bytes": 8109969
+        "size_bytes": 8176020
       }
     ],
     "counts": {
       "calendar_entry_count": 14671,
-      "price_file_count": 144,
+      "price_file_count": 152,
       "matched_notice_count": 526
     }
   },

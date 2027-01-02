@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:57:50.311Z",
+  "generated_at": "2027-01-02T15:58:34.520Z",
   "input_snapshot": {
     "inputs": [
       {
@@ -10,12 +10,12 @@
       {
         "path": "data/derived/equity-panel-stats.json",
         "exists": true,
-        "size_bytes": 169317
+        "size_bytes": 169332
       }
     ],
     "counts": {
       "calendar_entry_count": 14671,
-      "price_file_count": 144,
+      "price_file_count": 152,
       "matched_notice_count": 526
     }
   },

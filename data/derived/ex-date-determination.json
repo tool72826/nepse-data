@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2027-01-01T18:57:48.481Z",
+  "generated_at": "2027-01-02T15:58:31.874Z",
   "trial_id": "TRIAL-0012",
   "prior_trial_id": "TRIAL-0011",
   "evidence_only": true,
@@ -41,13 +41,13 @@
       {
         "path": "data/prices",
         "exists": true,
-        "size_bytes": 25139577,
-        "file_count": 144
+        "size_bytes": 26699879,
+        "file_count": 152
       }
     ],
     "counts": {
       "calendar_entry_count": 14671,
-      "price_file_count": 144,
+      "price_file_count": 152,
       "matched_notice_count": 526
     }
   },
@@ -55,7 +55,7 @@
     "notices_path": "data/derived/price-adjusted-notices.json",
     "notices_schema_version": "1.2",
     "notices_trial_id": "TRIAL-0010",
-    "notices_generated_at": "2027-01-01T18:57:46.421Z",
+    "notices_generated_at": "2027-01-02T15:58:29.674Z",
     "matched_notice_count": 526,
     "bonus_notices_input_count": 186,
     "calendar_path": "data/calendar/corporate-actions.json",
@@ -63,8 +63,8 @@
     "calendar_entry_count": 14671,
     "trading_halt_entries_loaded": 81,
     "daily_history_file_count": 981,
-    "price_file_count": 144,
-    "price_files_post_2026_07_23": 104,
+    "price_file_count": 152,
+    "price_files_post_2026_07_23": 111,
     "observed_session_calendar_count": 1176,
     "observed_session_calendar_range": {
       "first_date": "2021-12-27",
@@ -128,20 +128,20 @@
     "tolerance_rs": 0.01,
     "min_sample_size_threshold": 10,
     "n_matched_total": 154,
-    "n_eligible_clean": 21,
+    "n_eligible_clean": 33,
     "verdict": "EMPIRICAL_EVIDENCE_AVAILABLE",
     "exclusions_by_reason": {
       "stale_anchor_session_distance_gt_1": 15,
-      "missing_close_or_prev_close": 20,
+      "missing_close_or_prev_close": 8,
       "no_post_2026_07_23_prices": 98
     },
     "counts_on_eligible_clean": {
-      "BOOK_CLOSURE_ONLY": 18,
+      "BOOK_CLOSURE_ONLY": 28,
       "NOTICE_ONLY": 0,
-      "BOTH": 0,
-      "NEITHER": 3,
-      "adjusted_on_book_closure_session_total": 18,
-      "adjusted_on_notice_session_total": 0
+      "BOTH": 4,
+      "NEITHER": 1,
+      "adjusted_on_book_closure_session_total": 32,
+      "adjusted_on_notice_session_total": 4
     },
     "eligible_rows": [
       {
@@ -192,7 +192,7 @@
         "book_closure_date": "2026-12-17",
         "days_after_notice": 1,
         "session_offset": 1,
-        "adjustment_location": "BOOK_CLOSURE_ONLY",
+        "adjustment_location": "BOTH",
         "price_check_on_notice": {
           "session_date": "2026-12-16",
           "prev_session_date": "2026-12-15",
@@ -204,11 +204,11 @@
           "estimated_trading_session_distance": 1,
           "stale_anchor": false,
           "has_halt_overlap": false,
-          "close_prior": 458,
+          "close_prior": 453.7,
           "prev_close_recorded": 458,
-          "abs_diff_rs": 0,
-          "prev_close_differs_from_close_prior": false,
-          "status": "EQUAL"
+          "abs_diff_rs": 4.3,
+          "prev_close_differs_from_close_prior": true,
+          "status": "ADJUSTED"
         },
         "price_check_on_book_closure": {
           "session_date": "2026-12-17",
@@ -229,12 +229,180 @@
         }
       },
       {
+        "symbol": "SHPC",
+        "notice_date": "2026-12-15",
+        "book_closure_date": "2026-12-16",
+        "days_after_notice": 1,
+        "session_offset": 1,
+        "adjustment_location": "BOOK_CLOSURE_ONLY",
+        "price_check_on_notice": {
+          "session_date": "2026-12-15",
+          "prev_session_date": "2026-12-14",
+          "original_file_date": "2026-12-15",
+          "original_row_date": "2026-12-15",
+          "anchor_file_date": "2026-12-15",
+          "anchor_row_date": "2026-12-15",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 568.1,
+          "prev_close_recorded": 568.1,
+          "abs_diff_rs": 0,
+          "prev_close_differs_from_close_prior": false,
+          "status": "EQUAL"
+        },
+        "price_check_on_book_closure": {
+          "session_date": "2026-12-16",
+          "prev_session_date": "2026-12-15",
+          "original_file_date": "2026-12-16",
+          "original_row_date": "2026-12-16",
+          "anchor_file_date": "2026-12-16",
+          "anchor_row_date": "2026-12-16",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 567,
+          "prev_close_recorded": 568.1,
+          "abs_diff_rs": 1.1,
+          "prev_close_differs_from_close_prior": true,
+          "status": "ADJUSTED"
+        }
+      },
+      {
+        "symbol": "SHL",
+        "notice_date": "2026-12-15",
+        "book_closure_date": "2026-12-16",
+        "days_after_notice": 1,
+        "session_offset": 1,
+        "adjustment_location": "BOOK_CLOSURE_ONLY",
+        "price_check_on_notice": {
+          "session_date": "2026-12-15",
+          "prev_session_date": "2026-12-14",
+          "original_file_date": "2026-12-15",
+          "original_row_date": "2026-12-15",
+          "anchor_file_date": "2026-12-15",
+          "anchor_row_date": "2026-12-15",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 558,
+          "prev_close_recorded": 558,
+          "abs_diff_rs": 0,
+          "prev_close_differs_from_close_prior": false,
+          "status": "EQUAL"
+        },
+        "price_check_on_book_closure": {
+          "session_date": "2026-12-16",
+          "prev_session_date": "2026-12-15",
+          "original_file_date": "2026-12-16",
+          "original_row_date": "2026-12-16",
+          "anchor_file_date": "2026-12-16",
+          "anchor_row_date": "2026-12-16",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 562,
+          "prev_close_recorded": 558,
+          "abs_diff_rs": 4,
+          "prev_close_differs_from_close_prior": true,
+          "status": "ADJUSTED"
+        }
+      },
+      {
+        "symbol": "GVL",
+        "notice_date": "2026-12-14",
+        "book_closure_date": "2026-12-15",
+        "days_after_notice": 1,
+        "session_offset": 1,
+        "adjustment_location": "BOOK_CLOSURE_ONLY",
+        "price_check_on_notice": {
+          "session_date": "2026-12-14",
+          "prev_session_date": "2026-12-12",
+          "original_file_date": "2026-12-14",
+          "original_row_date": "2026-12-14",
+          "anchor_file_date": "2026-12-14",
+          "anchor_row_date": "2026-12-14",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 544.9,
+          "prev_close_recorded": 544.9,
+          "abs_diff_rs": 0,
+          "prev_close_differs_from_close_prior": false,
+          "status": "EQUAL"
+        },
+        "price_check_on_book_closure": {
+          "session_date": "2026-12-15",
+          "prev_session_date": "2026-12-14",
+          "original_file_date": "2026-12-15",
+          "original_row_date": "2026-12-15",
+          "anchor_file_date": "2026-12-15",
+          "anchor_row_date": "2026-12-15",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 540,
+          "prev_close_recorded": 450,
+          "abs_diff_rs": 90,
+          "prev_close_differs_from_close_prior": true,
+          "status": "ADJUSTED"
+        }
+      },
+      {
+        "symbol": "MLBL",
+        "notice_date": "2026-12-11",
+        "book_closure_date": "2026-12-14",
+        "days_after_notice": 3,
+        "session_offset": 2,
+        "adjustment_location": "BOOK_CLOSURE_ONLY",
+        "price_check_on_notice": {
+          "session_date": "2026-12-11",
+          "prev_session_date": "2026-12-10",
+          "original_file_date": "2026-12-11",
+          "original_row_date": "2026-12-11",
+          "anchor_file_date": "2026-12-11",
+          "anchor_row_date": "2026-12-11",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 367.6,
+          "prev_close_recorded": 367.6,
+          "abs_diff_rs": 0,
+          "prev_close_differs_from_close_prior": false,
+          "status": "EQUAL"
+        },
+        "price_check_on_book_closure": {
+          "session_date": "2026-12-14",
+          "prev_session_date": "2026-12-12",
+          "original_file_date": "2026-12-14",
+          "original_row_date": "2026-12-14",
+          "anchor_file_date": "2026-12-14",
+          "anchor_row_date": "2026-12-14",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 364.7,
+          "prev_close_recorded": 351.69,
+          "abs_diff_rs": 13.01,
+          "prev_close_differs_from_close_prior": true,
+          "status": "ADJUSTED"
+        }
+      },
+      {
         "symbol": "BGWT",
         "notice_date": "2026-12-10",
         "book_closure_date": "2026-12-11",
         "days_after_notice": 1,
         "session_offset": 1,
-        "adjustment_location": "NEITHER",
+        "adjustment_location": "BOOK_CLOSURE_ONLY",
         "price_check_on_notice": {
           "session_date": "2026-12-10",
           "prev_session_date": "2026-12-09",
@@ -246,8 +414,8 @@
           "estimated_trading_session_distance": 1,
           "stale_anchor": false,
           "has_halt_overlap": false,
-          "close_prior": 516,
-          "prev_close_recorded": 516,
+          "close_prior": 522.9,
+          "prev_close_recorded": 522.9,
           "abs_diff_rs": 0,
           "prev_close_differs_from_close_prior": false,
           "status": "EQUAL"
@@ -263,11 +431,221 @@
           "estimated_trading_session_distance": 1,
           "stale_anchor": false,
           "has_halt_overlap": false,
-          "close_prior": 522.9,
-          "prev_close_recorded": 522.9,
+          "close_prior": 524,
+          "prev_close_recorded": 467.86,
+          "abs_diff_rs": 56.14,
+          "prev_close_differs_from_close_prior": true,
+          "status": "ADJUSTED"
+        }
+      },
+      {
+        "symbol": "HLBSL",
+        "notice_date": "2026-12-08",
+        "book_closure_date": "2026-12-09",
+        "days_after_notice": 1,
+        "session_offset": 1,
+        "adjustment_location": "BOOK_CLOSURE_ONLY",
+        "price_check_on_notice": {
+          "session_date": "2026-12-08",
+          "prev_session_date": "2026-12-07",
+          "original_file_date": "2026-12-08",
+          "original_row_date": "2026-12-08",
+          "anchor_file_date": "2026-12-08",
+          "anchor_row_date": "2026-12-08",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 847,
+          "prev_close_recorded": 847,
           "abs_diff_rs": 0,
           "prev_close_differs_from_close_prior": false,
           "status": "EQUAL"
+        },
+        "price_check_on_book_closure": {
+          "session_date": "2026-12-09",
+          "prev_session_date": "2026-12-08",
+          "original_file_date": "2026-12-09",
+          "original_row_date": "2026-12-09",
+          "anchor_file_date": "2026-12-09",
+          "anchor_row_date": "2026-12-09",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 840,
+          "prev_close_recorded": 801.91,
+          "abs_diff_rs": 38.09,
+          "prev_close_differs_from_close_prior": true,
+          "status": "ADJUSTED"
+        }
+      },
+      {
+        "symbol": "KBSH",
+        "notice_date": "2026-12-08",
+        "book_closure_date": "2026-12-09",
+        "days_after_notice": 1,
+        "session_offset": 1,
+        "adjustment_location": "BOOK_CLOSURE_ONLY",
+        "price_check_on_notice": {
+          "session_date": "2026-12-08",
+          "prev_session_date": "2026-12-07",
+          "original_file_date": "2026-12-08",
+          "original_row_date": "2026-12-08",
+          "anchor_file_date": "2026-12-08",
+          "anchor_row_date": "2026-12-08",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 935,
+          "prev_close_recorded": 935,
+          "abs_diff_rs": 0,
+          "prev_close_differs_from_close_prior": false,
+          "status": "EQUAL"
+        },
+        "price_check_on_book_closure": {
+          "session_date": "2026-12-09",
+          "prev_session_date": "2026-12-08",
+          "original_file_date": "2026-12-09",
+          "original_row_date": "2026-12-09",
+          "anchor_file_date": "2026-12-09",
+          "anchor_row_date": "2026-12-09",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 928,
+          "prev_close_recorded": 786.44,
+          "abs_diff_rs": 141.56,
+          "prev_close_differs_from_close_prior": true,
+          "status": "ADJUSTED"
+        }
+      },
+      {
+        "symbol": "CBBL",
+        "notice_date": "2026-12-07",
+        "book_closure_date": "2026-12-08",
+        "days_after_notice": 1,
+        "session_offset": 1,
+        "adjustment_location": "BOOK_CLOSURE_ONLY",
+        "price_check_on_notice": {
+          "session_date": "2026-12-07",
+          "prev_session_date": "2026-12-05",
+          "original_file_date": "2026-12-07",
+          "original_row_date": "2026-12-07",
+          "anchor_file_date": "2026-12-07",
+          "anchor_row_date": "2026-12-07",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 990.3,
+          "prev_close_recorded": 990.3,
+          "abs_diff_rs": 0,
+          "prev_close_differs_from_close_prior": false,
+          "status": "EQUAL"
+        },
+        "price_check_on_book_closure": {
+          "session_date": "2026-12-08",
+          "prev_session_date": "2026-12-07",
+          "original_file_date": "2026-12-08",
+          "original_row_date": "2026-12-08",
+          "anchor_file_date": "2026-12-08",
+          "anchor_row_date": "2026-12-08",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 991,
+          "prev_close_recorded": 885.11,
+          "abs_diff_rs": 105.89,
+          "prev_close_differs_from_close_prior": true,
+          "status": "ADJUSTED"
+        }
+      },
+      {
+        "symbol": "SARBTM",
+        "notice_date": "2026-12-03",
+        "book_closure_date": "2026-12-04",
+        "days_after_notice": 1,
+        "session_offset": 1,
+        "adjustment_location": "BOTH",
+        "price_check_on_notice": {
+          "session_date": "2026-12-03",
+          "prev_session_date": "2026-12-02",
+          "original_file_date": "2026-12-03",
+          "original_row_date": "2026-12-03",
+          "anchor_file_date": "2026-12-03",
+          "anchor_row_date": "2026-12-03",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 798.3,
+          "prev_close_recorded": 807,
+          "abs_diff_rs": 8.7,
+          "prev_close_differs_from_close_prior": true,
+          "status": "ADJUSTED"
+        },
+        "price_check_on_book_closure": {
+          "session_date": "2026-12-04",
+          "prev_session_date": "2026-12-03",
+          "original_file_date": "2026-12-04",
+          "original_row_date": "2026-12-04",
+          "anchor_file_date": "2026-12-04",
+          "anchor_row_date": "2026-12-04",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 799.9,
+          "prev_close_recorded": 754.62,
+          "abs_diff_rs": 45.28,
+          "prev_close_differs_from_close_prior": true,
+          "status": "ADJUSTED"
+        }
+      },
+      {
+        "symbol": "SIKLES",
+        "notice_date": "2026-12-03",
+        "book_closure_date": "2026-12-04",
+        "days_after_notice": 1,
+        "session_offset": 1,
+        "adjustment_location": "BOTH",
+        "price_check_on_notice": {
+          "session_date": "2026-12-03",
+          "prev_session_date": "2026-12-02",
+          "original_file_date": "2026-12-03",
+          "original_row_date": "2026-12-03",
+          "anchor_file_date": "2026-12-03",
+          "anchor_row_date": "2026-12-03",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 602,
+          "prev_close_recorded": 601,
+          "abs_diff_rs": 1,
+          "prev_close_differs_from_close_prior": true,
+          "status": "ADJUSTED"
+        },
+        "price_check_on_book_closure": {
+          "session_date": "2026-12-04",
+          "prev_session_date": "2026-12-03",
+          "original_file_date": "2026-12-04",
+          "original_row_date": "2026-12-04",
+          "anchor_file_date": "2026-12-04",
+          "anchor_row_date": "2026-12-04",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 598.1,
+          "prev_close_recorded": 530.67,
+          "abs_diff_rs": 67.43,
+          "prev_close_differs_from_close_prior": true,
+          "status": "ADJUSTED"
         }
       },
       {
@@ -276,7 +654,7 @@
         "book_closure_date": "2026-12-03",
         "days_after_notice": 1,
         "session_offset": 1,
-        "adjustment_location": "BOOK_CLOSURE_ONLY",
+        "adjustment_location": "BOTH",
         "price_check_on_notice": {
           "session_date": "2026-12-02",
           "prev_session_date": "2026-12-01",
@@ -288,11 +666,11 @@
           "estimated_trading_session_distance": 1,
           "stale_anchor": false,
           "has_halt_overlap": false,
-          "close_prior": 439.7,
+          "close_prior": 443.6,
           "prev_close_recorded": 439.7,
-          "abs_diff_rs": 0,
-          "prev_close_differs_from_close_prior": false,
-          "status": "EQUAL"
+          "abs_diff_rs": 3.9,
+          "prev_close_differs_from_close_prior": true,
+          "status": "ADJUSTED"
         },
         "price_check_on_book_closure": {
           "session_date": "2026-12-03",
@@ -313,12 +691,96 @@
         }
       },
       {
+        "symbol": "MDB",
+        "notice_date": "2026-12-01",
+        "book_closure_date": "2026-12-02",
+        "days_after_notice": 1,
+        "session_offset": 1,
+        "adjustment_location": "BOOK_CLOSURE_ONLY",
+        "price_check_on_notice": {
+          "session_date": "2026-12-01",
+          "prev_session_date": "2026-11-30",
+          "original_file_date": "2026-12-01",
+          "original_row_date": "2026-12-01",
+          "anchor_file_date": "2026-12-01",
+          "anchor_row_date": "2026-12-01",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 569,
+          "prev_close_recorded": 569,
+          "abs_diff_rs": 0,
+          "prev_close_differs_from_close_prior": false,
+          "status": "EQUAL"
+        },
+        "price_check_on_book_closure": {
+          "session_date": "2026-12-02",
+          "prev_session_date": "2026-12-01",
+          "original_file_date": "2026-12-02",
+          "original_row_date": "2026-12-02",
+          "anchor_file_date": "2026-12-02",
+          "anchor_row_date": "2026-12-02",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 573,
+          "prev_close_recorded": 569,
+          "abs_diff_rs": 4,
+          "prev_close_differs_from_close_prior": true,
+          "status": "ADJUSTED"
+        }
+      },
+      {
+        "symbol": "LSL",
+        "notice_date": "2026-11-27",
+        "book_closure_date": "2026-11-30",
+        "days_after_notice": 3,
+        "session_offset": 2,
+        "adjustment_location": "BOOK_CLOSURE_ONLY",
+        "price_check_on_notice": {
+          "session_date": "2026-11-27",
+          "prev_session_date": "2026-11-26",
+          "original_file_date": "2026-11-27",
+          "original_row_date": "2026-11-27",
+          "anchor_file_date": "2026-11-27",
+          "anchor_row_date": "2026-11-27",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 286.8,
+          "prev_close_recorded": 286.8,
+          "abs_diff_rs": 0,
+          "prev_close_differs_from_close_prior": false,
+          "status": "EQUAL"
+        },
+        "price_check_on_book_closure": {
+          "session_date": "2026-11-30",
+          "prev_session_date": "2026-11-28",
+          "original_file_date": "2026-11-30",
+          "original_row_date": "2026-11-30",
+          "anchor_file_date": "2026-11-30",
+          "anchor_row_date": "2026-11-30",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 287,
+          "prev_close_recorded": 273.33,
+          "abs_diff_rs": 13.67,
+          "prev_close_differs_from_close_prior": true,
+          "status": "ADJUSTED"
+        }
+      },
+      {
         "symbol": "GILB",
         "notice_date": "2026-11-26",
         "book_closure_date": "2026-11-27",
         "days_after_notice": 1,
         "session_offset": 1,
-        "adjustment_location": "NEITHER",
+        "adjustment_location": "BOOK_CLOSURE_ONLY",
         "price_check_on_notice": {
           "session_date": "2026-11-26",
           "prev_session_date": "2026-11-25",
@@ -330,8 +792,8 @@
           "estimated_trading_session_distance": 1,
           "stale_anchor": false,
           "has_halt_overlap": false,
-          "close_prior": 1111.1,
-          "prev_close_recorded": 1111.1,
+          "close_prior": 1095.5,
+          "prev_close_recorded": 1095.5,
           "abs_diff_rs": 0,
           "prev_close_differs_from_close_prior": false,
           "status": "EQUAL"
@@ -347,11 +809,53 @@
           "estimated_trading_session_distance": 1,
           "stale_anchor": false,
           "has_halt_overlap": false,
-          "close_prior": 1095.5,
-          "prev_close_recorded": 1095.5,
+          "close_prior": 1111,
+          "prev_close_recorded": 1048.11,
+          "abs_diff_rs": 62.89,
+          "prev_close_differs_from_close_prior": true,
+          "status": "ADJUSTED"
+        }
+      },
+      {
+        "symbol": "API",
+        "notice_date": "2026-11-23",
+        "book_closure_date": "2026-11-24",
+        "days_after_notice": 1,
+        "session_offset": 1,
+        "adjustment_location": "BOOK_CLOSURE_ONLY",
+        "price_check_on_notice": {
+          "session_date": "2026-11-23",
+          "prev_session_date": "2026-11-20",
+          "original_file_date": "2026-11-23",
+          "original_row_date": "2026-11-23",
+          "anchor_file_date": "2026-11-23",
+          "anchor_row_date": "2026-11-23",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 330.9,
+          "prev_close_recorded": 330.9,
           "abs_diff_rs": 0,
           "prev_close_differs_from_close_prior": false,
           "status": "EQUAL"
+        },
+        "price_check_on_book_closure": {
+          "session_date": "2026-11-24",
+          "prev_session_date": "2026-11-23",
+          "original_file_date": "2026-11-24",
+          "original_row_date": "2026-11-24",
+          "anchor_file_date": "2026-11-24",
+          "anchor_row_date": "2026-11-24",
+          "stale_snapshot_rule_triggered": false,
+          "estimated_trading_session_distance": 1,
+          "stale_anchor": false,
+          "has_halt_overlap": false,
+          "close_prior": 332,
+          "prev_close_recorded": 316.19,
+          "abs_diff_rs": 15.81,
+          "prev_close_differs_from_close_prior": true,
+          "status": "ADJUSTED"
         }
       },
       {
@@ -1817,13 +2321,13 @@
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
-        "close_prior": 458,
+        "close_prior": 453.7,
         "prev_close_recorded": 458,
-        "abs_diff_rs": 0,
-        "prev_close_differs_from_close_prior": false,
-        "status": "EQUAL"
+        "abs_diff_rs": 4.3,
+        "prev_close_differs_from_close_prior": true,
+        "status": "ADJUSTED"
       },
-      "adjustment_location": "BOOK_CLOSURE_ONLY"
+      "adjustment_location": "BOTH"
     },
     {
       "symbol": "SHPC",
@@ -1854,8 +2358,8 @@
           "cash_pct": 5
         }
       ],
-      "price_timing_eligible": false,
-      "price_timing_exclusion_reason": "missing_close_or_prev_close",
+      "price_timing_eligible": true,
+      "price_timing_exclusion_reason": null,
       "price_check_on_book_closure": {
         "session_date": "2026-12-16",
         "prev_session_date": "2026-12-15",
@@ -1867,11 +2371,11 @@
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
-        "close_prior": 568.1,
+        "close_prior": 567,
         "prev_close_recorded": 568.1,
-        "abs_diff_rs": 0,
-        "prev_close_differs_from_close_prior": false,
-        "status": "EQUAL"
+        "abs_diff_rs": 1.1,
+        "prev_close_differs_from_close_prior": true,
+        "status": "ADJUSTED"
       },
       "price_check_on_notice": {
         "session_date": "2026-12-15",
@@ -1884,13 +2388,13 @@
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
-        "close_prior": null,
-        "prev_close_recorded": 567.9,
-        "abs_diff_rs": null,
-        "prev_close_differs_from_close_prior": null,
-        "status": "MISSING_DATA"
+        "close_prior": 568.1,
+        "prev_close_recorded": 568.1,
+        "abs_diff_rs": 0,
+        "prev_close_differs_from_close_prior": false,
+        "status": "EQUAL"
       },
-      "adjustment_location": "MISSING_DATA"
+      "adjustment_location": "BOOK_CLOSURE_ONLY"
     },
     {
       "symbol": "SHL",
@@ -1921,8 +2425,8 @@
           "cash_pct": 16.8421
         }
       ],
-      "price_timing_eligible": false,
-      "price_timing_exclusion_reason": "missing_close_or_prev_close",
+      "price_timing_eligible": true,
+      "price_timing_exclusion_reason": null,
       "price_check_on_book_closure": {
         "session_date": "2026-12-16",
         "prev_session_date": "2026-12-15",
@@ -1934,11 +2438,11 @@
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
-        "close_prior": 558,
+        "close_prior": 562,
         "prev_close_recorded": 558,
-        "abs_diff_rs": 0,
-        "prev_close_differs_from_close_prior": false,
-        "status": "EQUAL"
+        "abs_diff_rs": 4,
+        "prev_close_differs_from_close_prior": true,
+        "status": "ADJUSTED"
       },
       "price_check_on_notice": {
         "session_date": "2026-12-15",
@@ -1951,13 +2455,13 @@
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
-        "close_prior": null,
-        "prev_close_recorded": 561.4,
-        "abs_diff_rs": null,
-        "prev_close_differs_from_close_prior": null,
-        "status": "MISSING_DATA"
+        "close_prior": 558,
+        "prev_close_recorded": 558,
+        "abs_diff_rs": 0,
+        "prev_close_differs_from_close_prior": false,
+        "status": "EQUAL"
       },
-      "adjustment_location": "MISSING_DATA"
+      "adjustment_location": "BOOK_CLOSURE_ONLY"
     },
     {
       "symbol": "GVL",
@@ -1988,8 +2492,8 @@
           "cash_pct": 1.0526
         }
       ],
-      "price_timing_eligible": false,
-      "price_timing_exclusion_reason": "missing_close_or_prev_close",
+      "price_timing_eligible": true,
+      "price_timing_exclusion_reason": null,
       "price_check_on_book_closure": {
         "session_date": "2026-12-15",
         "prev_session_date": "2026-12-14",
@@ -2001,30 +2505,30 @@
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
-        "close_prior": null,
-        "prev_close_recorded": 544.9,
-        "abs_diff_rs": null,
-        "prev_close_differs_from_close_prior": null,
-        "status": "MISSING_DATA"
+        "close_prior": 540,
+        "prev_close_recorded": 450,
+        "abs_diff_rs": 90,
+        "prev_close_differs_from_close_prior": true,
+        "status": "ADJUSTED"
       },
       "price_check_on_notice": {
         "session_date": "2026-12-14",
         "prev_session_date": "2026-12-12",
         "original_file_date": "2026-12-14",
-        "original_row_date": null,
+        "original_row_date": "2026-12-14",
         "anchor_file_date": "2026-12-14",
-        "anchor_row_date": null,
+        "anchor_row_date": "2026-12-14",
         "stale_snapshot_rule_triggered": false,
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
         "close_prior": 544.9,
-        "prev_close_recorded": null,
-        "abs_diff_rs": null,
-        "prev_close_differs_from_close_prior": null,
-        "status": "MISSING_DATA"
+        "prev_close_recorded": 544.9,
+        "abs_diff_rs": 0,
+        "prev_close_differs_from_close_prior": false,
+        "status": "EQUAL"
       },
-      "adjustment_location": "MISSING_DATA"
+      "adjustment_location": "BOOK_CLOSURE_ONLY"
     },
     {
       "symbol": "MLBL",
@@ -2055,24 +2559,24 @@
           "cash_pct": 3.78
         }
       ],
-      "price_timing_eligible": false,
-      "price_timing_exclusion_reason": "missing_close_or_prev_close",
+      "price_timing_eligible": true,
+      "price_timing_exclusion_reason": null,
       "price_check_on_book_closure": {
         "session_date": "2026-12-14",
         "prev_session_date": "2026-12-12",
         "original_file_date": "2026-12-14",
-        "original_row_date": null,
+        "original_row_date": "2026-12-14",
         "anchor_file_date": "2026-12-14",
-        "anchor_row_date": null,
+        "anchor_row_date": "2026-12-14",
         "stale_snapshot_rule_triggered": false,
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
         "close_prior": 364.7,
-        "prev_close_recorded": null,
-        "abs_diff_rs": null,
-        "prev_close_differs_from_close_prior": null,
-        "status": "MISSING_DATA"
+        "prev_close_recorded": 351.69,
+        "abs_diff_rs": 13.01,
+        "prev_close_differs_from_close_prior": true,
+        "status": "ADJUSTED"
       },
       "price_check_on_notice": {
         "session_date": "2026-12-11",
@@ -2085,13 +2589,13 @@
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
-        "close_prior": 367.9,
-        "prev_close_recorded": 367.9,
+        "close_prior": 367.6,
+        "prev_close_recorded": 367.6,
         "abs_diff_rs": 0,
         "prev_close_differs_from_close_prior": false,
         "status": "EQUAL"
       },
-      "adjustment_location": "MISSING_DATA"
+      "adjustment_location": "BOOK_CLOSURE_ONLY"
     },
     {
       "symbol": "BGWT",
@@ -2135,11 +2639,11 @@
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
-        "close_prior": 522.9,
-        "prev_close_recorded": 522.9,
-        "abs_diff_rs": 0,
-        "prev_close_differs_from_close_prior": false,
-        "status": "EQUAL"
+        "close_prior": 524,
+        "prev_close_recorded": 467.86,
+        "abs_diff_rs": 56.14,
+        "prev_close_differs_from_close_prior": true,
+        "status": "ADJUSTED"
       },
       "price_check_on_notice": {
         "session_date": "2026-12-10",
@@ -2152,13 +2656,13 @@
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
-        "close_prior": 516,
-        "prev_close_recorded": 516,
+        "close_prior": 522.9,
+        "prev_close_recorded": 522.9,
         "abs_diff_rs": 0,
         "prev_close_differs_from_close_prior": false,
         "status": "EQUAL"
       },
-      "adjustment_location": "NEITHER"
+      "adjustment_location": "BOOK_CLOSURE_ONLY"
     },
     {
       "symbol": "HLBSL",
@@ -2189,8 +2693,8 @@
           "cash_pct": 0.25
         }
       ],
-      "price_timing_eligible": false,
-      "price_timing_exclusion_reason": "missing_close_or_prev_close",
+      "price_timing_eligible": true,
+      "price_timing_exclusion_reason": null,
       "price_check_on_book_closure": {
         "session_date": "2026-12-09",
         "prev_session_date": "2026-12-08",
@@ -2202,11 +2706,11 @@
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
-        "close_prior": 847,
-        "prev_close_recorded": 847,
-        "abs_diff_rs": 0,
-        "prev_close_differs_from_close_prior": false,
-        "status": "EQUAL"
+        "close_prior": 840,
+        "prev_close_recorded": 801.91,
+        "abs_diff_rs": 38.09,
+        "prev_close_differs_from_close_prior": true,
+        "status": "ADJUSTED"
       },
       "price_check_on_notice": {
         "session_date": "2026-12-08",
@@ -2219,13 +2723,13 @@
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
-        "close_prior": null,
-        "prev_close_recorded": 835,
-        "abs_diff_rs": null,
-        "prev_close_differs_from_close_prior": null,
-        "status": "MISSING_DATA"
+        "close_prior": 847,
+        "prev_close_recorded": 847,
+        "abs_diff_rs": 0,
+        "prev_close_differs_from_close_prior": false,
+        "status": "EQUAL"
       },
-      "adjustment_location": "MISSING_DATA"
+      "adjustment_location": "BOOK_CLOSURE_ONLY"
     },
     {
       "symbol": "KBSH",
@@ -2256,8 +2760,8 @@
           "cash_pct": 0.9474
         }
       ],
-      "price_timing_eligible": false,
-      "price_timing_exclusion_reason": "missing_close_or_prev_close",
+      "price_timing_eligible": true,
+      "price_timing_exclusion_reason": null,
       "price_check_on_book_closure": {
         "session_date": "2026-12-09",
         "prev_session_date": "2026-12-08",
@@ -2269,11 +2773,11 @@
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
-        "close_prior": 935,
-        "prev_close_recorded": 935,
-        "abs_diff_rs": 0,
-        "prev_close_differs_from_close_prior": false,
-        "status": "EQUAL"
+        "close_prior": 928,
+        "prev_close_recorded": 786.44,
+        "abs_diff_rs": 141.56,
+        "prev_close_differs_from_close_prior": true,
+        "status": "ADJUSTED"
       },
       "price_check_on_notice": {
         "session_date": "2026-12-08",
@@ -2286,13 +2790,13 @@
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
-        "close_prior": null,
-        "prev_close_recorded": 941,
-        "abs_diff_rs": null,
-        "prev_close_differs_from_close_prior": null,
-        "status": "MISSING_DATA"
+        "close_prior": 935,
+        "prev_close_recorded": 935,
+        "abs_diff_rs": 0,
+        "prev_close_differs_from_close_prior": false,
+        "status": "EQUAL"
       },
-      "adjustment_location": "MISSING_DATA"
+      "adjustment_location": "BOOK_CLOSURE_ONLY"
     },
     {
       "symbol": "CBBL",
@@ -2323,8 +2827,8 @@
           "cash_pct": 13.0369
         }
       ],
-      "price_timing_eligible": false,
-      "price_timing_exclusion_reason": "missing_close_or_prev_close",
+      "price_timing_eligible": true,
+      "price_timing_exclusion_reason": null,
       "price_check_on_book_closure": {
         "session_date": "2026-12-08",
         "prev_session_date": "2026-12-07",
@@ -2336,30 +2840,30 @@
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
-        "close_prior": null,
-        "prev_close_recorded": 990.3,
-        "abs_diff_rs": null,
-        "prev_close_differs_from_close_prior": null,
-        "status": "MISSING_DATA"
+        "close_prior": 991,
+        "prev_close_recorded": 885.11,
+        "abs_diff_rs": 105.89,
+        "prev_close_differs_from_close_prior": true,
+        "status": "ADJUSTED"
       },
       "price_check_on_notice": {
         "session_date": "2026-12-07",
         "prev_session_date": "2026-12-05",
         "original_file_date": "2026-12-07",
-        "original_row_date": null,
+        "original_row_date": "2026-12-07",
         "anchor_file_date": "2026-12-07",
-        "anchor_row_date": null,
+        "anchor_row_date": "2026-12-07",
         "stale_snapshot_rule_triggered": false,
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
         "close_prior": 990.3,
-        "prev_close_recorded": null,
-        "abs_diff_rs": null,
-        "prev_close_differs_from_close_prior": null,
-        "status": "MISSING_DATA"
+        "prev_close_recorded": 990.3,
+        "abs_diff_rs": 0,
+        "prev_close_differs_from_close_prior": false,
+        "status": "EQUAL"
       },
-      "adjustment_location": "MISSING_DATA"
+      "adjustment_location": "BOOK_CLOSURE_ONLY"
     },
     {
       "symbol": "SARBTM",
@@ -2390,24 +2894,24 @@
           "cash_pct": 15
         }
       ],
-      "price_timing_eligible": false,
-      "price_timing_exclusion_reason": "missing_close_or_prev_close",
+      "price_timing_eligible": true,
+      "price_timing_exclusion_reason": null,
       "price_check_on_book_closure": {
         "session_date": "2026-12-04",
         "prev_session_date": "2026-12-03",
         "original_file_date": "2026-12-04",
-        "original_row_date": null,
+        "original_row_date": "2026-12-04",
         "anchor_file_date": "2026-12-04",
-        "anchor_row_date": null,
+        "anchor_row_date": "2026-12-04",
         "stale_snapshot_rule_triggered": false,
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
         "close_prior": 799.9,
-        "prev_close_recorded": null,
-        "abs_diff_rs": null,
-        "prev_close_differs_from_close_prior": null,
-        "status": "MISSING_DATA"
+        "prev_close_recorded": 754.62,
+        "abs_diff_rs": 45.28,
+        "prev_close_differs_from_close_prior": true,
+        "status": "ADJUSTED"
       },
       "price_check_on_notice": {
         "session_date": "2026-12-03",
@@ -2426,7 +2930,7 @@
         "prev_close_differs_from_close_prior": true,
         "status": "ADJUSTED"
       },
-      "adjustment_location": "MISSING_DATA"
+      "adjustment_location": "BOTH"
     },
     {
       "symbol": "SIKLES",
@@ -2457,24 +2961,24 @@
           "cash_pct": 0.669
         }
       ],
-      "price_timing_eligible": false,
-      "price_timing_exclusion_reason": "missing_close_or_prev_close",
+      "price_timing_eligible": true,
+      "price_timing_exclusion_reason": null,
       "price_check_on_book_closure": {
         "session_date": "2026-12-04",
         "prev_session_date": "2026-12-03",
         "original_file_date": "2026-12-04",
-        "original_row_date": null,
+        "original_row_date": "2026-12-04",
         "anchor_file_date": "2026-12-04",
-        "anchor_row_date": null,
+        "anchor_row_date": "2026-12-04",
         "stale_snapshot_rule_triggered": false,
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
         "close_prior": 598.1,
-        "prev_close_recorded": null,
-        "abs_diff_rs": null,
-        "prev_close_differs_from_close_prior": null,
-        "status": "MISSING_DATA"
+        "prev_close_recorded": 530.67,
+        "abs_diff_rs": 67.43,
+        "prev_close_differs_from_close_prior": true,
+        "status": "ADJUSTED"
       },
       "price_check_on_notice": {
         "session_date": "2026-12-03",
@@ -2493,7 +2997,7 @@
         "prev_close_differs_from_close_prior": true,
         "status": "ADJUSTED"
       },
-      "adjustment_location": "MISSING_DATA"
+      "adjustment_location": "BOTH"
     },
     {
       "symbol": "SBI",
@@ -2554,13 +3058,13 @@
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
-        "close_prior": 439.7,
+        "close_prior": 443.6,
         "prev_close_recorded": 439.7,
-        "abs_diff_rs": 0,
-        "prev_close_differs_from_close_prior": false,
-        "status": "EQUAL"
+        "abs_diff_rs": 3.9,
+        "prev_close_differs_from_close_prior": true,
+        "status": "ADJUSTED"
       },
-      "adjustment_location": "BOOK_CLOSURE_ONLY"
+      "adjustment_location": "BOTH"
     },
     {
       "symbol": "UMRH",
@@ -2650,8 +3154,8 @@
           "cash_pct": 6
         }
       ],
-      "price_timing_eligible": false,
-      "price_timing_exclusion_reason": "missing_close_or_prev_close",
+      "price_timing_eligible": true,
+      "price_timing_exclusion_reason": null,
       "price_check_on_book_closure": {
         "session_date": "2026-12-02",
         "prev_session_date": "2026-12-01",
@@ -2663,11 +3167,11 @@
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
-        "close_prior": 569,
+        "close_prior": 573,
         "prev_close_recorded": 569,
-        "abs_diff_rs": 0,
-        "prev_close_differs_from_close_prior": false,
-        "status": "EQUAL"
+        "abs_diff_rs": 4,
+        "prev_close_differs_from_close_prior": true,
+        "status": "ADJUSTED"
       },
       "price_check_on_notice": {
         "session_date": "2026-12-01",
@@ -2680,13 +3184,13 @@
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
-        "close_prior": null,
+        "close_prior": 569,
         "prev_close_recorded": 569,
-        "abs_diff_rs": null,
-        "prev_close_differs_from_close_prior": null,
-        "status": "MISSING_DATA"
+        "abs_diff_rs": 0,
+        "prev_close_differs_from_close_prior": false,
+        "status": "EQUAL"
       },
-      "adjustment_location": "MISSING_DATA"
+      "adjustment_location": "BOOK_CLOSURE_ONLY"
     },
     {
       "symbol": "LSL",
@@ -2717,24 +3221,24 @@
           "cash_pct": 0.26
         }
       ],
-      "price_timing_eligible": false,
-      "price_timing_exclusion_reason": "missing_close_or_prev_close",
+      "price_timing_eligible": true,
+      "price_timing_exclusion_reason": null,
       "price_check_on_book_closure": {
         "session_date": "2026-11-30",
         "prev_session_date": "2026-11-28",
         "original_file_date": "2026-11-30",
-        "original_row_date": null,
+        "original_row_date": "2026-11-30",
         "anchor_file_date": "2026-11-30",
-        "anchor_row_date": null,
+        "anchor_row_date": "2026-11-30",
         "stale_snapshot_rule_triggered": false,
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
         "close_prior": 287,
-        "prev_close_recorded": null,
-        "abs_diff_rs": null,
-        "prev_close_differs_from_close_prior": null,
-        "status": "MISSING_DATA"
+        "prev_close_recorded": 273.33,
+        "abs_diff_rs": 13.67,
+        "prev_close_differs_from_close_prior": true,
+        "status": "ADJUSTED"
       },
       "price_check_on_notice": {
         "session_date": "2026-11-27",
@@ -2747,13 +3251,13 @@
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
-        "close_prior": 289.9,
-        "prev_close_recorded": 289.9,
+        "close_prior": 286.8,
+        "prev_close_recorded": 286.8,
         "abs_diff_rs": 0,
         "prev_close_differs_from_close_prior": false,
         "status": "EQUAL"
       },
-      "adjustment_location": "MISSING_DATA"
+      "adjustment_location": "BOOK_CLOSURE_ONLY"
     },
     {
       "symbol": "GILB",
@@ -2797,11 +3301,11 @@
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
-        "close_prior": 1095.5,
-        "prev_close_recorded": 1095.5,
-        "abs_diff_rs": 0,
-        "prev_close_differs_from_close_prior": false,
-        "status": "EQUAL"
+        "close_prior": 1111,
+        "prev_close_recorded": 1048.11,
+        "abs_diff_rs": 62.89,
+        "prev_close_differs_from_close_prior": true,
+        "status": "ADJUSTED"
       },
       "price_check_on_notice": {
         "session_date": "2026-11-26",
@@ -2814,13 +3318,13 @@
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
-        "close_prior": 1111.1,
-        "prev_close_recorded": 1111.1,
+        "close_prior": 1095.5,
+        "prev_close_recorded": 1095.5,
         "abs_diff_rs": 0,
         "prev_close_differs_from_close_prior": false,
         "status": "EQUAL"
       },
-      "adjustment_location": "NEITHER"
+      "adjustment_location": "BOOK_CLOSURE_ONLY"
     },
     {
       "symbol": "API",
@@ -2851,8 +3355,8 @@
           "cash_pct": 0.2632
         }
       ],
-      "price_timing_eligible": false,
-      "price_timing_exclusion_reason": "missing_close_or_prev_close",
+      "price_timing_eligible": true,
+      "price_timing_exclusion_reason": null,
       "price_check_on_book_closure": {
         "session_date": "2026-11-24",
         "prev_session_date": "2026-11-23",
@@ -2864,30 +3368,30 @@
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
-        "close_prior": null,
-        "prev_close_recorded": 330.9,
-        "abs_diff_rs": null,
-        "prev_close_differs_from_close_prior": null,
-        "status": "MISSING_DATA"
+        "close_prior": 332,
+        "prev_close_recorded": 316.19,
+        "abs_diff_rs": 15.81,
+        "prev_close_differs_from_close_prior": true,
+        "status": "ADJUSTED"
       },
       "price_check_on_notice": {
         "session_date": "2026-11-23",
         "prev_session_date": "2026-11-20",
         "original_file_date": "2026-11-23",
-        "original_row_date": null,
+        "original_row_date": "2026-11-23",
         "anchor_file_date": "2026-11-23",
-        "anchor_row_date": null,
+        "anchor_row_date": "2026-11-23",
         "stale_snapshot_rule_triggered": false,
         "estimated_trading_session_distance": 1,
         "stale_anchor": false,
         "has_halt_overlap": false,
         "close_prior": 330.9,
-        "prev_close_recorded": null,
-        "abs_diff_rs": null,
-        "prev_close_differs_from_close_prior": null,
-        "status": "MISSING_DATA"
+        "prev_close_recorded": 330.9,
+        "abs_diff_rs": 0,
+        "prev_close_differs_from_close_prior": false,
+        "status": "EQUAL"
       },
-      "adjustment_location": "MISSING_DATA"
+      "adjustment_location": "BOOK_CLOSURE_ONLY"
     },
     {
       "symbol": "MFIL",

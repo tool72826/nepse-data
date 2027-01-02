@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2027-01-01T18:57:49.742Z",
+  "generated_at": "2027-01-02T15:58:33.176Z",
   "availability_tag": "DERIVED_BOUND",
   "availability_note": "DERIVED_BOUND — NOT observed filing date for rows with blank published_date. Uses per-sector observed MAX (or global observed MAX when sector n < 50, flagged LOW_CONFIDENCE). Plain statement: MAX bounds ONLY the observed sample; unobserved/pre-079/080 rows may exceed it.",
   "method": {

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-02T15:53:39.071Z",
+  "generated_at": "2027-01-02T15:58:24.038Z",
   "read_only": true,
   "repairs_performed": false,
   "files_deleted": 0,
@@ -12,9 +12,7 @@
   ],
   "summary": {
     "total_flagged": 20,
-    "class_A_holiday_copy": [],
-    "class_B_mislabeled_real_session": [],
-    "class_UNKNOWN": [
+    "class_A_holiday_copy": [
       "2026-05-28",
       "2026-05-29",
       "2026-07-26",
@@ -35,7 +33,9 @@
       "2026-11-28",
       "2026-12-05",
       "2026-12-12"
-    ]
+    ],
+    "class_B_mislabeled_real_session": [],
+    "class_UNKNOWN": []
   },
   "nica_rights_live_confirmation": {
     "prior_file_date": "2026-11-27",
@@ -43,7 +43,7 @@
     "prior_file_nica_close": 265.2,
     "ex_file_date": "2026-11-28",
     "ex_file_true_trading_date": "2026-11-27",
-    "ex_file_nica_prev_close": null,
+    "ex_file_nica_prev_close": 250,
     "rights_ratio_forward": 0.5,
     "face_value_rs": 100,
     "formula": "(prev_close + R * 100) / (1 + R)",
@@ -62,122 +62,1314 @@
     {
       "date": "2026-05-28",
       "day_of_week": "Thu",
-      "status": "HTTP_404",
-      "classification": "UNKNOWN"
+      "schema_version": "viking303-csv-pre-2026-07-23",
+      "row_count": 354,
+      "price_field_compared": "LTP (no Close column in pre-2026-07-23 schema)",
+      "prior_available_price_file": "2026-05-27",
+      "prior_file_true_history_date": "2026-05-27",
+      "true_trading_date": "2026-05-27",
+      "shift_days_from_filename": 1,
+      "vs_prior_file": {
+        "common_symbols": 354,
+        "price_diff_count": 0,
+        "volume_diff_count": 0,
+        "turnover_diff_count": 0,
+        "all_three_identical_count": 354,
+        "all_three_identical_pct": 100
+      },
+      "prev_close_chain_vs_prior": null,
+      "adjacent_weekday_files": {
+        "prev_weekday": "2026-05-27",
+        "prev_weekday_status": "PRESENT",
+        "prev_weekday_in_nepse_index": true,
+        "next_weekday": "2026-05-29",
+        "next_weekday_status": "PRESENT",
+        "next_weekday_in_nepse_index": false,
+        "next_available_price_file": "PRESENT (2026-05-29)"
+      },
+      "floorsheet": {
+        "self_date_exists": false,
+        "next_weekday_exists": false,
+        "consensus_history_date_exists": false
+      },
+      "history_daily_consensus": [
+        {
+          "date": "2026-05-27",
+          "day_of_week": "Wed",
+          "symbol_votes": 5,
+          "in_nepse_index": true
+        }
+      ],
+      "sample_symbols": {
+        "NABIL": {
+          "symbol": "NABIL",
+          "close": null,
+          "ltp": 537,
+          "prev_close": null,
+          "volume": 68884,
+          "turnover": 37050047.9
+        },
+        "NICA": {
+          "symbol": "NICA",
+          "close": null,
+          "ltp": 350.5,
+          "prev_close": null,
+          "volume": 56407,
+          "turnover": 19837004.2
+        }
+      },
+      "classification": "A",
+      "rationale": "Repeats prior file 2026-05-27 verbatim (354/354 identical on LTP/volume/turnover)."
     },
     {
       "date": "2026-05-29",
       "day_of_week": "Fri",
-      "status": "HTTP_404",
-      "classification": "UNKNOWN"
+      "schema_version": "viking303-csv-pre-2026-07-23",
+      "row_count": 354,
+      "price_field_compared": "LTP (no Close column in pre-2026-07-23 schema)",
+      "prior_available_price_file": "2026-05-28",
+      "prior_file_true_history_date": "2026-05-27",
+      "true_trading_date": "2026-05-27",
+      "shift_days_from_filename": 2,
+      "vs_prior_file": {
+        "common_symbols": 354,
+        "price_diff_count": 0,
+        "volume_diff_count": 0,
+        "turnover_diff_count": 0,
+        "all_three_identical_count": 354,
+        "all_three_identical_pct": 100
+      },
+      "prev_close_chain_vs_prior": null,
+      "adjacent_weekday_files": {
+        "prev_weekday": "2026-05-28",
+        "prev_weekday_status": "PRESENT",
+        "prev_weekday_in_nepse_index": false,
+        "next_weekday": "2026-06-01",
+        "next_weekday_status": "PRESENT",
+        "next_weekday_in_nepse_index": true,
+        "next_available_price_file": "PRESENT (2026-06-01)"
+      },
+      "floorsheet": {
+        "self_date_exists": false,
+        "next_weekday_exists": false,
+        "consensus_history_date_exists": false
+      },
+      "history_daily_consensus": [
+        {
+          "date": "2026-05-27",
+          "day_of_week": "Wed",
+          "symbol_votes": 5,
+          "in_nepse_index": true
+        }
+      ],
+      "sample_symbols": {
+        "NABIL": {
+          "symbol": "NABIL",
+          "close": null,
+          "ltp": 537,
+          "prev_close": null,
+          "volume": 68884,
+          "turnover": 37050047.9
+        },
+        "NICA": {
+          "symbol": "NICA",
+          "close": null,
+          "ltp": 350.5,
+          "prev_close": null,
+          "volume": 56407,
+          "turnover": 19837004.2
+        }
+      },
+      "classification": "A",
+      "rationale": "Repeats prior file 2026-05-28 verbatim (354/354 identical on LTP/volume/turnover)."
     },
     {
       "date": "2026-07-26",
       "day_of_week": "Sun",
-      "status": "HTTP_404",
-      "classification": "UNKNOWN"
+      "schema_version": "viking303-csv-post-2026-07-23",
+      "row_count": 353,
+      "price_field_compared": "Close",
+      "prior_available_price_file": "2026-07-24",
+      "prior_file_true_history_date": "2026-07-24",
+      "true_trading_date": "2026-07-24",
+      "shift_days_from_filename": 2,
+      "vs_prior_file": {
+        "common_symbols": 353,
+        "price_diff_count": 0,
+        "volume_diff_count": 0,
+        "turnover_diff_count": 0,
+        "all_three_identical_count": 353,
+        "all_three_identical_pct": 100
+      },
+      "prev_close_chain_vs_prior": {
+        "checked": 353,
+        "matched_within_0_01": 23,
+        "match_pct": 6.52
+      },
+      "adjacent_weekday_files": {
+        "prev_weekday": "2026-07-24",
+        "prev_weekday_status": "PRESENT",
+        "prev_weekday_in_nepse_index": true,
+        "next_weekday": "2026-07-27",
+        "next_weekday_status": "PRESENT",
+        "next_weekday_in_nepse_index": true,
+        "next_available_price_file": "PRESENT (2026-07-27)"
+      },
+      "floorsheet": {
+        "self_date_exists": false,
+        "next_weekday_exists": true,
+        "consensus_history_date_exists": true
+      },
+      "history_daily_consensus": [
+        {
+          "date": "2026-07-24",
+          "day_of_week": "Fri",
+          "symbol_votes": 5,
+          "in_nepse_index": true
+        }
+      ],
+      "sample_symbols": {
+        "NABIL": {
+          "symbol": "NABIL",
+          "close": 553.1,
+          "ltp": 553.1,
+          "prev_close": 550,
+          "volume": 91376,
+          "turnover": 50610822.8
+        },
+        "NICA": {
+          "symbol": "NICA",
+          "close": 344.2,
+          "ltp": 344.2,
+          "prev_close": 341,
+          "volume": 91081,
+          "turnover": 31497386.8
+        }
+      },
+      "classification": "A",
+      "rationale": "Repeats prior file 2026-07-24 verbatim (353/353 identical on Close/volume/turnover)."
     },
     {
       "date": "2026-08-28",
       "day_of_week": "Fri",
-      "status": "HTTP_404",
-      "classification": "UNKNOWN"
+      "schema_version": "viking303-csv-post-2026-07-23",
+      "row_count": 348,
+      "price_field_compared": "Close",
+      "prior_available_price_file": "2026-08-27",
+      "prior_file_true_history_date": "2026-08-27",
+      "true_trading_date": "2026-08-27",
+      "shift_days_from_filename": 1,
+      "vs_prior_file": {
+        "common_symbols": 348,
+        "price_diff_count": 0,
+        "volume_diff_count": 0,
+        "turnover_diff_count": 0,
+        "all_three_identical_count": 348,
+        "all_three_identical_pct": 100
+      },
+      "prev_close_chain_vs_prior": {
+        "checked": 348,
+        "matched_within_0_01": 29,
+        "match_pct": 8.33
+      },
+      "adjacent_weekday_files": {
+        "prev_weekday": "2026-08-27",
+        "prev_weekday_status": "PRESENT",
+        "prev_weekday_in_nepse_index": true,
+        "next_weekday": "2026-08-31",
+        "next_weekday_status": "PRESENT",
+        "next_weekday_in_nepse_index": true,
+        "next_available_price_file": "PRESENT (2026-08-29)"
+      },
+      "floorsheet": {
+        "self_date_exists": false,
+        "next_weekday_exists": true,
+        "consensus_history_date_exists": true
+      },
+      "history_daily_consensus": [
+        {
+          "date": "2026-08-27",
+          "day_of_week": "Thu",
+          "symbol_votes": 5,
+          "in_nepse_index": true
+        }
+      ],
+      "sample_symbols": {
+        "NABIL": {
+          "symbol": "NABIL",
+          "close": 540.2,
+          "ltp": 540.2,
+          "prev_close": 536.8,
+          "volume": 36950,
+          "turnover": 19878240.4
+        },
+        "NICA": {
+          "symbol": "NICA",
+          "close": 308.1,
+          "ltp": 308.1,
+          "prev_close": 308,
+          "volume": 36729,
+          "turnover": 11322074.7
+        }
+      },
+      "classification": "A",
+      "rationale": "Repeats prior file 2026-08-27 verbatim (348/348 identical on Close/volume/turnover)."
     },
     {
       "date": "2026-08-29",
       "day_of_week": "Sat",
-      "status": "HTTP_404",
-      "classification": "UNKNOWN"
+      "schema_version": "viking303-csv-post-2026-07-23",
+      "row_count": 348,
+      "price_field_compared": "Close",
+      "prior_available_price_file": "2026-08-28",
+      "prior_file_true_history_date": "2026-08-27",
+      "true_trading_date": "2026-08-27",
+      "shift_days_from_filename": 2,
+      "vs_prior_file": {
+        "common_symbols": 348,
+        "price_diff_count": 0,
+        "volume_diff_count": 0,
+        "turnover_diff_count": 0,
+        "all_three_identical_count": 348,
+        "all_three_identical_pct": 100
+      },
+      "prev_close_chain_vs_prior": {
+        "checked": 348,
+        "matched_within_0_01": 29,
+        "match_pct": 8.33
+      },
+      "adjacent_weekday_files": {
+        "prev_weekday": "2026-08-28",
+        "prev_weekday_status": "PRESENT",
+        "prev_weekday_in_nepse_index": false,
+        "next_weekday": "2026-08-31",
+        "next_weekday_status": "PRESENT",
+        "next_weekday_in_nepse_index": true,
+        "next_available_price_file": "PRESENT (2026-08-31)"
+      },
+      "floorsheet": {
+        "self_date_exists": false,
+        "next_weekday_exists": true,
+        "consensus_history_date_exists": true
+      },
+      "history_daily_consensus": [
+        {
+          "date": "2026-08-27",
+          "day_of_week": "Thu",
+          "symbol_votes": 5,
+          "in_nepse_index": true
+        }
+      ],
+      "sample_symbols": {
+        "NABIL": {
+          "symbol": "NABIL",
+          "close": 540.2,
+          "ltp": 540.2,
+          "prev_close": 536.8,
+          "volume": 36950,
+          "turnover": 19878240.4
+        },
+        "NICA": {
+          "symbol": "NICA",
+          "close": 308.1,
+          "ltp": 308.1,
+          "prev_close": 308,
+          "volume": 36729,
+          "turnover": 11322074.7
+        }
+      },
+      "classification": "A",
+      "rationale": "Repeats prior file 2026-08-28 verbatim (348/348 identical on Close/volume/turnover)."
     },
     {
       "date": "2026-09-04",
       "day_of_week": "Fri",
-      "status": "HTTP_404",
-      "classification": "UNKNOWN"
+      "schema_version": "viking303-csv-post-2026-07-23",
+      "row_count": 346,
+      "price_field_compared": "Close",
+      "prior_available_price_file": "2026-09-03",
+      "prior_file_true_history_date": "2026-09-03",
+      "true_trading_date": "2026-09-03",
+      "shift_days_from_filename": 1,
+      "vs_prior_file": {
+        "common_symbols": 346,
+        "price_diff_count": 0,
+        "volume_diff_count": 0,
+        "turnover_diff_count": 0,
+        "all_three_identical_count": 346,
+        "all_three_identical_pct": 100
+      },
+      "prev_close_chain_vs_prior": {
+        "checked": 346,
+        "matched_within_0_01": 26,
+        "match_pct": 7.51
+      },
+      "adjacent_weekday_files": {
+        "prev_weekday": "2026-09-03",
+        "prev_weekday_status": "PRESENT",
+        "prev_weekday_in_nepse_index": true,
+        "next_weekday": "2026-09-07",
+        "next_weekday_status": "PRESENT",
+        "next_weekday_in_nepse_index": true,
+        "next_available_price_file": "PRESENT (2026-09-07)"
+      },
+      "floorsheet": {
+        "self_date_exists": false,
+        "next_weekday_exists": true,
+        "consensus_history_date_exists": true
+      },
+      "history_daily_consensus": [
+        {
+          "date": "2026-09-03",
+          "day_of_week": "Thu",
+          "symbol_votes": 5,
+          "in_nepse_index": true
+        }
+      ],
+      "sample_symbols": {
+        "NABIL": {
+          "symbol": "NABIL",
+          "close": 539,
+          "ltp": 539,
+          "prev_close": 537.5,
+          "volume": 21616,
+          "turnover": 11650487.2
+        },
+        "NICA": {
+          "symbol": "NICA",
+          "close": 309.5,
+          "ltp": 309.5,
+          "prev_close": 308,
+          "volume": 26480,
+          "turnover": 8184726
+        }
+      },
+      "classification": "A",
+      "rationale": "Repeats prior file 2026-09-03 verbatim (346/346 identical on Close/volume/turnover)."
     },
     {
       "date": "2026-09-08",
       "day_of_week": "Tue",
-      "status": "HTTP_404",
-      "classification": "UNKNOWN"
+      "schema_version": "viking303-csv-post-2026-07-23",
+      "row_count": 352,
+      "price_field_compared": "Close",
+      "prior_available_price_file": "2026-09-07",
+      "prior_file_true_history_date": "2026-09-07",
+      "true_trading_date": "2026-09-07",
+      "shift_days_from_filename": 1,
+      "vs_prior_file": {
+        "common_symbols": 352,
+        "price_diff_count": 0,
+        "volume_diff_count": 0,
+        "turnover_diff_count": 0,
+        "all_three_identical_count": 352,
+        "all_three_identical_pct": 100
+      },
+      "prev_close_chain_vs_prior": {
+        "checked": 352,
+        "matched_within_0_01": 10,
+        "match_pct": 2.84
+      },
+      "adjacent_weekday_files": {
+        "prev_weekday": "2026-09-07",
+        "prev_weekday_status": "PRESENT",
+        "prev_weekday_in_nepse_index": true,
+        "next_weekday": "2026-09-09",
+        "next_weekday_status": "PRESENT",
+        "next_weekday_in_nepse_index": true,
+        "next_available_price_file": "PRESENT (2026-09-09)"
+      },
+      "floorsheet": {
+        "self_date_exists": false,
+        "next_weekday_exists": true,
+        "consensus_history_date_exists": true
+      },
+      "history_daily_consensus": [
+        {
+          "date": "2026-09-07",
+          "day_of_week": "Mon",
+          "symbol_votes": 5,
+          "in_nepse_index": true
+        }
+      ],
+      "sample_symbols": {
+        "NABIL": {
+          "symbol": "NABIL",
+          "close": 552.5,
+          "ltp": 552.5,
+          "prev_close": 539,
+          "volume": 126376,
+          "turnover": 69700456
+        },
+        "NICA": {
+          "symbol": "NICA",
+          "close": 309,
+          "ltp": 309,
+          "prev_close": 309.5,
+          "volume": 38044,
+          "turnover": 11806058.3
+        }
+      },
+      "classification": "A",
+      "rationale": "Repeats prior file 2026-09-07 verbatim (352/352 identical on Close/volume/turnover)."
     },
     {
       "date": "2026-09-21",
       "day_of_week": "Mon",
-      "status": "HTTP_404",
-      "classification": "UNKNOWN"
+      "schema_version": "viking303-csv-post-2026-07-23",
+      "row_count": 345,
+      "price_field_compared": "Close",
+      "prior_available_price_file": "2026-09-18",
+      "prior_file_true_history_date": "2026-09-18",
+      "true_trading_date": "2026-09-18",
+      "shift_days_from_filename": 3,
+      "vs_prior_file": {
+        "common_symbols": 345,
+        "price_diff_count": 0,
+        "volume_diff_count": 0,
+        "turnover_diff_count": 0,
+        "all_three_identical_count": 345,
+        "all_three_identical_pct": 100
+      },
+      "prev_close_chain_vs_prior": {
+        "checked": 345,
+        "matched_within_0_01": 22,
+        "match_pct": 6.38
+      },
+      "adjacent_weekday_files": {
+        "prev_weekday": "2026-09-18",
+        "prev_weekday_status": "PRESENT",
+        "prev_weekday_in_nepse_index": true,
+        "next_weekday": "2026-09-22",
+        "next_weekday_status": "PRESENT",
+        "next_weekday_in_nepse_index": true,
+        "next_available_price_file": "PRESENT (2026-09-22)"
+      },
+      "floorsheet": {
+        "self_date_exists": false,
+        "next_weekday_exists": true,
+        "consensus_history_date_exists": true
+      },
+      "history_daily_consensus": [
+        {
+          "date": "2026-09-18",
+          "day_of_week": "Fri",
+          "symbol_votes": 5,
+          "in_nepse_index": true
+        }
+      ],
+      "sample_symbols": {
+        "NABIL": {
+          "symbol": "NABIL",
+          "close": 562.9,
+          "ltp": 562.9,
+          "prev_close": 560,
+          "volume": 71074,
+          "turnover": 39940701.8
+        },
+        "NICA": {
+          "symbol": "NICA",
+          "close": 328.4,
+          "ltp": 328.4,
+          "prev_close": 325,
+          "volume": 77993,
+          "turnover": 25639275.6
+        }
+      },
+      "classification": "A",
+      "rationale": "Repeats prior file 2026-09-18 verbatim (345/345 identical on Close/volume/turnover)."
     },
     {
       "date": "2026-09-25",
       "day_of_week": "Fri",
-      "status": "HTTP_404",
-      "classification": "UNKNOWN"
+      "schema_version": "viking303-csv-post-2026-07-23",
+      "row_count": 356,
+      "price_field_compared": "Close",
+      "prior_available_price_file": "2026-09-24",
+      "prior_file_true_history_date": "2026-09-24",
+      "true_trading_date": "2026-09-24",
+      "shift_days_from_filename": 1,
+      "vs_prior_file": {
+        "common_symbols": 356,
+        "price_diff_count": 0,
+        "volume_diff_count": 0,
+        "turnover_diff_count": 0,
+        "all_three_identical_count": 356,
+        "all_three_identical_pct": 100
+      },
+      "prev_close_chain_vs_prior": {
+        "checked": 356,
+        "matched_within_0_01": 17,
+        "match_pct": 4.78
+      },
+      "adjacent_weekday_files": {
+        "prev_weekday": "2026-09-24",
+        "prev_weekday_status": "PRESENT",
+        "prev_weekday_in_nepse_index": true,
+        "next_weekday": "2026-09-28",
+        "next_weekday_status": "PRESENT",
+        "next_weekday_in_nepse_index": true,
+        "next_available_price_file": "PRESENT (2026-09-28)"
+      },
+      "floorsheet": {
+        "self_date_exists": false,
+        "next_weekday_exists": true,
+        "consensus_history_date_exists": true
+      },
+      "history_daily_consensus": [
+        {
+          "date": "2026-09-24",
+          "day_of_week": "Thu",
+          "symbol_votes": 5,
+          "in_nepse_index": true
+        }
+      ],
+      "sample_symbols": {
+        "NABIL": {
+          "symbol": "NABIL",
+          "close": 569,
+          "ltp": 569,
+          "prev_close": 565,
+          "volume": 70749,
+          "turnover": 40205031.3
+        },
+        "NICA": {
+          "symbol": "NICA",
+          "close": 316.3,
+          "ltp": 316.3,
+          "prev_close": 317,
+          "volume": 40945,
+          "turnover": 12960158.3
+        }
+      },
+      "classification": "A",
+      "rationale": "Repeats prior file 2026-09-24 verbatim (356/356 identical on Close/volume/turnover)."
     },
     {
       "date": "2026-10-19",
       "day_of_week": "Mon",
-      "status": "HTTP_404",
-      "classification": "UNKNOWN"
+      "schema_version": "viking303-csv-post-2026-07-23",
+      "row_count": 348,
+      "price_field_compared": "Close",
+      "prior_available_price_file": "2026-10-16",
+      "prior_file_true_history_date": "2026-10-16",
+      "true_trading_date": "2026-10-16",
+      "shift_days_from_filename": 3,
+      "vs_prior_file": {
+        "common_symbols": 348,
+        "price_diff_count": 0,
+        "volume_diff_count": 0,
+        "turnover_diff_count": 0,
+        "all_three_identical_count": 348,
+        "all_three_identical_pct": 100
+      },
+      "prev_close_chain_vs_prior": {
+        "checked": 348,
+        "matched_within_0_01": 22,
+        "match_pct": 6.32
+      },
+      "adjacent_weekday_files": {
+        "prev_weekday": "2026-10-16",
+        "prev_weekday_status": "PRESENT",
+        "prev_weekday_in_nepse_index": true,
+        "next_weekday": "2026-10-20",
+        "next_weekday_status": "PRESENT",
+        "next_weekday_in_nepse_index": false,
+        "next_available_price_file": "PRESENT (2026-10-20)"
+      },
+      "floorsheet": {
+        "self_date_exists": false,
+        "next_weekday_exists": false,
+        "consensus_history_date_exists": true
+      },
+      "history_daily_consensus": [
+        {
+          "date": "2026-10-16",
+          "day_of_week": "Fri",
+          "symbol_votes": 5,
+          "in_nepse_index": true
+        }
+      ],
+      "sample_symbols": {
+        "NABIL": {
+          "symbol": "NABIL",
+          "close": 547,
+          "ltp": 547,
+          "prev_close": 546,
+          "volume": 30945,
+          "turnover": 16936213.9
+        },
+        "NICA": {
+          "symbol": "NICA",
+          "close": 320.9,
+          "ltp": 320.9,
+          "prev_close": 322.8,
+          "volume": 89766,
+          "turnover": 28934194.7
+        }
+      },
+      "classification": "A",
+      "rationale": "Repeats prior file 2026-10-16 verbatim (348/348 identical on Close/volume/turnover)."
     },
     {
       "date": "2026-10-20",
       "day_of_week": "Tue",
-      "status": "HTTP_404",
-      "classification": "UNKNOWN"
+      "schema_version": "viking303-csv-post-2026-07-23",
+      "row_count": 348,
+      "price_field_compared": "Close",
+      "prior_available_price_file": "2026-10-19",
+      "prior_file_true_history_date": "2026-10-16",
+      "true_trading_date": "2026-10-16",
+      "shift_days_from_filename": 4,
+      "vs_prior_file": {
+        "common_symbols": 348,
+        "price_diff_count": 0,
+        "volume_diff_count": 0,
+        "turnover_diff_count": 0,
+        "all_three_identical_count": 348,
+        "all_three_identical_pct": 100
+      },
+      "prev_close_chain_vs_prior": {
+        "checked": 348,
+        "matched_within_0_01": 22,
+        "match_pct": 6.32
+      },
+      "adjacent_weekday_files": {
+        "prev_weekday": "2026-10-19",
+        "prev_weekday_status": "PRESENT",
+        "prev_weekday_in_nepse_index": false,
+        "next_weekday": "2026-10-21",
+        "next_weekday_status": "PRESENT",
+        "next_weekday_in_nepse_index": false,
+        "next_available_price_file": "PRESENT (2026-10-21)"
+      },
+      "floorsheet": {
+        "self_date_exists": false,
+        "next_weekday_exists": false,
+        "consensus_history_date_exists": true
+      },
+      "history_daily_consensus": [
+        {
+          "date": "2026-10-16",
+          "day_of_week": "Fri",
+          "symbol_votes": 5,
+          "in_nepse_index": true
+        }
+      ],
+      "sample_symbols": {
+        "NABIL": {
+          "symbol": "NABIL",
+          "close": 547,
+          "ltp": 547,
+          "prev_close": 546,
+          "volume": 30945,
+          "turnover": 16936213.9
+        },
+        "NICA": {
+          "symbol": "NICA",
+          "close": 320.9,
+          "ltp": 320.9,
+          "prev_close": 322.8,
+          "volume": 89766,
+          "turnover": 28934194.7
+        }
+      },
+      "classification": "A",
+      "rationale": "Repeats prior file 2026-10-19 verbatim (348/348 identical on Close/volume/turnover)."
     },
     {
       "date": "2026-10-21",
       "day_of_week": "Wed",
-      "status": "HTTP_404",
-      "classification": "UNKNOWN"
+      "schema_version": "viking303-csv-post-2026-07-23",
+      "row_count": 348,
+      "price_field_compared": "Close",
+      "prior_available_price_file": "2026-10-20",
+      "prior_file_true_history_date": "2026-10-16",
+      "true_trading_date": "2026-10-16",
+      "shift_days_from_filename": 5,
+      "vs_prior_file": {
+        "common_symbols": 348,
+        "price_diff_count": 0,
+        "volume_diff_count": 0,
+        "turnover_diff_count": 0,
+        "all_three_identical_count": 348,
+        "all_three_identical_pct": 100
+      },
+      "prev_close_chain_vs_prior": {
+        "checked": 348,
+        "matched_within_0_01": 22,
+        "match_pct": 6.32
+      },
+      "adjacent_weekday_files": {
+        "prev_weekday": "2026-10-20",
+        "prev_weekday_status": "PRESENT",
+        "prev_weekday_in_nepse_index": false,
+        "next_weekday": "2026-10-22",
+        "next_weekday_status": "PRESENT",
+        "next_weekday_in_nepse_index": false,
+        "next_available_price_file": "PRESENT (2026-10-22)"
+      },
+      "floorsheet": {
+        "self_date_exists": false,
+        "next_weekday_exists": false,
+        "consensus_history_date_exists": true
+      },
+      "history_daily_consensus": [
+        {
+          "date": "2026-10-16",
+          "day_of_week": "Fri",
+          "symbol_votes": 5,
+          "in_nepse_index": true
+        }
+      ],
+      "sample_symbols": {
+        "NABIL": {
+          "symbol": "NABIL",
+          "close": 547,
+          "ltp": 547,
+          "prev_close": 546,
+          "volume": 30945,
+          "turnover": 16936213.9
+        },
+        "NICA": {
+          "symbol": "NICA",
+          "close": 320.9,
+          "ltp": 320.9,
+          "prev_close": 322.8,
+          "volume": 89766,
+          "turnover": 28934194.7
+        }
+      },
+      "classification": "A",
+      "rationale": "Repeats prior file 2026-10-20 verbatim (348/348 identical on Close/volume/turnover)."
     },
     {
       "date": "2026-10-22",
       "day_of_week": "Thu",
-      "status": "HTTP_404",
-      "classification": "UNKNOWN"
+      "schema_version": "viking303-csv-post-2026-07-23",
+      "row_count": 348,
+      "price_field_compared": "Close",
+      "prior_available_price_file": "2026-10-21",
+      "prior_file_true_history_date": "2026-10-16",
+      "true_trading_date": "2026-10-16",
+      "shift_days_from_filename": 6,
+      "vs_prior_file": {
+        "common_symbols": 348,
+        "price_diff_count": 0,
+        "volume_diff_count": 0,
+        "turnover_diff_count": 0,
+        "all_three_identical_count": 348,
+        "all_three_identical_pct": 100
+      },
+      "prev_close_chain_vs_prior": {
+        "checked": 348,
+        "matched_within_0_01": 22,
+        "match_pct": 6.32
+      },
+      "adjacent_weekday_files": {
+        "prev_weekday": "2026-10-21",
+        "prev_weekday_status": "PRESENT",
+        "prev_weekday_in_nepse_index": false,
+        "next_weekday": "2026-10-23",
+        "next_weekday_status": "PRESENT",
+        "next_weekday_in_nepse_index": false,
+        "next_available_price_file": "PRESENT (2026-10-23)"
+      },
+      "floorsheet": {
+        "self_date_exists": false,
+        "next_weekday_exists": false,
+        "consensus_history_date_exists": true
+      },
+      "history_daily_consensus": [
+        {
+          "date": "2026-10-16",
+          "day_of_week": "Fri",
+          "symbol_votes": 5,
+          "in_nepse_index": true
+        }
+      ],
+      "sample_symbols": {
+        "NABIL": {
+          "symbol": "NABIL",
+          "close": 547,
+          "ltp": 547,
+          "prev_close": 546,
+          "volume": 30945,
+          "turnover": 16936213.9
+        },
+        "NICA": {
+          "symbol": "NICA",
+          "close": 320.9,
+          "ltp": 320.9,
+          "prev_close": 322.8,
+          "volume": 89766,
+          "turnover": 28934194.7
+        }
+      },
+      "classification": "A",
+      "rationale": "Repeats prior file 2026-10-21 verbatim (348/348 identical on Close/volume/turnover)."
     },
     {
       "date": "2026-10-23",
       "day_of_week": "Fri",
-      "status": "HTTP_404",
-      "classification": "UNKNOWN"
+      "schema_version": "viking303-csv-post-2026-07-23",
+      "row_count": 348,
+      "price_field_compared": "Close",
+      "prior_available_price_file": "2026-10-22",
+      "prior_file_true_history_date": "2026-10-16",
+      "true_trading_date": "2026-10-16",
+      "shift_days_from_filename": 7,
+      "vs_prior_file": {
+        "common_symbols": 348,
+        "price_diff_count": 0,
+        "volume_diff_count": 0,
+        "turnover_diff_count": 0,
+        "all_three_identical_count": 348,
+        "all_three_identical_pct": 100
+      },
+      "prev_close_chain_vs_prior": {
+        "checked": 348,
+        "matched_within_0_01": 22,
+        "match_pct": 6.32
+      },
+      "adjacent_weekday_files": {
+        "prev_weekday": "2026-10-22",
+        "prev_weekday_status": "PRESENT",
+        "prev_weekday_in_nepse_index": false,
+        "next_weekday": "2026-10-26",
+        "next_weekday_status": "PRESENT",
+        "next_weekday_in_nepse_index": true,
+        "next_available_price_file": "PRESENT (2026-10-26)"
+      },
+      "floorsheet": {
+        "self_date_exists": false,
+        "next_weekday_exists": true,
+        "consensus_history_date_exists": true
+      },
+      "history_daily_consensus": [
+        {
+          "date": "2026-10-16",
+          "day_of_week": "Fri",
+          "symbol_votes": 5,
+          "in_nepse_index": true
+        }
+      ],
+      "sample_symbols": {
+        "NABIL": {
+          "symbol": "NABIL",
+          "close": 547,
+          "ltp": 547,
+          "prev_close": 546,
+          "volume": 30945,
+          "turnover": 16936213.9
+        },
+        "NICA": {
+          "symbol": "NICA",
+          "close": 320.9,
+          "ltp": 320.9,
+          "prev_close": 322.8,
+          "volume": 89766,
+          "turnover": 28934194.7
+        }
+      },
+      "classification": "A",
+      "rationale": "Repeats prior file 2026-10-22 verbatim (348/348 identical on Close/volume/turnover)."
     },
     {
       "date": "2026-11-10",
       "day_of_week": "Tue",
-      "status": "HTTP_404",
-      "classification": "UNKNOWN"
+      "schema_version": "viking303-csv-post-2026-07-23",
+      "row_count": 336,
+      "price_field_compared": "Close",
+      "prior_available_price_file": "2026-11-06",
+      "prior_file_true_history_date": "2026-11-06",
+      "true_trading_date": "2026-11-06",
+      "shift_days_from_filename": 4,
+      "vs_prior_file": {
+        "common_symbols": 336,
+        "price_diff_count": 0,
+        "volume_diff_count": 0,
+        "turnover_diff_count": 0,
+        "all_three_identical_count": 336,
+        "all_three_identical_pct": 100
+      },
+      "prev_close_chain_vs_prior": {
+        "checked": 336,
+        "matched_within_0_01": 25,
+        "match_pct": 7.44
+      },
+      "adjacent_weekday_files": {
+        "prev_weekday": "2026-11-09",
+        "prev_weekday_status": "404",
+        "prev_weekday_in_nepse_index": false,
+        "next_weekday": "2026-11-11",
+        "next_weekday_status": "PRESENT",
+        "next_weekday_in_nepse_index": false,
+        "next_available_price_file": "PRESENT (2026-11-11)"
+      },
+      "floorsheet": {
+        "self_date_exists": false,
+        "next_weekday_exists": false,
+        "consensus_history_date_exists": true
+      },
+      "history_daily_consensus": [
+        {
+          "date": "2026-11-06",
+          "day_of_week": "Fri",
+          "symbol_votes": 3,
+          "in_nepse_index": true
+        }
+      ],
+      "sample_symbols": {
+        "NABIL": {
+          "symbol": "NABIL",
+          "close": 549,
+          "ltp": 549,
+          "prev_close": 550,
+          "volume": 21117,
+          "turnover": 11631469.3
+        },
+        "NICA": {
+          "symbol": "NICA",
+          "close": 348,
+          "ltp": 348,
+          "prev_close": 350.1,
+          "volume": 85082,
+          "turnover": 29702154
+        }
+      },
+      "classification": "A",
+      "rationale": "Repeats prior file 2026-11-06 verbatim (336/336 identical on Close/volume/turnover)."
     },
     {
       "date": "2026-11-11",
       "day_of_week": "Wed",
-      "status": "HTTP_404",
-      "classification": "UNKNOWN"
+      "schema_version": "viking303-csv-post-2026-07-23",
+      "row_count": 336,
+      "price_field_compared": "Close",
+      "prior_available_price_file": "2026-11-10",
+      "prior_file_true_history_date": "2026-11-06",
+      "true_trading_date": "2026-11-06",
+      "shift_days_from_filename": 5,
+      "vs_prior_file": {
+        "common_symbols": 336,
+        "price_diff_count": 0,
+        "volume_diff_count": 0,
+        "turnover_diff_count": 0,
+        "all_three_identical_count": 336,
+        "all_three_identical_pct": 100
+      },
+      "prev_close_chain_vs_prior": {
+        "checked": 336,
+        "matched_within_0_01": 25,
+        "match_pct": 7.44
+      },
+      "adjacent_weekday_files": {
+        "prev_weekday": "2026-11-10",
+        "prev_weekday_status": "PRESENT",
+        "prev_weekday_in_nepse_index": false,
+        "next_weekday": "2026-11-12",
+        "next_weekday_status": "PRESENT",
+        "next_weekday_in_nepse_index": false,
+        "next_available_price_file": "PRESENT (2026-11-12)"
+      },
+      "floorsheet": {
+        "self_date_exists": false,
+        "next_weekday_exists": false,
+        "consensus_history_date_exists": true
+      },
+      "history_daily_consensus": [
+        {
+          "date": "2026-11-06",
+          "day_of_week": "Fri",
+          "symbol_votes": 3,
+          "in_nepse_index": true
+        }
+      ],
+      "sample_symbols": {
+        "NABIL": {
+          "symbol": "NABIL",
+          "close": 549,
+          "ltp": 549,
+          "prev_close": 550,
+          "volume": 21117,
+          "turnover": 11631469.3
+        },
+        "NICA": {
+          "symbol": "NICA",
+          "close": 348,
+          "ltp": 348,
+          "prev_close": 350.1,
+          "volume": 85082,
+          "turnover": 29702154
+        }
+      },
+      "classification": "A",
+      "rationale": "Repeats prior file 2026-11-10 verbatim (336/336 identical on Close/volume/turnover)."
     },
     {
       "date": "2026-11-12",
       "day_of_week": "Thu",
-      "status": "HTTP_404",
-      "classification": "UNKNOWN"
+      "schema_version": "viking303-csv-post-2026-07-23",
+      "row_count": 336,
+      "price_field_compared": "Close",
+      "prior_available_price_file": "2026-11-11",
+      "prior_file_true_history_date": "2026-11-06",
+      "true_trading_date": "2026-11-06",
+      "shift_days_from_filename": 6,
+      "vs_prior_file": {
+        "common_symbols": 336,
+        "price_diff_count": 0,
+        "volume_diff_count": 0,
+        "turnover_diff_count": 0,
+        "all_three_identical_count": 336,
+        "all_three_identical_pct": 100
+      },
+      "prev_close_chain_vs_prior": {
+        "checked": 336,
+        "matched_within_0_01": 25,
+        "match_pct": 7.44
+      },
+      "adjacent_weekday_files": {
+        "prev_weekday": "2026-11-11",
+        "prev_weekday_status": "PRESENT",
+        "prev_weekday_in_nepse_index": false,
+        "next_weekday": "2026-11-13",
+        "next_weekday_status": "PRESENT",
+        "next_weekday_in_nepse_index": true,
+        "next_available_price_file": "PRESENT (2026-11-13)"
+      },
+      "floorsheet": {
+        "self_date_exists": false,
+        "next_weekday_exists": true,
+        "consensus_history_date_exists": true
+      },
+      "history_daily_consensus": [
+        {
+          "date": "2026-11-06",
+          "day_of_week": "Fri",
+          "symbol_votes": 3,
+          "in_nepse_index": true
+        }
+      ],
+      "sample_symbols": {
+        "NABIL": {
+          "symbol": "NABIL",
+          "close": 549,
+          "ltp": 549,
+          "prev_close": 550,
+          "volume": 21117,
+          "turnover": 11631469.3
+        },
+        "NICA": {
+          "symbol": "NICA",
+          "close": 348,
+          "ltp": 348,
+          "prev_close": 350.1,
+          "volume": 85082,
+          "turnover": 29702154
+        }
+      },
+      "classification": "A",
+      "rationale": "Repeats prior file 2026-11-11 verbatim (336/336 identical on Close/volume/turnover)."
     },
     {
       "date": "2026-11-28",
       "day_of_week": "Sat",
-      "status": "HTTP_404",
-      "classification": "UNKNOWN"
+      "schema_version": "viking303-csv-post-2026-07-23",
+      "row_count": 353,
+      "price_field_compared": "Close",
+      "prior_available_price_file": "2026-11-27",
+      "prior_file_true_history_date": "2026-11-27",
+      "true_trading_date": "2026-11-27",
+      "shift_days_from_filename": 1,
+      "vs_prior_file": {
+        "common_symbols": 353,
+        "price_diff_count": 0,
+        "volume_diff_count": 0,
+        "turnover_diff_count": 0,
+        "all_three_identical_count": 353,
+        "all_three_identical_pct": 100
+      },
+      "prev_close_chain_vs_prior": {
+        "checked": 353,
+        "matched_within_0_01": 28,
+        "match_pct": 7.93
+      },
+      "adjacent_weekday_files": {
+        "prev_weekday": "2026-11-27",
+        "prev_weekday_status": "PRESENT",
+        "prev_weekday_in_nepse_index": true,
+        "next_weekday": "2026-11-30",
+        "next_weekday_status": "PRESENT",
+        "next_weekday_in_nepse_index": true,
+        "next_available_price_file": "PRESENT (2026-11-30)"
+      },
+      "floorsheet": {
+        "self_date_exists": false,
+        "next_weekday_exists": true,
+        "consensus_history_date_exists": true
+      },
+      "history_daily_consensus": [
+        {
+          "date": "2026-11-27",
+          "day_of_week": "Fri",
+          "symbol_votes": 5,
+          "in_nepse_index": true
+        }
+      ],
+      "sample_symbols": {
+        "NABIL": {
+          "symbol": "NABIL",
+          "close": 557,
+          "ltp": 557,
+          "prev_close": 559,
+          "volume": 47616,
+          "turnover": 26501345.5
+        },
+        "NICA": {
+          "symbol": "NICA",
+          "close": 265.2,
+          "ltp": 265.2,
+          "prev_close": 250,
+          "volume": 519522,
+          "turnover": 137339514
+        }
+      },
+      "classification": "A",
+      "rationale": "Repeats prior file 2026-11-27 verbatim (353/353 identical on Close/volume/turnover)."
     },
     {
       "date": "2026-12-05",
       "day_of_week": "Sat",
-      "status": "HTTP_404",
-      "classification": "UNKNOWN"
+      "schema_version": "viking303-csv-post-2026-07-23",
+      "row_count": 361,
+      "price_field_compared": "Close",
+      "prior_available_price_file": "2026-12-04",
+      "prior_file_true_history_date": "2026-12-04",
+      "true_trading_date": "2026-12-04",
+      "shift_days_from_filename": 1,
+      "vs_prior_file": {
+        "common_symbols": 361,
+        "price_diff_count": 0,
+        "volume_diff_count": 0,
+        "turnover_diff_count": 0,
+        "all_three_identical_count": 361,
+        "all_three_identical_pct": 100
+      },
+      "prev_close_chain_vs_prior": {
+        "checked": 361,
+        "matched_within_0_01": 15,
+        "match_pct": 4.16
+      },
+      "adjacent_weekday_files": {
+        "prev_weekday": "2026-12-04",
+        "prev_weekday_status": "PRESENT",
+        "prev_weekday_in_nepse_index": true,
+        "next_weekday": "2026-12-07",
+        "next_weekday_status": "PRESENT",
+        "next_weekday_in_nepse_index": true,
+        "next_available_price_file": "PRESENT (2026-12-07)"
+      },
+      "floorsheet": {
+        "self_date_exists": false,
+        "next_weekday_exists": true,
+        "consensus_history_date_exists": true
+      },
+      "history_daily_consensus": [
+        {
+          "date": "2026-12-04",
+          "day_of_week": "Fri",
+          "symbol_votes": 5,
+          "in_nepse_index": true
+        }
+      ],
+      "sample_symbols": {
+        "NABIL": {
+          "symbol": "NABIL",
+          "close": 549,
+          "ltp": 549,
+          "prev_close": 556.5,
+          "volume": 40921,
+          "turnover": 22588884.3
+        },
+        "NICA": {
+          "symbol": "NICA",
+          "close": 254.3,
+          "ltp": 254.3,
+          "prev_close": 258,
+          "volume": 75783,
+          "turnover": 19404525.1
+        }
+      },
+      "classification": "A",
+      "rationale": "Repeats prior file 2026-12-04 verbatim (361/361 identical on Close/volume/turnover)."
     },
     {
       "date": "2026-12-12",
       "day_of_week": "Sat",
-      "status": "HTTP_404",
-      "classification": "UNKNOWN"
+      "schema_version": "viking303-csv-post-2026-07-23",
+      "row_count": 360,
+      "price_field_compared": "Close",
+      "prior_available_price_file": "2026-12-11",
+      "prior_file_true_history_date": "2026-12-11",
+      "true_trading_date": "2026-12-11",
+      "shift_days_from_filename": 1,
+      "vs_prior_file": {
+        "common_symbols": 360,
+        "price_diff_count": 0,
+        "volume_diff_count": 0,
+        "turnover_diff_count": 0,
+        "all_three_identical_count": 360,
+        "all_three_identical_pct": 100
+      },
+      "prev_close_chain_vs_prior": {
+        "checked": 360,
+        "matched_within_0_01": 24,
+        "match_pct": 6.67
+      },
+      "adjacent_weekday_files": {
+        "prev_weekday": "2026-12-11",
+        "prev_weekday_status": "PRESENT",
+        "prev_weekday_in_nepse_index": true,
+        "next_weekday": "2026-12-14",
+        "next_weekday_status": "PRESENT",
+        "next_weekday_in_nepse_index": true,
+        "next_available_price_file": "PRESENT (2026-12-14)"
+      },
+      "floorsheet": {
+        "self_date_exists": false,
+        "next_weekday_exists": true,
+        "consensus_history_date_exists": true
+      },
+      "history_daily_consensus": [
+        {
+          "date": "2026-12-11",
+          "day_of_week": "Fri",
+          "symbol_votes": 5,
+          "in_nepse_index": true
+        }
+      ],
+      "sample_symbols": {
+        "NABIL": {
+          "symbol": "NABIL",
+          "close": 554,
+          "ltp": 554,
+          "prev_close": 555.3,
+          "volume": 32927,
+          "turnover": 18239949
+        },
+        "NICA": {
+          "symbol": "NICA",
+          "close": 246,
+          "ltp": 246,
+          "prev_close": 249,
+          "volume": 29517,
+          "turnover": 7296453.6
+        }
+      },
+      "classification": "A",
+      "rationale": "Repeats prior file 2026-12-11 verbatim (360/360 identical on Close/volume/turnover)."
     }
   ]
 }
